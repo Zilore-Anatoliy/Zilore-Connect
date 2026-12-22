@@ -25,6 +25,24 @@
     }
   };
 
+
+  var GIFT_WISHES = {
+    ru: [
+      'С наступающим Новым годом! Совет: нажмите Ctrl+K в Zilore Connect, чтобы за секунду найти любой сервер, сниппет или инструмент.',
+      'Пусть аптайм держится на 99.99%! Совет: при подключении к OpenSSH проверьте зелёный значок PQC в нижней строке.',
+      'Ни одного потерянного конфига! Совет: сохраните все серверы с паролями и ключами в один зашифрованный файл .zilorevault.',
+      'Спокойных дежурств и быстрых релизов! Совет: включите предпросмотр (Dry-Run) в Центре безопасности перед запуском команды.',
+      'Счастливых праздников! Совет: кнопка с булавкой (Pin) закрепляет консоль, монитор, VNC, RDP или редактор поверх всех окон Windows.'
+    ],
+    en: [
+      'Happy New Year! Tip: press Ctrl+K in Zilore Connect to jump straight to any server, snippet, or tool in one second.',
+      'Wishing you 99.99% uptime! Tip: look for the green PQC badge in the status bar confirming post-quantum SSH encryption.',
+      'Zero lost configs! Tip: back up all servers, passwords, and keys into one AES-256 .zilorevault file in a single click.',
+      'Smooth deployments and quiet nights! Tip: toggle Dry-Run preview in the Linux Security Center to inspect commands safely.',
+      'Happy Holidays! Tip: use the Pin button in Terminal, Monitor, Editor, VNC, or RDP to keep critical windows always on top.'
+    ]
+  };
+
   var I18N = {
     ru: {
       'meta.home.title': 'Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows',
@@ -304,6 +322,27 @@
       'aria.top': 'Наверх',
       'aria.lb.prev': 'Предыдущий скриншот',
       'aria.lb.next': 'Следующий скриншот',
+      'hero.ny': 'С наступающим 2027 годом!',
+      'ny.card.title': 'С наступающим Новым 2027 годом!',
+      'ny.card.title.fmt': 'С наступающим Новым {y} годом!',
+      'ny.card.title.arrived': 'С Новым {y} годом!',
+      'ny.card.arrivedBanner': 'С наступившим Новым {y} годом!',
+      'ny.card.desc': 'Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.',
+      'ny.cd.until': 'До Нового года:',
+      'ny.cd.d': 'дн',
+      'ny.cd.h': 'ч',
+      'ny.cd.m': 'мин',
+      'ny.cd.s': 'сек',
+      'ny.tz.local': 'Локальное',
+      'ny.tz.msk': 'МСК (UTC+3)',
+      'ny.tz.utc': 'UTC',
+      'ny.gift.btn': 'Открыть новогоднее пожелание',
+      'ny.gift.next': 'Ещё одно пожелание',
+      'footer.ny': 'С наступающим 2027 годом!',
+      'footer.ny.fmt': 'С наступающим {y} годом!',
+      'aria.festive.off': 'Выключить новогоднее оформление',
+      'aria.festive.on': 'Включить новогоднее оформление',
+      'aria.tz.switch': 'Переключить часовой пояс таймера',
       'aria.lb.close': 'Закрыть просмотр'
     },
     en: {
@@ -584,6 +623,27 @@
       'aria.top': 'Back to top',
       'aria.lb.prev': 'Previous screenshot',
       'aria.lb.next': 'Next screenshot',
+      'hero.ny': 'Happy New Year 2027!',
+      'ny.card.title': 'Happy New Year 2027!',
+      'ny.card.title.fmt': 'Countdown to {y}!',
+      'ny.card.title.arrived': 'Happy New Year {y}!',
+      'ny.card.arrivedBanner': 'Welcome to {y}!',
+      'ny.card.desc': 'Wishing you rock-solid uptime, smooth deployments, and peaceful holidays with zero midnight alerts.',
+      'ny.cd.until': 'Until New Year:',
+      'ny.cd.d': 'd',
+      'ny.cd.h': 'h',
+      'ny.cd.m': 'm',
+      'ny.cd.s': 's',
+      'ny.tz.local': 'Local',
+      'ny.tz.msk': 'MSK (UTC+3)',
+      'ny.tz.utc': 'UTC',
+      'ny.gift.btn': 'Open New Year Wish',
+      'ny.gift.next': 'Another Wish',
+      'footer.ny': 'Happy New Year 2027!',
+      'footer.ny.fmt': 'Happy New Year {y}!',
+      'aria.festive.off': 'Disable New Year decorations',
+      'aria.festive.on': 'Enable New Year decorations',
+      'aria.tz.switch': 'Switch countdown timezone',
       'aria.lb.close': 'Close viewer'
     }
   };
@@ -605,7 +665,10 @@
     lang: document.documentElement.lang === 'en' ? 'en' : 'ru',
     version: 'v1.0.0',
     setupFile: 'ZiloreConnect_Setup_v1.0.0_win-x64.exe',
-    publishedAt: ''
+    publishedAt: '',
+    giftIndex: -1,
+    cdTz: 'local',
+    cdTimerId: null
   };
 
   var lightboxState = {
@@ -649,6 +712,30 @@
     }
   }
 
+
+  function isFestiveActive() {
+    return document.documentElement.getAttribute('data-festive') !== 'off';
+  }
+
+  function syncFestiveControl() {
+    var active = isFestiveActive();
+    var dict = I18N[state.lang] || I18N.ru;
+    var btn = document.getElementById('festive-toggle');
+    if (btn) {
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      var label = active ? dict['aria.festive.off'] : dict['aria.festive.on'];
+      btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
+    }
+  }
+
+  function applyFestive(enabled) {
+    var val = enabled ? 'on' : 'off';
+    document.documentElement.setAttribute('data-festive', val);
+    safeStorageSet(window.localStorage, 'zc_festive', val);
+    syncFestiveControl();
+  }
+
   function applyTheme(theme) {
     if (theme !== 'dark' && theme !== 'light') return;
     document.documentElement.setAttribute('data-theme', theme);
@@ -690,6 +777,16 @@
       topBtn.setAttribute('aria-label', dict['aria.top']);
       topBtn.setAttribute('title', dict['aria.top']);
     }
+
+    if (state.giftIndex >= 0) {
+      var wishBox = document.getElementById('gift-wish-box');
+      var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
+      if (wishBox && !wishBox.hidden && wishes[state.giftIndex]) {
+        wishBox.textContent = wishes[state.giftIndex];
+      }
+      var giftBtnLbl = document.querySelector('#open-gift-btn span');
+      if (giftBtnLbl) giftBtnLbl.textContent = dict['ny.gift.next'];
+    }
   }
 
   function applyLanguage(lang) {
@@ -727,7 +824,9 @@
 
     updateReleaseDateText();
     syncThemeControls();
+    syncFestiveControl();
     syncLocalizedLinksAndMedia(dict);
+    refreshCountdownNow();
     var openDlg = document.getElementById('lightbox');
     if (openDlg && openDlg.open) renderLightboxSlide();
   }
@@ -1205,6 +1304,202 @@
     dlg.addEventListener('close', restoreFocusAndScroll);
   }
 
+
+  function formatLocalUtcOffset() {
+    var offMin = -new Date().getTimezoneOffset();
+    var sign = offMin >= 0 ? '+' : '-';
+    var absMin = Math.abs(offMin);
+    var hrs = Math.floor(absMin / 60);
+    var mins = absMin % 60;
+    return 'UTC' + sign + hrs + (mins > 0 ? ':' + (mins < 10 ? '0' + mins : String(mins)) : '');
+  }
+
+  function computeCountdownState(tzMode) {
+    var nowMs = Date.now();
+    var yr, mo, dy, targetMs;
+    if (tzMode === 'utc') {
+      var u = new Date(nowMs);
+      yr = u.getUTCFullYear();
+      mo = u.getUTCMonth();
+      dy = u.getUTCDate();
+      targetMs = Date.UTC(yr + 1, 0, 1, 0, 0, 0);
+    } else if (tzMode === 'msk') {
+      var mskOffsetMs = 3 * 3600 * 1000;
+      var m = new Date(nowMs + mskOffsetMs);
+      yr = m.getUTCFullYear();
+      mo = m.getUTCMonth();
+      dy = m.getUTCDate();
+      targetMs = Date.UTC(yr + 1, 0, 1, 0, 0, 0) - mskOffsetMs;
+    } else {
+      var l = new Date(nowMs);
+      yr = l.getFullYear();
+      mo = l.getMonth();
+      dy = l.getDate();
+      targetMs = new Date(yr + 1, 0, 1, 0, 0, 0).getTime();
+    }
+
+    var isCelebrationWeek = (mo === 0 && dy <= 7);
+    var displayYear = isCelebrationWeek ? yr : (yr + 1);
+    var remainingMs = Math.max(0, targetMs - nowMs);
+    return {
+      isArrived: isCelebrationWeek,
+      displayYear: displayYear,
+      remainingMs: remainingMs
+    };
+  }
+
+  function refreshCountdownNow() {
+    var cdWrap = document.getElementById('ny-countdown');
+    var arrBanner = document.getElementById('cd-arrived-banner');
+    var tzBtn = document.getElementById('cd-tz-toggle');
+    var dict = I18N[state.lang] || I18N.ru;
+    var info = computeCountdownState(state.cdTz);
+    var yrStr = String(info.displayYear);
+
+    var heroNy = document.querySelector('[data-i18n="hero.ny"]');
+    if (heroNy) heroNy.textContent = dict['footer.ny.fmt'].replace('{y}', yrStr);
+    var footNy = document.querySelectorAll('[data-i18n="footer.ny"]');
+    for (var f = 0; f < footNy.length; f++) {
+      footNy[f].textContent = dict['footer.ny.fmt'].replace('{y}', yrStr);
+    }
+
+    if (!cdWrap) return;
+
+    if (tzBtn) {
+      var tzText = state.cdTz === 'utc'
+        ? dict['ny.tz.utc']
+        : (state.cdTz === 'msk' ? dict['ny.tz.msk'] : dict['ny.tz.local'] + ' (' + formatLocalUtcOffset() + ')');
+      tzBtn.textContent = tzText;
+      tzBtn.setAttribute('aria-label', dict['aria.tz.switch']);
+      tzBtn.setAttribute('title', dict['aria.tz.switch']);
+    }
+
+    var heading = document.getElementById('holiday-heading');
+    if (info.isArrived) {
+      cdWrap.hidden = true;
+      if (arrBanner) {
+        arrBanner.hidden = false;
+        arrBanner.textContent = dict['ny.card.arrivedBanner'].replace('{y}', yrStr);
+      }
+      if (heading) heading.textContent = dict['ny.card.title.arrived'].replace('{y}', yrStr);
+      return;
+    }
+
+    cdWrap.hidden = false;
+    if (arrBanner) arrBanner.hidden = true;
+    if (heading) heading.textContent = dict['ny.card.title.fmt'].replace('{y}', yrStr);
+
+    var dEl = document.getElementById('cd-days');
+    var hEl = document.getElementById('cd-hours');
+    var mEl = document.getElementById('cd-mins');
+    var sEl = document.getElementById('cd-secs');
+    var totalSec = Math.floor(info.remainingMs / 1000);
+    var pad2 = function (v) { return v < 10 ? '0' + v : String(v); };
+    if (dEl) dEl.textContent = String(Math.floor(totalSec / 86400));
+    if (hEl) hEl.textContent = pad2(Math.floor((totalSec % 86400) / 3600));
+    if (mEl) mEl.textContent = pad2(Math.floor((totalSec % 3600) / 60));
+    if (sEl) sEl.textContent = pad2(totalSec % 60);
+  }
+
+  function scheduleNextCountdownTick() {
+    if (state.cdTimerId !== null) {
+      window.clearTimeout(state.cdTimerId);
+      state.cdTimerId = null;
+    }
+    if (document.hidden || !document.getElementById('ny-countdown')) return;
+    var delayMs = Math.max(50, 1000 - (Date.now() % 1000) + 20);
+    state.cdTimerId = window.setTimeout(function () {
+      refreshCountdownNow();
+      scheduleNextCountdownTick();
+    }, delayMs);
+  }
+
+  function initNewYearCountdownAndGift() {
+    var savedTz = safeStorageGet(window.localStorage, 'zc_cd_tz');
+    if (savedTz === 'local' || savedTz === 'msk' || savedTz === 'utc') {
+      state.cdTz = savedTz;
+    }
+
+    var tzBtn = document.getElementById('cd-tz-toggle');
+    if (tzBtn) {
+      tzBtn.addEventListener('click', function () {
+        var order = ['local', 'msk', 'utc'];
+        var idx = order.indexOf(state.cdTz);
+        state.cdTz = order[(idx + 1) % order.length];
+        safeStorageSet(window.localStorage, 'zc_cd_tz', state.cdTz);
+        refreshCountdownNow();
+        scheduleNextCountdownTick();
+      });
+    }
+
+    refreshCountdownNow();
+    scheduleNextCountdownTick();
+
+    var cardEl = document.getElementById('holiday-2027');
+    var giftBtn = document.getElementById('open-gift-btn');
+    var wishBox = document.getElementById('gift-wish-box');
+    var burstHost = document.getElementById('gift-burst-host');
+
+    var triggerGiftSurprise = function () {
+      if (!wishBox) return;
+      var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
+      state.giftIndex = (state.giftIndex + 1) % wishes.length;
+      wishBox.textContent = wishes[state.giftIndex];
+      wishBox.hidden = false;
+
+      var dict = I18N[state.lang] || I18N.ru;
+      var lbl = giftBtn ? giftBtn.querySelector('span') : null;
+      if (lbl) lbl.textContent = dict['ny.gift.next'];
+
+      if (cardEl) {
+        cardEl.classList.remove('is-gift-opening');
+        void cardEl.offsetWidth;
+        cardEl.classList.add('is-gift-opening');
+        window.setTimeout(function () { cardEl.classList.remove('is-gift-opening'); }, 950);
+      }
+
+      if (burstHost && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+        while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
+        for (var p = 1; p <= 16; p++) {
+          var sp = document.createElement('span');
+          sp.className = 'gift-spark gift-spark-' + p;
+          burstHost.appendChild(sp);
+        }
+        window.setTimeout(function () {
+          while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
+        }, 950);
+      }
+    };
+
+    if (giftBtn) giftBtn.addEventListener('click', triggerGiftSurprise);
+    var svgGifts = document.querySelectorAll('[data-gift-trigger]');
+    for (var g = 0; g < svgGifts.length; g++) {
+      svgGifts[g].addEventListener('click', triggerGiftSurprise);
+    }
+  }
+
+  function initVisibilityPause() {
+    var syncHidden = function () {
+      var isHidden = !!document.hidden;
+      document.documentElement.setAttribute('data-tab-hidden', isHidden ? 'true' : 'false');
+      if (isHidden) {
+        if (state.cdTimerId !== null) {
+          window.clearTimeout(state.cdTimerId);
+          state.cdTimerId = null;
+        }
+      } else {
+        refreshCountdownNow();
+        scheduleNextCountdownTick();
+      }
+    };
+    document.addEventListener('visibilitychange', syncHidden);
+    window.addEventListener('focus', function () {
+      refreshCountdownNow();
+      scheduleNextCountdownTick();
+    });
+    syncHidden();
+  }
+
   function initControls() {
     var themeBtn = document.getElementById('theme-toggle');
     if (themeBtn) {
@@ -1219,10 +1514,19 @@
         applyLanguage(state.lang === 'ru' ? 'en' : 'ru');
       });
     }
+
+    var festiveBtn = document.getElementById('festive-toggle');
+    if (festiveBtn) {
+      festiveBtn.addEventListener('click', function () {
+        applyFestive(!isFestiveActive());
+      });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    initVisibilityPause();
     initControls();
+    initNewYearCountdownAndGift();
     applyLanguage(state.lang);
     initCopyButtons();
     initShowcaseAccessibility();

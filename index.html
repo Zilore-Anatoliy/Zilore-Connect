@@ -41,6 +41,7 @@
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
+  <div class="snow-layer" aria-hidden="true"><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span></div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -59,6 +60,9 @@
       </nav>
 
       <div class="header-actions">
+        <button id="festive-toggle" class="ctrl-btn ctrl-btn-festive" type="button" aria-label="Выключить новогоднее оформление" aria-pressed="true">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg>
+        </button>
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
         <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
           <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
@@ -70,6 +74,7 @@
         </a>
       </div>
     </div>
+    <div class="garland-strip" aria-hidden="true"><div class="garland-track"><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span><span class="g-node"><span class="g-lamp g-gold"></span></span><span class="g-node"><span class="g-lamp g-cyan"></span></span><span class="g-node"><span class="g-lamp g-emerald"></span></span><span class="g-node"><span class="g-lamp g-ruby"></span></span></div></div>
   </header>
 
   <main id="main">
@@ -82,6 +87,10 @@
               <span class="eyebrow-dot" aria-hidden="true"></span>
               <span data-i18n="hero.eyebrow">Windows 10 / 11 · Постквантовый SSH</span>
             </div>
+            <a class="eyebrow eyebrow-festive festive-only" href="#holiday-2027">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-gift"></use></svg>
+              <span data-i18n="hero.ny">С наступающим 2027 годом!</span>
+            </a>
           </div>
 
           <h1 class="hero-title" data-i18n="hero.title">Единая рабочая станция SSH, SFTP и DevOps</h1>
@@ -631,6 +640,187 @@
           </div>
 
           <aside class="faq-aside">
+            <div id="holiday-2027" class="holiday-card festive-only">
+              <div class="holiday-scene-wrap">
+                <svg class="holiday-scene-svg" viewBox="0 0 360 218" role="img" aria-label="Анимированная новогодняя ёлка с гирляндами и подарками">
+                  <defs>
+                    <radialGradient id="ny-bg-glow" cx="50%" cy="46%" r="50%">
+                      <stop offset="0%" stop-color="#fde047" stop-opacity="0.24"/>
+                      <stop offset="45%" stop-color="#60cdff" stop-opacity="0.16"/>
+                      <stop offset="100%" stop-color="#60cdff" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="ny-star-aura" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+                      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.32"/>
+                      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="ny-tr-1" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#059669"/>
+                    </linearGradient>
+                    <linearGradient id="ny-tr-2" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#047857"/>
+                    </linearGradient>
+                    <linearGradient id="ny-tr-3" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#065f46"/>
+                    </linearGradient>
+                    <linearGradient id="ny-tr-4" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#047857"/><stop offset="100%" stop-color="#064e3b"/>
+                    </linearGradient>
+                    <linearGradient id="ny-star-g" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fef08a"/><stop offset="100%" stop-color="#f59e0b"/>
+                    </linearGradient>
+                    <linearGradient id="ny-gb-1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#005fb8"/>
+                    </linearGradient>
+                    <linearGradient id="ny-gb-2" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fb7185"/><stop offset="100%" stop-color="#be123c"/>
+                    </linearGradient>
+                    <linearGradient id="ny-gb-3" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fcd34d"/><stop offset="100%" stop-color="#d97706"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Soft Ambient Winter Halo & Snow Drift -->
+                  <ellipse cx="180" cy="104" rx="156" ry="88" fill="url(#ny-bg-glow)"/>
+                  <ellipse cx="180" cy="198" rx="146" ry="13" fill="#94a3b8" fill-opacity="0.22"/>
+                  <ellipse cx="180" cy="196" rx="116" ry="8" fill="#e2e8f0" fill-opacity="0.25"/>
+
+                  <!-- Balanced Left & Right Pine Corner Sprigs (Zero Overlap with Tree!) -->
+                  <g opacity="0.88">
+                    <path d="M4,8 Q46,12 88,6 Q58,22 28,22 Z" fill="#059669"/>
+                    <g class="ny-bauble-sway">
+                      <line x1="36" y1="14" x2="36" y2="28" stroke="#facc15" stroke-width="1.2"/>
+                      <circle cx="36" cy="35" r="7.5" fill="#fb7185"/>
+                      <circle cx="33.5" cy="32.5" r="2" fill="#ffffff" opacity="0.55"/>
+                    </g>
+                    <path d="M356,8 Q314,12 272,6 Q302,22 332,22 Z" fill="#059669"/>
+                    <g class="ny-bauble-sway-alt">
+                      <line x1="324" y1="14" x2="324" y2="28" stroke="#facc15" stroke-width="1.2"/>
+                      <circle cx="324" cy="35" r="7.5" fill="#38bdf8"/>
+                      <circle cx="321.5" cy="32.5" r="2" fill="#ffffff" opacity="0.55"/>
+                    </g>
+                  </g>
+
+                  <!-- Twinkling Sky Stars -->
+                  <path class="ny-sparkle-1" d="M74,48 L76.2,54 L82,56 L76.2,58 L74,64 L71.8,58 L66,56 L71.8,54 Z" fill="#fde047"/>
+                  <path class="ny-sparkle-2" d="M286,44 L288.2,50 L294,52 L288.2,54 L286,60 L283.8,54 L278,52 L283.8,50 Z" fill="#60cdff"/>
+                  <circle class="ny-twinkle-2" cx="98" cy="28" r="2.1" fill="#60cdff"/>
+                  <circle class="ny-twinkle-4" cx="262" cy="28" r="2.1" fill="#fde047"/>
+                  <circle class="ny-twinkle-1" cx="54" cy="108" r="1.8" fill="#e2e8f0"/>
+                  <circle class="ny-twinkle-3" cx="306" cy="106" r="1.8" fill="#4ade80"/>
+
+                  <!-- Spruce Trunk -->
+                  <rect x="168" y="164" width="24" height="28" rx="4" fill="#78350f"/>
+                  <rect x="172" y="164" width="6" height="28" rx="2" fill="#92400e" opacity="0.7"/>
+
+                  <!-- 4-Tier Frosted Spruce Tree -->
+                  <path d="M180,104 L106,176 Q102,181 110,181 H250 Q258,181 254,176 Z" fill="url(#ny-tr-4)"/>
+                  <path d="M180,78 L118,144 Q114,149 122,149 H238 Q246,149 242,144 Z" fill="url(#ny-tr-3)"/>
+                  <path d="M180,54 L132,114 Q128,119 136,119 H224 Q232,119 228,114 Z" fill="url(#ny-tr-2)"/>
+                  <path d="M180,32 L146,84 Q143,89 150,89 H210 Q217,89 214,84 Z" fill="url(#ny-tr-1)"/>
+
+                  <!-- Frosted Snow Caps -->
+                  <path d="M146,84 Q163,79 180,86 Q197,79 214,84 Q212,88 206,88 Q191,83 180,88 Q169,83 154,88 Q148,88 146,84 Z" fill="#f8fafc" opacity="0.34"/>
+                  <path d="M132,114 Q156,108 180,116 Q204,108 228,114 Q226,118 220,118 Q200,112 180,118 Q160,112 140,118 Q134,118 132,114 Z" fill="#f8fafc" opacity="0.28"/>
+                  <path d="M118,144 Q149,138 180,146 Q211,138 242,144 Q240,148 234,148 Q207,142 180,148 Q153,142 126,148 Q120,148 118,144 Z" fill="#f8fafc" opacity="0.24"/>
+
+                  <!-- Animated Flowing Garland Strands -->
+                  <path class="ny-garland-arc" d="M152,76 Q180,90 208,76" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                  <path class="ny-garland-arc" d="M138,108 Q180,126 222,108" fill="none" stroke="#60cdff" stroke-width="2.4" stroke-linecap="round"/>
+                  <path class="ny-garland-arc" d="M124,138 Q180,160 236,138" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                  <path class="ny-garland-arc" d="M112,168 Q180,186 248,168" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round"/>
+
+                  <!-- Staggered Twinkling Ornaments -->
+                  <g class="ny-twinkle-1">
+                    <circle cx="164" cy="68" r="4.3" fill="#fb7185"/><circle cx="162.7" cy="66.6" r="1.2" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="146" cy="132" r="5" fill="#60cdff"/><circle cx="144.4" cy="130.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+                    <circle cx="222" cy="164" r="4.8" fill="#fde047"/><circle cx="220.5" cy="162.5" r="1.3" fill="#ffffff" opacity="0.85"/>
+                  </g>
+                  <g class="ny-twinkle-2">
+                    <circle cx="196" cy="72" r="4.1" fill="#60cdff"/><circle cx="194.8" cy="70.6" r="1.2" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="182" cy="100" r="4.5" fill="#fb7185"/><circle cx="180.7" cy="98.6" r="1.3" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="134" cy="164" r="4.9" fill="#fde047"/><circle cx="132.5" cy="162.5" r="1.3" fill="#ffffff" opacity="0.85"/>
+                  </g>
+                  <g class="ny-twinkle-3">
+                    <circle cx="154" cy="102" r="4.6" fill="#fde047"/><circle cx="152.5" cy="100.5" r="1.3" fill="#ffffff" opacity="0.85"/>
+                    <circle cx="208" cy="134" r="4.8" fill="#fb7185"/><circle cx="206.5" cy="132.5" r="1.3" fill="#ffffff" opacity="0.85"/>
+                    <circle cx="166" cy="162" r="4.6" fill="#c084fc"/><circle cx="164.6" cy="160.5" r="1.2" fill="#ffffff" opacity="0.8"/>
+                  </g>
+                  <g class="ny-twinkle-4">
+                    <circle cx="208" cy="104" r="4.5" fill="#c084fc"/><circle cx="206.6" cy="102.5" r="1.2" fill="#ffffff" opacity="0.8"/>
+                    <circle cx="176" cy="132" r="5" fill="#fde047"/><circle cx="174.4" cy="130.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+                    <circle cx="196" cy="164" r="5" fill="#60cdff"/><circle cx="194.4" cy="162.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+                  </g>
+
+                  <!-- Breathing Glowing Star Topper -->
+                  <circle class="ny-halo-pulse" cx="180" cy="27" r="24" fill="url(#ny-star-aura)"/>
+                  <polygon class="ny-star-pulse" points="180,10 184.8,21 196.6,22.2 187.8,30.1 190.4,41.6 180,35.6 169.6,41.6 172.2,30.1 163.4,22.2 175.2,21" fill="url(#ny-star-g)"/>
+
+                  <!-- Interactive Animated Gift Box 1 (Left — Corporate Blue) -->
+                  <g class="ny-gift-group" data-gift-trigger="1" transform="translate(64,152)">
+                    <rect x="0" y="10" width="48" height="34" rx="5" fill="url(#ny-gb-1)"/>
+                    <rect x="20" y="10" width="8" height="34" fill="#fde047"/>
+                    <g class="ny-gift-lid">
+                      <rect x="-2" y="2" width="52" height="10" rx="3.5" fill="#60cdff"/>
+                      <rect x="20" y="2" width="8" height="10" fill="#fde047"/>
+                      <path d="M24,2 C18,-5 11,-3 14,2 M24,2 C30,-5 37,-3 34,2" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                    </g>
+                  </g>
+
+                  <!-- Interactive Animated Gift Box 2 (Right — Festive Ruby) -->
+                  <g class="ny-gift-group" data-gift-trigger="1" transform="translate(248,156)">
+                    <rect x="0" y="9" width="46" height="31" rx="5" fill="url(#ny-gb-2)"/>
+                    <rect x="19" y="9" width="8" height="31" fill="#ffffff" opacity="0.94"/>
+                    <g class="ny-gift-lid ny-gift-lid-alt">
+                      <rect x="-2" y="1" width="50" height="9" rx="3.5" fill="#fda4af"/>
+                      <rect x="19" y="1" width="8" height="9" fill="#ffffff" opacity="0.94"/>
+                      <path d="M23,1 C17,-5 11,-3 13,1 M23,1 C29,-5 35,-3 33,1" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round"/>
+                    </g>
+                  </g>
+
+                  <!-- Interactive Animated Gift Box 3 (Center-Right — Warm Gold) -->
+                  <g class="ny-gift-group" data-gift-trigger="1" transform="translate(206,170)">
+                    <rect x="0" y="6" width="34" height="23" rx="4" fill="url(#ny-gb-3)"/>
+                    <rect x="14" y="6" width="6" height="23" fill="#be123c"/>
+                    <g class="ny-gift-lid">
+                      <rect x="-1" y="0" width="36" height="7" rx="3" fill="#fef08a"/>
+                      <rect x="14" y="0" width="6" height="7" fill="#be123c"/>
+                      <path d="M17,0 C13,-4 9,-2 11,0 M17,0 C21,-4 25,-2 23,0" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <h3 id="holiday-heading" data-i18n="ny.card.title">С наступающим Новым 2027 годом!</h3>
+              <p data-i18n="ny.card.desc">
+                Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.
+              </p>
+
+              <div class="cd-header">
+                <span id="cd-target-label" data-i18n="ny.cd.until">До Нового года:</span>
+                <button id="cd-tz-toggle" class="cd-tz-btn" type="button" aria-label="Переключить часовой пояс таймера">Локальное</button>
+              </div>
+
+              <div id="ny-countdown" class="countdown-row" aria-label="Обратный отсчёт до Нового года">
+                <div class="cd-cell"><span id="cd-days" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.d">дн</span></div>
+                <div class="cd-cell"><span id="cd-hours" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.h">ч</span></div>
+                <div class="cd-cell"><span id="cd-mins" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.m">мин</span></div>
+                <div class="cd-cell"><span id="cd-secs" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.s">сек</span></div>
+              </div>
+
+              <div id="cd-arrived-banner" class="cd-arrived-banner" hidden data-i18n="ny.card.arrivedBanner">
+                С наступившим Новым годом!
+              </div>
+
+              <div class="gift-action-wrap">
+                <div id="gift-burst-host" class="gift-burst-host" aria-hidden="true"></div>
+                <button id="open-gift-btn" class="btn btn-secondary btn-sm gift-btn" type="button">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-gift"></use></svg>
+                  <span data-i18n="ny.gift.btn">Открыть новогоднее пожелание</span>
+                </button>
+                <div id="gift-wish-box" class="gift-wish-box" role="status" aria-live="polite" hidden></div>
+              </div>
+            </div>
+
             <div class="support-card">
               <h3 data-i18n="sup.title">Документация и поддержка</h3>
               <p data-i18n="sup.desc">Руководства, горячие клавиши, политика безопасности и прямая связь с разработчиком.</p>
@@ -713,6 +903,7 @@
 
       <div class="footer-bottom">
         <span>© 2026 Zilore · <span data-i18n="footer.rights">Все права защищены</span></span>
+        <span class="footer-festive festive-only"><svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg><span data-i18n="footer.ny">С наступающим 2027 годом!</span></span>
         <span><a href="https://zilore.app" target="_blank" rel="noopener noreferrer">zilore.app</a> · <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">GitHub Releases</a></span>
       </div>
     </div>

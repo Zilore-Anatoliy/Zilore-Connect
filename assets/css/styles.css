@@ -1807,3 +1807,525 @@ a:hover {
     border: 1px solid CanvasText;
   }
 }
+
+/* ==========================================================================
+   Stage 2: New Year 2027 Pro Festive Layer (Animated SVG Tree, Gifts,
+   Responsive Garland, Lightweight 20-Flake Snow, Drift-Free Timezone Timer)
+   ========================================================================== */
+:root {
+  --snow-color: rgba(236, 246, 255, 0.8);
+  --garland-wire: rgba(154, 168, 188, 0.45);
+  --garland-pine: #0f7655;
+  --festive-card-bg: linear-gradient(155deg, rgba(16, 58, 48, 0.56), rgba(26, 36, 56, 0.84));
+  --festive-card-border: rgba(96, 205, 255, 0.36);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --snow-color: rgba(0, 103, 192, 0.34);
+    --garland-wire: rgba(71, 85, 105, 0.4);
+    --garland-pine: #047857;
+    --festive-card-bg: linear-gradient(155deg, #ebf8f3, #ebf3fd);
+    --festive-card-border: rgba(0, 95, 184, 0.28);
+  }
+}
+
+:root[data-theme="light"] {
+  --snow-color: rgba(0, 103, 192, 0.34);
+  --garland-wire: rgba(71, 85, 105, 0.4);
+  --garland-pine: #047857;
+  --festive-card-bg: linear-gradient(155deg, #ebf8f3, #ebf3fd);
+  --festive-card-border: rgba(0, 95, 184, 0.28);
+}
+
+.ctrl-btn-festive[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--border-glow);
+  background: var(--bg-subcard);
+}
+
+.eyebrow-festive {
+  color: var(--gold);
+  background: var(--gold-bg);
+  border-color: var(--gold-border);
+}
+
+.eyebrow-festive:hover {
+  text-decoration: none;
+  border-color: var(--gold);
+}
+
+/* --- Lightweight 20-Flake GPU Parallax Snowfall --- */
+.snow-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -18px;
+  border-radius: 50%;
+  background: var(--snow-color);
+  will-change: transform, opacity;
+  animation-name: zc-snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.snowflake-crystal {
+  border-radius: 0;
+  background: transparent;
+  color: var(--snow-color);
+  animation-name: zc-snow-crystal;
+}
+
+.snowflake-crystal svg {
+  width: 100%;
+  height: 100%;
+}
+
+.snowflake:nth-child(1) { left: 4%; width: 4px; height: 4px; animation-duration: 15.5s; animation-delay: -1.2s; --drift: 16px; --peak-op: 0.44; }
+.snowflake:nth-child(2) { left: 16%; width: 5px; height: 5px; animation-duration: 16.8s; animation-delay: -7.4s; --drift: -15px; --peak-op: 0.42; }
+.snowflake:nth-child(3) { left: 28%; width: 4px; height: 4px; animation-duration: 14.4s; animation-delay: -3.5s; --drift: 14px; --peak-op: 0.46; }
+.snowflake:nth-child(4) { left: 41%; width: 5px; height: 5px; animation-duration: 17.2s; animation-delay: -10.1s; --drift: -18px; --peak-op: 0.4; }
+.snowflake:nth-child(5) { left: 55%; width: 4px; height: 4px; animation-duration: 15.0s; animation-delay: -5.2s; --drift: 16px; --peak-op: 0.44; }
+.snowflake:nth-child(6) { left: 69%; width: 5px; height: 5px; animation-duration: 16.4s; animation-delay: -12.0s; --drift: -14px; --peak-op: 0.44; }
+.snowflake:nth-child(7) { left: 82%; width: 4px; height: 4px; animation-duration: 14.8s; animation-delay: -2.6s; --drift: 17px; --peak-op: 0.42; }
+.snowflake:nth-child(8) { left: 94%; width: 5px; height: 5px; animation-duration: 17.0s; animation-delay: -8.8s; --drift: -16px; --peak-op: 0.4; }
+.snowflake:nth-child(9) { left: 9%; width: 6px; height: 6px; animation-duration: 11.4s; animation-delay: -0.8s; --drift: 22px; --peak-op: 0.78; }
+.snowflake:nth-child(10) { left: 24%; width: 5px; height: 5px; animation-duration: 10.6s; animation-delay: -4.6s; --drift: -18px; --peak-op: 0.74; }
+.snowflake:nth-child(11) { left: 46%; width: 6px; height: 6px; animation-duration: 12.2s; animation-delay: -7.9s; --drift: 20px; --peak-op: 0.78; }
+.snowflake:nth-child(12) { left: 62%; width: 5px; height: 5px; animation-duration: 10.8s; animation-delay: -2.4s; --drift: -20px; --peak-op: 0.74; }
+.snowflake:nth-child(13) { left: 77%; width: 6px; height: 6px; animation-duration: 11.9s; animation-delay: -6.1s; --drift: 22px; --peak-op: 0.78; }
+.snowflake:nth-child(14) { left: 90%; width: 5px; height: 5px; animation-duration: 11.0s; animation-delay: -9.2s; --drift: -18px; --peak-op: 0.75; }
+.snowflake:nth-child(15) { left: 12%; width: 13px; height: 13px; animation-duration: 9.8s; animation-delay: -2.2s; --drift: 26px; --peak-op: 0.88; }
+.snowflake:nth-child(16) { left: 33%; width: 12px; height: 12px; animation-duration: 10.6s; animation-delay: -6.5s; --drift: -24px; --peak-op: 0.86; }
+.snowflake:nth-child(17) { left: 51%; width: 14px; height: 14px; animation-duration: 10.0s; animation-delay: -4.0s; --drift: 24px; --peak-op: 0.9; }
+.snowflake:nth-child(18) { left: 67%; width: 12px; height: 12px; animation-duration: 9.4s; animation-delay: -8.1s; --drift: -22px; --peak-op: 0.86; }
+.snowflake:nth-child(19) { left: 84%; width: 13px; height: 13px; animation-duration: 10.4s; animation-delay: -1.6s; --drift: 26px; --peak-op: 0.88; }
+.snowflake:nth-child(20) { left: 96%; width: 11px; height: 11px; animation-duration: 9.6s; animation-delay: -5.3s; --drift: -20px; --peak-op: 0.84; }
+
+@keyframes zc-snow-fall {
+  0% { transform: translate3d(0, -14px, 0); opacity: 0; }
+  12% { opacity: var(--peak-op, 0.76); }
+  86% { opacity: var(--peak-op, 0.76); }
+  100% { transform: translate3d(var(--drift, 16px), 104vh, 0); opacity: 0; }
+}
+
+@keyframes zc-snow-crystal {
+  0% { transform: translate3d(0, -18px, 0) rotate(0deg); opacity: 0; }
+  12% { opacity: var(--peak-op, 0.88); }
+  50% { transform: translate3d(var(--drift, 24px), 52vh, 0) rotate(180deg); }
+  88% { opacity: var(--peak-op, 0.85); }
+  100% { transform: translate3d(0, 105vh, 0) rotate(360deg); opacity: 0; }
+}
+
+/* --- Truly Responsive Non-Clipping Header Garland (320px -> 4K) --- */
+.garland-strip {
+  position: relative;
+  height: 22px;
+  overflow: hidden;
+  pointer-events: none;
+  border-top: 1px solid rgba(128, 142, 164, 0.14);
+  background: linear-gradient(180deg, rgba(15, 118, 85, 0.08), transparent);
+}
+
+.garland-track {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  height: 22px;
+  padding-inline: 12px;
+  position: relative;
+}
+
+.garland-track::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 2px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--garland-wire) 6%, var(--garland-wire) 94%, transparent);
+}
+
+.g-node {
+  position: relative;
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.g-node::before {
+  content: "";
+  width: 1px;
+  height: 5px;
+  background: var(--garland-wire);
+}
+
+.g-node::after {
+  content: "";
+  width: 4px;
+  height: 3px;
+  border-radius: 1px;
+  background: #8a95a8;
+}
+
+.g-lamp {
+  width: 7px;
+  height: 9px;
+  border-radius: 50% 50% 52% 52%;
+  animation: zc-lamp-glow 2.8s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.g-gold { background: #facc15; box-shadow: 0 0 8px rgba(250, 204, 21, 0.72); animation-delay: 0s; }
+.g-cyan { background: #38bdf8; box-shadow: 0 0 8px rgba(56, 189, 248, 0.72); animation-delay: 0.7s; }
+.g-emerald { background: #4ade80; box-shadow: 0 0 8px rgba(74, 222, 128, 0.72); animation-delay: 1.4s; }
+.g-ruby { background: #fb7185; box-shadow: 0 0 8px rgba(251, 113, 133, 0.72); animation-delay: 2.1s; }
+
+/* Responsive bulb density so spacing is balanced on every viewport without clipping */
+@media (max-width: 1280px) {
+  .g-node:nth-child(n+21) { display: none; }
+}
+@media (max-width: 900px) {
+  .g-node:nth-child(n+15) { display: none; }
+}
+@media (max-width: 640px) {
+  .g-node:nth-child(n+10) { display: none; }
+}
+
+@keyframes zc-lamp-glow {
+  0%, 100% { opacity: 0.48; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+/* --- Corporate New Year 2027 Card + Fully Animated Inline SVG Scene --- */
+.holiday-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--festive-card-bg);
+  border: 1px solid var(--festive-card-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.holiday-scene-wrap {
+  width: 100%;
+  max-width: 310px;
+  margin: 0 auto;
+}
+
+.holiday-scene-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Live GPU SVG animations inside the inline spruce tree & gifts */
+.ny-halo-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: zc-ny-halo 3.6s ease-in-out infinite;
+}
+
+.ny-star-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: zc-ny-star 3.2s ease-in-out infinite;
+}
+
+.ny-twinkle-1 { animation: zc-ny-twinkle 2.4s ease-in-out infinite; animation-delay: 0s; }
+.ny-twinkle-2 { animation: zc-ny-twinkle 2.4s ease-in-out infinite; animation-delay: 0.6s; }
+.ny-twinkle-3 { animation: zc-ny-twinkle 2.4s ease-in-out infinite; animation-delay: 1.2s; }
+.ny-twinkle-4 { animation: zc-ny-twinkle 2.4s ease-in-out infinite; animation-delay: 1.8s; }
+
+.ny-garland-arc {
+  stroke-dasharray: 5 5;
+  animation: zc-garland-flow 6s linear infinite;
+}
+
+.ny-sparkle-1 { transform-box: fill-box; transform-origin: center; animation: zc-sparkle-pop 3s ease-in-out infinite; }
+.ny-sparkle-2 { transform-box: fill-box; transform-origin: center; animation: zc-sparkle-pop 3.4s ease-in-out infinite 1.2s; }
+
+.ny-bauble-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: zc-bauble-sway 4.4s ease-in-out infinite;
+}
+
+.ny-bauble-sway-alt {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: zc-bauble-sway 5s ease-in-out infinite -2.1s;
+}
+
+.ny-gift-group {
+  cursor: pointer;
+}
+
+.ny-gift-lid {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: transform 0.35s cubic-bezier(0.22, 1.28, 0.36, 1);
+}
+
+.holiday-card.is-gift-opening .ny-gift-lid,
+.ny-gift-group:hover .ny-gift-lid {
+  transform: translateY(-6px) rotate(-6deg);
+}
+
+.holiday-card.is-gift-opening .ny-gift-lid-alt,
+.ny-gift-group:hover .ny-gift-lid-alt {
+  transform: translateY(-6px) rotate(6deg);
+}
+
+@keyframes zc-ny-halo {
+  0%, 100% { opacity: 0.45; transform: scale(0.92); }
+  50% { opacity: 0.95; transform: scale(1.12); }
+}
+
+@keyframes zc-ny-star {
+  0%, 100% { transform: scale(0.96) rotate(-2deg); }
+  50% { transform: scale(1.06) rotate(2deg); }
+}
+
+@keyframes zc-ny-twinkle {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+@keyframes zc-garland-flow {
+  to { stroke-dashoffset: -40; }
+}
+
+@keyframes zc-sparkle-pop {
+  0%, 100% { opacity: 0.35; transform: scale(0.75); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes zc-bauble-sway {
+  0%, 100% { transform: rotate(-3.5deg); }
+  50% { transform: rotate(3.5deg); }
+}
+
+.holiday-card h3 {
+  margin: 0;
+  font-size: 1.06rem;
+  color: var(--text-primary);
+}
+
+.holiday-card p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+}
+
+/* --- Drift-Free Countdown + Timezone Switcher --- */
+.cd-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.cd-tz-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 9px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.cd-tz-btn:hover {
+  border-color: var(--accent);
+  background: var(--bg-elevated);
+}
+
+.countdown-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  width: 100%;
+}
+
+.countdown-row[hidden] {
+  display: none;
+}
+
+.cd-cell {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 7px 4px;
+}
+
+.cd-num {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-lbl {
+  display: block;
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.cd-arrived-banner {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--gold-bg);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.cd-arrived-banner[hidden] {
+  display: none;
+}
+
+.gift-action-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.gift-btn {
+  width: 100%;
+  min-height: 40px;
+}
+
+.gift-wish-box {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  text-align: left;
+  animation: zc-wish-pop 0.25s ease-out;
+}
+
+.gift-wish-box[hidden] {
+  display: none;
+}
+
+@keyframes zc-wish-pop {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.gift-burst-host {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.gift-spark {
+  position: absolute;
+  left: -4px;
+  top: -4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  opacity: 0;
+  animation: zc-spark-fly 0.85s cubic-bezier(0.16, 0.84, 0.44, 1) forwards;
+}
+
+.gift-spark-1 { --tx: -94px; --ty: -76px; --rot: -145deg; background: #facc15; }
+.gift-spark-2 { --tx: -70px; --ty: -96px; --rot: 125deg; background: #38bdf8; }
+.gift-spark-3 { --tx: -46px; --ty: -84px; --rot: -95deg; background: #fb7185; }
+.gift-spark-4 { --tx: -22px; --ty: -104px; --rot: 160deg; background: #4ade80; }
+.gift-spark-5 { --tx: 0px; --ty: -112px; --rot: -180deg; background: #facc15; }
+.gift-spark-6 { --tx: 22px; --ty: -102px; --rot: 145deg; background: #c084fc; }
+.gift-spark-7 { --tx: 46px; --ty: -86px; --rot: -120deg; background: #38bdf8; }
+.gift-spark-8 { --tx: 70px; --ty: -94px; --rot: 170deg; background: #fb7185; }
+.gift-spark-9 { --tx: 94px; --ty: -74px; --rot: -150deg; background: #4ade80; }
+.gift-spark-10 { --tx: -82px; --ty: -46px; --rot: 110deg; background: #c084fc; }
+.gift-spark-11 { --tx: -52px; --ty: -56px; --rot: -130deg; background: #4ade80; }
+.gift-spark-12 { --tx: -18px; --ty: -64px; --rot: 90deg; background: #fb7185; }
+.gift-spark-13 { --tx: 18px; --ty: -66px; --rot: -115deg; background: #facc15; }
+.gift-spark-14 { --tx: 54px; --ty: -54px; --rot: 135deg; background: #38bdf8; }
+.gift-spark-15 { --tx: 82px; --ty: -46px; --rot: -165deg; background: #fde047; }
+.gift-spark-16 { --tx: 0px; --ty: -76px; --rot: 200deg; background: #ffffff; }
+
+@keyframes zc-spark-fly {
+  0% { transform: translate3d(0, 0, 0) scale(0.5) rotate(0deg); opacity: 1; }
+  75% { opacity: 0.95; }
+  100% { transform: translate3d(var(--tx), var(--ty), 0) scale(1.1) rotate(var(--rot)); opacity: 0; }
+}
+
+.footer-festive {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* Pause all festive animations when tab is hidden or festive mode is off */
+:root[data-tab-hidden="true"] .snowflake,
+:root[data-tab-hidden="true"] .g-lamp,
+:root[data-tab-hidden="true"] .ny-halo-pulse,
+:root[data-tab-hidden="true"] .ny-star-pulse,
+:root[data-tab-hidden="true"] .ny-twinkle-1,
+:root[data-tab-hidden="true"] .ny-twinkle-2,
+:root[data-tab-hidden="true"] .ny-twinkle-3,
+:root[data-tab-hidden="true"] .ny-twinkle-4,
+:root[data-tab-hidden="true"] .ny-garland-arc,
+:root[data-tab-hidden="true"] .ny-sparkle-1,
+:root[data-tab-hidden="true"] .ny-sparkle-2,
+:root[data-tab-hidden="true"] .ny-bauble-sway,
+:root[data-tab-hidden="true"] .ny-bauble-sway-alt {
+  animation-play-state: paused !important;
+}
+
+:root[data-festive="off"] .snow-layer,
+:root[data-festive="off"] .garland-strip,
+:root[data-festive="off"] .festive-only {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow-layer { display: none !important; }
+}
