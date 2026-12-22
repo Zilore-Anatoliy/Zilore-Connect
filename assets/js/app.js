@@ -101,9 +101,9 @@
       'f1.title': 'Быстрый нативный терминал',
       'f1.desc': 'Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.',
       'f1.tag': 'SSH · Локальная консоль · Авто-переподключение',
-      'f2.title': 'Двухпанельный SFTP',
-      'f2.desc': 'Удобная адресная строка Ctrl+L, сравнение папок, групповое переименование, докачка после обрывов и бережная работа с любыми дисками — NVMe, SSD и HDD.',
-      'f2.tag': 'Быстрая передача · Сравнение · Докачка',
+      'f2.title': 'Двухпанельный SFTP и диск Windows',
+      'f2.desc': 'Подключение сервера как буквы диска Windows (Z:–N:) через встроенный WebDAV без драйверов или опциональный WinFsp, закрепление на постоянно, Drag-Out в Проводник, прямой FXP и откат на SCP.',
+      'f2.tag': 'Диск Z: · Drag-Out · Direct FXP · SCP',
       'f3.title': 'Монитор, Docker, Cron и UFW',
       'f3.desc': 'Живые графики процессора, памяти, дисков и сети, список процессов, управление контейнерами Docker, службами systemd, задачами Cron и правилами файрвола.',
       'f3.tag': 'Мониторинг · Контейнеры · Файрвол',
@@ -165,7 +165,7 @@
       's3.title': 'Изолированная защита расширений',
       's3.desc': 'Подключаемые модули работают в отдельной песочнице с ограниченными правами, контролем памяти и проверкой цифровой подписи — расширение не может вмешаться в основную программу.',
       's4.title': 'Проверка подлинности и ноль телеметрии',
-      's4.desc': 'Каждый выпуск публикуется с контрольными суммами SHA-256, а встроенное обновление всегда сверяет целостность файла до запуска. Никакого скрытого сбора данных.',
+      's4.desc': 'Каждый выпуск публикуется с контрольными суммами SHA-256 и публичным сертификатом издателя для GPO. Встроенное обновление сверяет подпись и хеш до запуска — ноль телеметрии.',
 
       'dl.kicker': 'Загрузка и установка',
       'dl.title.prefix': 'Скачать Zilore Connect ',
@@ -180,7 +180,7 @@
       'dl.port.btn': 'Скачать Portable ZIP',
       'dl.ent.badge': 'Для компаний',
       'dl.ent.title': 'MSI, модули и CLI',
-      'dl.ent.desc': 'Корпоративный пакет MSI с политиками GPO, набор из 15 подключаемых модулей и консольная утилита zilore-cli.',
+      'dl.ent.desc': 'Корпоративный пакет MSI с политиками GPO, публичный сертификат издателя (.cer), 15 модулей и утилита zilore-cli.',
       'dl.ent.btn': 'Все файлы релиза',
 
       'verify.title': 'Проверка подлинности файла (SHA-256 в PowerShell)',
@@ -190,6 +190,7 @@
       'verify.copied': 'Скопировано',
       'verify.selectHint': 'Выделено (Ctrl+C)',
       'verify.sums': 'Сверить с SHA256SUMS.txt на GitHub',
+      'verify.cert': 'Публичный сертификат (.cer для GPO)',
       'verify.notes': 'Что нового в v1.0.0',
       'verify.docs': 'Документация и клавиши',
 
@@ -221,7 +222,7 @@
       'docs.s2.t': 'Добавьте сервер и ключи',
       'docs.s2.d': 'Откройте «Настройки → Серверы» (Ctrl+,), укажите адрес, логин и SSH-ключ или пароль. Поддерживаются ProxyJump и Windows SSH-Agent.',
       'docs.s3.t': 'Управляйте в одном окне',
-      'docs.s3.d': 'Передавайте файлы в двухпанельном SFTP, открывайте консоль, монитор сервера или Центр безопасности Linux — всё синхронизировано по текущей сессии.',
+      'docs.s3.d': 'Передавайте файлы в двухпанельном SFTP, подключайте сервер как сетевой диск Windows (Z:–N:), открывайте консоль, монитор или Центр безопасности Linux в одном окне.',
       'docs.keys.title': 'Основные горячие клавиши',
       'docs.keys.desc': 'Большинство действий в Zilore Connect выполняется без отрыва рук от клавиатуры.',
       'docs.col.key': 'Сочетание',
@@ -235,7 +236,7 @@
       'docs.k7': 'Открыть встроенное офлайн-руководство / полный справочник клавиш',
       'docs.corp.title': 'Перенос профилей и корпоративное развёртывание',
       'docs.c1': 'Бэкап всех серверов: в разделе «Настройки → Серверы» или по правому клику на списке серверов выберите «Бэкап» — создаётся один зашифрованный файл .zilorevault (AES-256) со всеми адресами, логинами, паролями и ключами.',
-      'docs.c2': 'Для корпоративных сетей: доступен MSI-пакет, шаблоны групповых политик Windows (ADMX/ADML), консольная утилита zilore-cli и собственный сервер командных секретов Zilore TeamVault.',
+      'docs.c2': 'Для корпоративных сетей: MSI-пакет, шаблоны GPO (ADMX/ADML), публичный сертификат ZiloreConnect_Publisher.cer, консольная утилита zilore-cli и сервер секретов Zilore TeamVault.',
       'docs.c3': 'Полные текстовые руководства также доступны в репозитории GitHub для офлайн-чтения и печати.',
       'docs.btn.user': 'Полное руководство (Markdown)',
       'docs.btn.admin': 'Руководство администратора (GPO / MSI)',
@@ -263,9 +264,9 @@
       'chg.s1.2': 'Предиктивный локальный ввод при высокой задержке сети, мгновенная проверка канала при смене Wi-Fi/VPN и авто-подхват сессий tmux.',
       'chg.s1.3': 'Выносное окно терминала с закреплением поверх окон (Pin), локальная консоль и распознавание QR-кодов.',
       'chg.s2.h': 'Двухпанельный SFTP, редактор и архиватор',
-      'chg.s2.1': 'Единая адресная строка Ctrl+L, сравнение папок, групповое переименование и автоматическая подстройка под NVMe, SSD и HDD.',
-      'chg.s2.2': 'Многовкладочный редактор конфигов по SFTP с резервными копиями .bak и встроенный архиватор (ZIP, 7z, tar.zst с шифрованием).',
-      'chg.s2.3': 'Проверка контрольных сумм по 8 алгоритмам за один проход (HashTab).',
+      'chg.s2.1': 'Монтирование SFTP как буквы диска Windows (Z:–N:) через встроенный WebDAV (Keep-Alive, 3-уровневый кэш, выделенный пул каналов) или опциональный WinFsp, закрепление дисков на постоянно.',
+      'chg.s2.2': 'Вытаскивание файлов мышью (Drag-Out) в Проводник Windows, прямой FXP-перенос «Сервер → Сервер» и автоматический откат на SCP + Shell.',
+      'chg.s2.3': 'Многовкладочный редактор конфигов по SFTP (.bak), встроенный архиватор (ZIP, 7z, tar.zst), сравнение папок и проверка хешей по 8 алгоритмам (HashTab).',
       'chg.s3.h': 'Мониторинг, безопасность Linux и бэкап серверов',
       'chg.s3.1': 'Монитор сервера в реальном времени: CPU, RAM, диски, сеть, Docker/Podman, systemd, Cron и UFW.',
       'chg.s3.2': 'Центр безопасности Linux: 100-балльная оценка, полноширинный поиск, предпросмотр Dry-Run и исправления в 1 клик.',
@@ -402,9 +403,9 @@
       'f1.title': 'Fast Native Terminal',
       'f1.desc': 'Crisp font rendering with zero browser engine overhead. Full htop, vim, and tmux fidelity, pop-out window, local console, and responsive typing even on high-latency links.',
       'f1.tag': 'SSH · Local Console · Auto-Reconnect',
-      'f2.title': 'Dual-Pane SFTP',
-      'f2.desc': 'Unified Ctrl+L address bar, folder comparison, batch multi-rename, resumable transfers, and automatic speed tuning for NVMe, SSD, and HDD drives.',
-      'f2.tag': 'Fast Transfers · Folder Diff · Resume',
+      'f2.title': 'Dual-Pane SFTP & Windows Drive',
+      'f2.desc': 'Mount servers as Windows drive letters (Z:–N:) driver-free via built-in WebDAV or optional WinFsp, pin permanently on startup, Drag-Out to Explorer, Direct FXP, and SCP fallback.',
+      'f2.tag': 'Drive Z: · Drag-Out · Direct FXP · SCP',
       'f3.title': 'Monitor, Docker, Cron & UFW',
       'f3.desc': 'Live CPU, RAM, disk, and network charts, process manager, Docker containers, systemd services, interactive Cron jobs, and firewall rules.',
       'f3.tag': 'Live Monitor · Containers · Firewall',
@@ -466,7 +467,7 @@
       's3.title': 'Isolated Extension Sandbox',
       's3.desc': 'Connected modules run inside a restricted sandbox with memory/CPU limits and digital signature checks, keeping the main application safe.',
       's4.title': 'File Verification & Zero Telemetry',
-      's4.desc': 'Every release ships with SHA-256 checksums, and built-in updates verify file integrity before launching. Zero hidden data collection.',
+      's4.desc': 'Every release ships with SHA-256 checksums and a public publisher certificate (.cer) for GPO trust. Built-in updates verify signature and hash before launching — zero telemetry.',
 
       'dl.kicker': 'Download & install',
       'dl.title.prefix': 'Download Zilore Connect ',
@@ -481,7 +482,7 @@
       'dl.port.btn': 'Download Portable ZIP',
       'dl.ent.badge': 'For teams',
       'dl.ent.title': 'MSI, Modules & CLI',
-      'dl.ent.desc': 'Enterprise MSI package with Windows GPO policies, 15 modular extensions, and standalone zilore-cli.',
+      'dl.ent.desc': 'Corporate MSI package with Windows GPO policies, public publisher certificate (.cer), 15 modular extensions, and standalone zilore-cli.',
       'dl.ent.btn': 'All Release Files',
 
       'verify.title': 'Verify File Authenticity (SHA-256 in PowerShell)',
@@ -491,6 +492,7 @@
       'verify.copied': 'Copied',
       'verify.selectHint': 'Selected (Ctrl+C)',
       'verify.sums': 'Compare with SHA256SUMS.txt on GitHub',
+      'verify.cert': 'Public Publisher Certificate (.cer for GPO)',
       'verify.notes': 'What is new in v1.0.0',
       'verify.docs': 'Docs & Shortcuts',
 
@@ -522,7 +524,7 @@
       'docs.s2.t': 'Add Your Server & Keys',
       'docs.s2.d': 'Open Settings → Servers (Ctrl+,), enter host, username, and SSH key or password. ProxyJump and Windows SSH-Agent are supported out of the box.',
       'docs.s3.t': 'Manage in One Window',
-      'docs.s3.d': 'Transfer files in dual-pane SFTP, open the console, live Server Monitor, or Linux Security Center — all synchronized to your active session.',
+      'docs.s3.d': 'Transfer files in dual-pane SFTP, mount remote hosts as Windows drives (Z:–N:), open the console, live Server Monitor, or Linux Security Center in one window.',
       'docs.keys.title': 'Core Keyboard Shortcuts',
       'docs.keys.desc': 'Most workflows in Zilore Connect can be driven smoothly without leaving the keyboard.',
       'docs.col.key': 'Shortcut',
@@ -536,7 +538,7 @@
       'docs.k7': 'Open built-in offline User Guide / full Keyboard Shortcuts reference',
       'docs.corp.title': 'Profile Backup & Enterprise Deployment',
       'docs.c1': 'Full Server Backup: in Settings → Servers or via right-click on the server list, choose "Backup" to export one AES-256 encrypted .zilorevault file with all hosts, logins, passwords, and keys.',
-      'docs.c2': 'For corporate environments: MSI installer, Windows Group Policy templates (ADMX/ADML), standalone zilore-cli, and self-hosted Zilore TeamVault server are available.',
+      'docs.c2': 'For corporate environments: MSI installer, Windows Group Policy templates (ADMX/ADML), public ZiloreConnect_Publisher.cer, standalone zilore-cli, and self-hosted Zilore TeamVault server.',
       'docs.c3': 'Full Markdown guides are also available in the GitHub repository for offline reading and printing.',
       'docs.btn.user': 'Full User Guide (Markdown)',
       'docs.btn.admin': 'Administrator Guide (GPO / MSI)',
@@ -564,9 +566,9 @@
       'chg.s1.2': 'Predictive local echo on high-RTT links, instant network roaming check on Wi-Fi/VPN switches, and optional tmux auto-attach.',
       'chg.s1.3': 'Pop-out terminal window with always-on-top Pin toggle, local console, and QR code recognition.',
       'chg.s2.h': 'Dual-Pane SFTP, Editor & Archiver',
-      'chg.s2.1': 'Unified Ctrl+L address bar, folder diff, batch multi-rename, and automatic I/O adaptation for NVMe, SSD, and HDD drives.',
-      'chg.s2.2': 'Multi-tab remote SFTP config editor with .bak safety backups and built-in encrypted archiver (ZIP, 7z, tar.zst).',
-      'chg.s2.3': 'Single-pass checksum verification across 8 algorithms (HashTab).',
+      'chg.s2.1': 'Mount SFTP as Windows drive letters (Z:–N:) via built-in driver-free WebDAV (Keep-Alive, 3-tier cache, isolated channel pool) or optional WinFsp, with permanent startup pinning.',
+      'chg.s2.2': 'Virtual-file Drag-Out directly to Windows Explorer, Direct FXP Server-to-Server transfer, and automatic SCP + POSIX shell fallback.',
+      'chg.s2.3': 'Multi-tab remote SFTP editor (.bak), encrypted archiver (ZIP, 7z, tar.zst), folder comparison, and 8-algorithm HashTab.',
       'chg.s3.h': 'Monitoring, Linux Security & Server Backup',
       'chg.s3.1': 'Real-time Server Monitor: CPU, RAM, disks, network, Docker/Podman, systemd, Cron, and UFW.',
       'chg.s3.2': 'Linux Security Center: 100-point hardening score, full-width search, Dry-Run preview, and 1-click remediation.',
@@ -864,13 +866,15 @@
     if (typeof raw.tag !== 'string' || !VERSION_REGEX.test(raw.tag)) return null;
     var safeDate = typeof raw.publishedAt === 'string' && ISO_DATE_REGEX.test(raw.publishedAt) ? raw.publishedAt : '';
     var safeSums = normalizeSafeReleaseUrl(raw.sumsUrl);
+    var safeCert = normalizeSafeReleaseUrl(raw.certUrl);
     return {
       tag: raw.tag,
       publishedAt: safeDate,
       setup: sanitizeAssetEntry(raw.setup),
       portable: sanitizeAssetEntry(raw.portable),
       msi: sanitizeAssetEntry(raw.msi),
-      sumsUrl: safeSums || null
+      sumsUrl: safeSums || null,
+      certUrl: safeCert || null
     };
   }
 
@@ -930,8 +934,12 @@
     }
 
     if (data.sumsUrl) {
-      var sumsLink = document.querySelector('[data-release-sums]');
-      if (sumsLink) sumsLink.setAttribute('href', data.sumsUrl);
+      var sumsLinks = document.querySelectorAll('[data-release-sums]');
+      for (var s = 0; s < sumsLinks.length; s++) sumsLinks[s].setAttribute('href', data.sumsUrl);
+    }
+    if (data.certUrl) {
+      var certLinks = document.querySelectorAll('[data-release-cert]');
+      for (var c = 0; c < certLinks.length; c++) certLinks[c].setAttribute('href', data.certUrl);
     }
   }
 
@@ -1350,16 +1358,37 @@
     if (arrBanner) arrBanner.hidden = true;
     if (heading) heading.textContent = dict['ny.card.title.fmt'].replace('{y}', yrStr);
 
+    var pluralUnit = function (n, ruForms, enForms) {
+      if (state.lang !== 'ru') return n === 1 ? enForms[0] : enForms[1];
+      var m100 = n % 100;
+      var m10 = n % 10;
+      if (m100 >= 11 && m100 <= 14) return ruForms[2];
+      if (m10 === 1) return ruForms[0];
+      if (m10 >= 2 && m10 <= 4) return ruForms[1];
+      return ruForms[2];
+    };
     var dEl = document.getElementById('cd-days');
     var hEl = document.getElementById('cd-hours');
     var mEl = document.getElementById('cd-mins');
     var sEl = document.getElementById('cd-secs');
-    var totalSec = Math.floor(info.remainingMs / 1000);
+    var dLbl = document.getElementById('cd-days-lbl');
+    var hLbl = document.getElementById('cd-hours-lbl');
+    var mLbl = document.getElementById('cd-mins-lbl');
+    var sLbl = document.getElementById('cd-secs-lbl');
+    var totalSec = Math.max(0, Math.floor(info.remainingMs / 1000));
+    var dVal = Math.floor(totalSec / 86400);
+    var hVal = Math.floor((totalSec % 86400) / 3600);
+    var mVal = Math.floor((totalSec % 3600) / 60);
+    var sVal = totalSec % 60;
     var pad2 = function (v) { return v < 10 ? '0' + v : String(v); };
-    if (dEl) dEl.textContent = String(Math.floor(totalSec / 86400));
-    if (hEl) hEl.textContent = pad2(Math.floor((totalSec % 86400) / 3600));
-    if (mEl) mEl.textContent = pad2(Math.floor((totalSec % 3600) / 60));
-    if (sEl) sEl.textContent = pad2(totalSec % 60);
+    if (dEl) dEl.textContent = String(dVal);
+    if (hEl) hEl.textContent = pad2(hVal);
+    if (mEl) mEl.textContent = pad2(mVal);
+    if (sEl) sEl.textContent = pad2(sVal);
+    if (dLbl) dLbl.textContent = pluralUnit(dVal, ['день', 'дня', 'дней'], ['day', 'days']);
+    if (hLbl) hLbl.textContent = pluralUnit(hVal, ['час', 'часа', 'часов'], ['hr', 'hrs']);
+    if (mLbl) mLbl.textContent = pluralUnit(mVal, ['минута', 'минуты', 'минут'], ['min', 'mins']);
+    if (sLbl) sLbl.textContent = pluralUnit(sVal, ['секунда', 'секунды', 'секунд'], ['sec', 'secs']);
   }
 
   function scheduleNextCountdownTick() {
@@ -1436,6 +1465,12 @@
     var svgGifts = document.querySelectorAll('[data-gift-trigger]');
     for (var g = 0; g < svgGifts.length; g++) {
       svgGifts[g].addEventListener('click', triggerGiftSurprise);
+      svgGifts[g].addEventListener('keydown', function (ev) {
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          triggerGiftSurprise();
+        }
+      });
     }
   }
 
@@ -1455,6 +1490,10 @@
     };
     document.addEventListener('visibilitychange', syncHidden);
     window.addEventListener('focus', function () {
+      refreshCountdownNow();
+      scheduleNextCountdownTick();
+    });
+    window.addEventListener('pageshow', function () {
       refreshCountdownNow();
       scheduleNextCountdownTick();
     });

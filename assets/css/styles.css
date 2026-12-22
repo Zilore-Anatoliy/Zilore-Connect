@@ -1923,14 +1923,23 @@ a:hover {
   100% { transform: translate3d(0, 105vh, 0) rotate(360deg); opacity: 0; }
 }
 
-/* --- Truly Responsive Non-Clipping Header Garland (320px -> 4K) --- */
+/* --- Truly Responsive Scalloped Header Garland (320px -> 4K) --- */
 .garland-strip {
   position: relative;
-  height: 22px;
+  height: 26px;
   overflow: hidden;
   pointer-events: none;
   border-top: 1px solid rgba(128, 142, 164, 0.14);
   background: linear-gradient(180deg, rgba(15, 118, 85, 0.08), transparent);
+}
+
+.garland-wire-svg {
+  position: absolute;
+  inset: 0 0 auto 0;
+  width: 100%;
+  height: 16px;
+  color: var(--garland-wire);
+  display: block;
 }
 
 .garland-track {
@@ -1938,58 +1947,65 @@ a:hover {
   align-items: flex-start;
   justify-content: space-between;
   width: 100%;
-  height: 22px;
-  padding-inline: 12px;
+  height: 26px;
+  padding-inline: 14px;
   position: relative;
-}
-
-.garland-track::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 2px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--garland-wire) 6%, var(--garland-wire) 94%, transparent);
 }
 
 .g-node {
   position: relative;
   flex: 0 0 auto;
   width: 22px;
-  height: 22px;
+  height: 26px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  transform-origin: 50% 2px;
+  animation: zc-garland-sway 4.4s ease-in-out infinite;
+}
+
+.g-node-alt {
+  padding-top: 3px;
+  animation-delay: -2.2s;
 }
 
 .g-node::before {
   content: "";
-  width: 1px;
-  height: 5px;
+  width: 1.5px;
+  height: 6px;
   background: var(--garland-wire);
 }
 
 .g-node::after {
   content: "";
-  width: 4px;
+  width: 5px;
   height: 3px;
-  border-radius: 1px;
-  background: #8a95a8;
+  border-radius: 1.5px;
+  background: #64748b;
 }
 
 .g-lamp {
   width: 7px;
-  height: 9px;
+  height: 10px;
   border-radius: 50% 50% 52% 52%;
   animation: zc-lamp-glow 2.8s ease-in-out infinite;
   will-change: opacity, transform;
 }
 
-.g-gold { background: #facc15; box-shadow: 0 0 8px rgba(250, 204, 21, 0.72); animation-delay: 0s; }
-.g-cyan { background: #38bdf8; box-shadow: 0 0 8px rgba(56, 189, 248, 0.72); animation-delay: 0.7s; }
-.g-emerald { background: #4ade80; box-shadow: 0 0 8px rgba(74, 222, 128, 0.72); animation-delay: 1.4s; }
-.g-ruby { background: #fb7185; box-shadow: 0 0 8px rgba(251, 113, 133, 0.72); animation-delay: 2.1s; }
+.g-gold { background: #facc15; box-shadow: 0 0 9px rgba(250, 204, 21, 0.78); animation-delay: 0s; }
+.g-cyan { background: #38bdf8; box-shadow: 0 0 9px rgba(56, 189, 248, 0.78); animation-delay: 0.7s; }
+.g-emerald { background: #34d399; box-shadow: 0 0 9px rgba(52, 211, 153, 0.78); animation-delay: 1.4s; }
+.g-ruby { background: #fb7185; box-shadow: 0 0 9px rgba(251, 113, 133, 0.78); animation-delay: 2.1s; }
+
+:root[data-theme="light"] .g-gold { background: #d97706; box-shadow: 0 1px 6px rgba(217, 119, 6, 0.55); }
+:root[data-theme="light"] .g-cyan { background: #0284c7; box-shadow: 0 1px 6px rgba(2, 132, 199, 0.50); }
+:root[data-theme="light"] .g-emerald { background: #059669; box-shadow: 0 1px 6px rgba(5, 150, 105, 0.50); }
+:root[data-theme="light"] .g-ruby { background: #e11d48; box-shadow: 0 1px 6px rgba(225, 29, 72, 0.50); }
+
+@keyframes zc-garland-sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
 
 /* Responsive bulb density so spacing is balanced on every viewport without clipping */
 @media (max-width: 1280px) {
@@ -2025,8 +2041,23 @@ a:hover {
 
 .holiday-scene-wrap {
   width: 100%;
-  max-width: 310px;
+  max-width: 332px;
   margin: 0 auto;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ny-sky-panel {
+  fill: #131b2b;
+  fill-opacity: 0.76;
+  stroke: rgba(96, 205, 255, 0.22);
+  stroke-width: 1;
+}
+
+:root[data-theme="light"] .ny-sky-panel {
+  fill: #1e293b;
+  fill-opacity: 0.94;
+  stroke: rgba(15, 23, 42, 0.18);
 }
 
 .holiday-scene-svg {
@@ -2075,6 +2106,13 @@ a:hover {
 
 .ny-gift-group {
   cursor: pointer;
+  outline: none;
+  transition: filter 0.2s ease;
+}
+
+.ny-gift-group:hover,
+.ny-gift-group:focus-visible {
+  filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.65));
 }
 
 .ny-gift-lid {
@@ -2305,6 +2343,7 @@ a:hover {
 
 /* Pause all festive animations when tab is hidden or festive mode is off */
 :root[data-tab-hidden="true"] .snowflake,
+:root[data-tab-hidden="true"] .g-node,
 :root[data-tab-hidden="true"] .g-lamp,
 :root[data-tab-hidden="true"] .ny-halo-pulse,
 :root[data-tab-hidden="true"] .ny-star-pulse,

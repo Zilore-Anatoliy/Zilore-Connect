@@ -55,7 +55,8 @@ jobs:
               "setup": None,
               "portable": None,
               "msi": None,
-              "sumsUrl": f"{prefix}tag/{tag}"
+              "sumsUrl": f"{prefix}tag/{tag}",
+              "certUrl": f"{prefix}tag/{tag}"
           }
 
           def fmt_mb(sz):
@@ -76,6 +77,8 @@ jobs:
                   out["msi"] = entry
               elif low == "sha256sums.txt":
                   out["sumsUrl"] = dl
+              elif low == "ziloreconnect_publisher.cer" or low.endswith(".cer"):
+                  out["certUrl"] = dl
 
           with open("release-info.json", "w", encoding="utf-8", newline="\n") as f:
               json.dump(out, f, ensure_ascii=False, indent=2)

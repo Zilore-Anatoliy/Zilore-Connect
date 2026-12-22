@@ -12,9 +12,10 @@
     "sizeText": ""
   },
   "msi": {
-    "name": "ZiloreConnect_Enterprise_v1.0.0_x64.msi",
+    "name": "ZiloreConnect_v1.0.0_x64.msi",
     "url": "https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest",
     "sizeText": ""
   },
-  "sumsUrl": "https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"
+  "sumsUrl": "https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest",
+  "certUrl": "https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"
 }
