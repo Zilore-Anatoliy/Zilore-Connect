@@ -1,0 +1,20 @@
+# Zilore Connect Public Website & Showcase — Source & Secrets Hard-Block
+*.cs
+*.xaml
+*.csproj
+*.sln
+*.props
+*.pdb
+*.pfx
+*.pem
+*.key
+*.p12
+*.lic
+*.zvault
+*.zilorevault
+*.zteamvault
+.env
+.env.*
+logs/
+.DS_Store
+Thumbs.db

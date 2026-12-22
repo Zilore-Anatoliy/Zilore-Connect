@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Zilore Connect — Нативная рабочая станция SSH, SFTP и DevOps для Windows</title>
+  <meta name="description" content="Быстрый нативный клиент SSH, двухпанельный SFTP, мониторинг Linux, аудит безопасности, встроенный редактор и 15 изолированных модулей для Windows 10/11.">
+  <link rel="canonical" href="https://connect.zilore.app/">
+
+  <!-- Apple & PWA Metadata -->
+  <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f3f3" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Zilore Connect">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zilore Connect">
+  <meta property="og:title" content="Zilore Connect — SSH, SFTP и DevOps для Windows">
+  <meta property="og:description" content="Нативный GPU-терминал без Electron, постквантовый SSH, двухпанельный SFTP, монитор сервера, центр безопасности Linux и 15 модулей в песочнице.">
+  <meta property="og:url" content="https://connect.zilore.app/">
+  <meta property="og:image" content="https://connect.zilore.app/assets/img/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zilore Connect — SSH, SFTP и DevOps для Windows">
+  <meta name="twitter:description" content="Единое быстрое приложение для администрирования серверов на Windows 10/11.">
+  <meta name="twitter:image" content="https://connect.zilore.app/assets/img/og-preview.png">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Zilore Connect">
+        <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+        <span>Zilore Connect</span>
+        <span class="version-pill" data-release-version>v1.0.0</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#features" data-i18n="nav.features">Возможности</a>
+        <a class="nav-link" href="#security" data-i18n="nav.security">Безопасность</a>
+        <a class="nav-link" href="#download" data-i18n="nav.download">Скачать</a>
+        <a class="nav-link" href="#faq" data-i18n="nav.faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#download" data-i18n="nav.cta">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+          <span>Скачать</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Windows 10 / 11 x64 · .NET 10 · Постквантовый SSH</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">Единая рабочая станция SSH, SFTP и DevOps</h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Быстрый нативный инструмент для администрирования серверов без тяжести Electron.
+            Терминал, двухпанельный SFTP, живой мониторинг, аудит Linux и встроенный редактор — в одном чистом окне.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-primary>
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+              <span data-i18n="hero.download">Скачать Zilore Connect v1.0.0</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg>
+              <span data-i18n="hero.github">Открыть на GitHub</span>
+            </a>
+          </div>
+
+          <ul class="hero-facts">
+            <li>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+              <span data-i18n="hero.fact1">Нативный GPU-рендеринг</span>
+            </li>
+            <li>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+              <span data-i18n="hero.fact2">Ноль телеметрии</span>
+            </li>
+            <li>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+              <span data-i18n="hero.fact3">Русский и английский интерфейс</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pure-CSS interactive preview (works even with JS disabled) -->
+        <div class="showcase-shell" role="region" aria-label="Интерактивный предпросмотр интерфейса Zilore Connect">
+          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-terminal" checked>
+          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-monitor">
+          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-security">
+          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-editor">
+
+          <div class="window-chrome">
+            <span class="window-title">
+              <img src="assets/icons/icon-32.png" width="16" height="16" alt="">
+              <span>Zilore Connect v1.0.0 — root@prod-eu-01.zilore.app</span>
+            </span>
+            <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          </div>
+
+          <div class="showcase-tabs" role="tablist" aria-label="Разделы программы">
+            <label class="showcase-tab" for="tab-terminal" role="tab">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg>
+              <span data-i18n="tab.terminal">Терминал + SFTP</span>
+            </label>
+            <label class="showcase-tab" for="tab-monitor" role="tab">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-monitor"></use></svg>
+              <span data-i18n="tab.monitor">Монитор</span>
+            </label>
+            <label class="showcase-tab" for="tab-security" role="tab">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+              <span data-i18n="tab.security">Безопасность</span>
+            </label>
+            <label class="showcase-tab" for="tab-editor" role="tab">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg>
+              <span data-i18n="tab.editor">Редактор</span>
+            </label>
+          </div>
+
+          <div class="showcase-panels">
+            <!-- Panel 1: Terminal + Dual SFTP -->
+            <div class="showcase-panel panel-terminal">
+              <div class="mock-split">
+                <div class="mock-pane">
+                  <div class="mock-path">C:\Deployelease-v1.0</div>
+                  <div class="mock-row"><span>docker-compose.yml</span><span>4.2 KB</span></div>
+                  <div class="mock-row"><span>nginx.prod.conf</span><span>2.8 KB</span></div>
+                  <div class="mock-row"><span>backup-2026.tar.zst</span><span>148 MB</span></div>
+                </div>
+                <div class="mock-pane">
+                  <div class="mock-path">/etc/nginx/sites-enabled</div>
+                  <div class="mock-row"><span>connect.zilore.app</span><span>3.1 KB</span></div>
+                  <div class="mock-row"><span>tls-params.conf</span><span>1.4 KB</span></div>
+                  <div class="mock-row"><span>upstream-api.conf</span><span>980 B</span></div>
+                </div>
+              </div>
+              <div class="mock-term">
+                <div><span class="t-prompt">root@prod-eu-01</span>:<span class="t-path">/etc/nginx</span># nginx -t &amp;&amp; systemctl reload nginx</div>
+                <div class="t-ok">nginx: configuration file /etc/nginx/nginx.conf test is successful</div>
+                <div class="t-dim">KEX: mlkem768x25519-sha256 (Post-Quantum Hybrid) · aes256-gcm@openssh.com</div>
+                <div><span class="t-prompt">root@prod-eu-01</span>:<span class="t-path">/etc/nginx</span># _</div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Server Monitor -->
+            <div class="showcase-panel panel-monitor">
+              <div class="mock-kpis">
+                <div class="mock-kpi">
+                  <div class="mock-kpi-label">CPU · Load Avg 0.24 / 0.19 / 0.15</div>
+                  <div class="mock-kpi-val">22.4%</div>
+                  <div class="mock-bar"><div class="mock-bar-fill fill-cpu"></div></div>
+                </div>
+                <div class="mock-kpi">
+                  <div class="mock-kpi-label">RAM · Swap 0 MB</div>
+                  <div class="mock-kpi-val">3 280 / 8 192 MB</div>
+                  <div class="mock-bar"><div class="mock-bar-fill fill-ram"></div></div>
+                </div>
+                <div class="mock-kpi">
+                  <div class="mock-kpi-label">Сеть · PING 28 ms (ICMP)</div>
+                  <div class="mock-kpi-val">↓ 4.2 MB/s ↑ 1.8 MB/s</div>
+                  <div class="mock-bar"><div class="mock-bar-fill fill-net"></div></div>
+                </div>
+                <div class="mock-kpi">
+                  <div class="mock-kpi-label">Диск (/) · Uptime 42d 11h</div>
+                  <div class="mock-kpi-val">36.8 / 80 GB (46%)</div>
+                  <div class="mock-bar"><div class="mock-bar-fill fill-disk"></div></div>
+                </div>
+              </div>
+              <div class="mock-term">
+                <div class="t-ok">● systemd: nginx.service (active) · ssh.service (active) · docker.service (active)</div>
+                <div class="t-dim">UFW: default deny incoming · 22/tcp, 443/tcp ALLOW · Cron: 4 active timers</div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Security Center -->
+            <div class="showcase-panel panel-security">
+              <div class="mock-audit-head">
+                <div>
+                  <div class="mock-kpi-label">Аудит безопасности Linux (CIS + Плагины)</div>
+                  <div><strong>prod-eu-01.zilore.app</strong> · Ubuntu 24.04 LTS</div>
+                </div>
+                <div class="audit-score">95 / 100</div>
+              </div>
+              <div class="mock-term">
+                <div class="t-ok">[PASS 5/5] SSH Hardening: PasswordAuthentication no, Root key-only</div>
+                <div class="t-ok">[PASS 5/5] Firewall &amp; IDS: UFW active, Fail2Ban protecting sshd</div>
+                <div class="t-ok">[PASS 5/5] [Plugin] Kubernetes CIS: не установлен (риск отсутствует)</div>
+                <div class="t-warn">[WARN 3/5] Nginx: рекомендуется включить server_tokens off (1-клик fix)</div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Live Editor & Archiver -->
+            <div class="showcase-panel panel-editor">
+              <div class="mock-term">
+                <div class="mock-path">/etc/nginx/conf.d/security.conf · UTF-8 · LF · Сохранение по SFTP</div>
+                <div class="mock-code-line"><span class="code-ln">1</span><span><span class="code-com"># TLS 1.3 &amp; Strict Headers</span></span></div>
+                <div class="mock-code-line"><span class="code-ln">2</span><span><span class="code-kw">server_tokens</span> <span class="code-val">off</span>;</span></div>
+                <div class="mock-code-line"><span class="code-ln">3</span><span><span class="code-kw">ssl_protocols</span> <span class="code-val">TLSv1.3</span>;</span></div>
+                <div class="mock-code-line"><span class="code-ln">4</span><span><span class="code-kw">add_header</span> X-Content-Type-Options <span class="code-val">"nosniff"</span> always;</span></div>
+                <div class="mock-code-line"><span class="code-ln">5</span><span><span class="code-kw">add_header</span> Strict-Transport-Security <span class="code-val">"max-age=63072000"</span>;</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-statusbar">
+            <span>PING 28 ms · CPU 22% · RAM 3.2/8 GB</span>
+            <span class="status-pills">
+              <span class="pill-pqc">PQC</span>
+              <span>SDK v4.1 · 15/15</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="features.kicker">Что внутри</span>
+          <h2 class="section-title" data-i18n="features.title">Всё нужное для серверов — без перегруза и лишних окон</h2>
+          <p class="section-desc" data-i18n="features.desc">
+            Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым приложением на .NET 10.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg>
+            </div>
+            <h3 data-i18n="f1.title">Нативный GPU-терминал</h3>
+            <p data-i18n="f1.desc">
+              Прямой рендеринг DirectWrite без WebView2-нагрузки. Корректная работа htop, vim и tmux, выносное окно, локальный ConPTY и мгновенный предиктивный ввод при высоком пинге.
+            </p>
+            <div class="card-tag">DirectWrite · ConPTY · Roaming Reconnect</div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-folder"></use></svg>
+            </div>
+            <h3 data-i18n="f2.title">Двухпанельный SFTP</h3>
+            <p data-i18n="f2.desc">
+              Единая адресная строка Ctrl+L, сравнение папок, пакетное переименование, дозакачка обрывов и автоподстройка потоков под NVMe, SSD и HDD без тормозов диска.
+            </p>
+            <div class="card-tag">Dual-Channel · Adaptive NVMe/HDD I/O</div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-monitor"></use></svg>
+            </div>
+            <h3 data-i18n="f3.title">Монитор, Docker, Cron и UFW</h3>
+            <p data-i18n="f3.desc">
+              Живые графики CPU, RAM, дисков и сети, просмотр процессов, управление контейнерами Docker/Podman, службами systemd, задачами Cron и правилами файрвола UFW.
+            </p>
+            <div class="card-tag">Live Telemetry · systemd · Docker · UFW</div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+            </div>
+            <h3 data-i18n="f4.title">Центр безопасности Linux</h3>
+            <p data-i18n="f4.desc">
+              Автоматический аудит конфигурации сервера с оценкой по 100-балльной шкале, режимом предпросмотра (Dry-Run), исправлением замечаний в 1 клик и экспортом в HTML / SARIF.
+            </p>
+            <div class="card-tag">CIS Checks · Dry-Run · HTML / SARIF</div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg>
+            </div>
+            <h3 data-i18n="f5.title">Редактор, архиватор и HashTab</h3>
+            <p data-i18n="f5.desc">
+              Многовкладочный редактор конфигов прямо по SFTP, встроенный архиватор (ZIP64, AES-256, 7z, tar.zst) и быстрая проверка контрольных сумм по 8 алгоритмам за один проход.
+            </p>
+            <div class="card-tag">PieceTable · ZIP64 · SHA-256 / BLAKE2b</div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-cloud"></use></svg>
+            </div>
+            <h3 data-i18n="f6.title">15 модулей SDK v4.1 и TeamVault</h3>
+            <p data-i18n="f6.desc">
+              Подключаемые плагины для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS SSM и корпоративного хранилища Zilore TeamVault.
+            </p>
+            <div class="card-tag">15 .zpkg Modules · Out-of-Process SDK v4.1</div>
+          </article>
+        </div>
+
+        <div class="metrics-strip" aria-label="Ключевые показатели проекта">
+          <div class="metric-box">
+            <div class="metric-val">2 765+</div>
+            <div class="metric-lbl" data-i18n="m1">автотестов с 0 предупреждений</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">15</div>
+            <div class="metric-lbl" data-i18n="m2">подписанных модулей SDK v4.1</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">0 МБ</div>
+            <div class="metric-lbl" data-i18n="m3">лишней памяти браузера в терминале</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">4 темы</div>
+            <div class="metric-lbl" data-i18n="m4">Dark, Light, OLED и High Contrast</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECURITY ==================== -->
+    <section id="security" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="sec.kicker">Безопасность без компромиссов</span>
+          <h2 class="section-title" data-i18n="sec.title">Спроектировано для продакшн-инфраструктуры</h2>
+          <p class="section-desc" data-i18n="sec.desc">
+            Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не отправляет телеметрию.
+          </p>
+        </div>
+
+        <div class="security-grid">
+          <article class="card">
+            <div class="card-icon card-icon-emerald">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+            </div>
+            <h3 data-i18n="s1.title">Постквантовый гибридный SSH (PQC)</h3>
+            <p data-i18n="s1.desc">
+              При подключении к современным OpenSSH-серверам автоматически используется гибридный обмен ключами mlkem768x25519-sha256 с индикатором PQC в строке статуса и строгой проверкой отпечатков хоста (TOFU).
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon-emerald">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"></use></svg>
+            </div>
+            <h3 data-i18n="s2.title">Зашифрованный Vault и бэкап серверов</h3>
+            <p data-i18n="s2.desc">
+              Локальная защита через Windows DPAPI + экспорт и восстановление всех серверов с паролями и ключами в один файл .zilorevault (AES-256-GCM, PBKDF2 210 000 итераций), плюс совместимость с KeePass KDBX4.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon-emerald">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-server"></use></svg>
+            </div>
+            <h3 data-i18n="s3.title">Изолированная песочница плагинов</h3>
+            <p data-i18n="s3.desc">
+              Внешние модули запускаются в отдельном процессе PluginWorker с пониженными правами (Low-IL), лимитами памяти/CPU через JobObject, проверкой подписи и SHA-256 отпечатка издателя.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon-emerald">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
+            </div>
+            <h3 data-i18n="s4.title">Прозрачность релизов и SBOM</h3>
+            <p data-i18n="s4.desc">
+              Каждый выпуск сопровождается файлом контрольных сумм SHA256SUMS.txt, спецификацией компонентов SBOM (CycloneDX) и автоматическим контролем целостности перед установкой обновлений.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DOWNLOAD ==================== -->
+    <section id="download" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="dl.kicker">Загрузка и проверка</span>
+          <h2 class="section-title" data-i18n="dl.title">Скачать Zilore Connect <span data-release-version>v1.0.0</span></h2>
+          <p class="section-desc" data-i18n="dl.desc">
+            Требуется Windows 10 (1809+) или Windows 11 (64-bit). Все компоненты .NET 10 уже включены в дистрибутив — ничего докачивать не нужно.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="dl-card dl-card-featured">
+            <span class="dl-badge" data-i18n="dl.rec">Рекомендуется</span>
+            <h3 data-i18n="dl.setup.title">Установщик Windows (Setup EXE)</h3>
+            <p data-i18n="dl.setup.desc">
+              Полная установка для одного пользователя или всей системы с ярлыками, резервным сохранением настроек при обновлении и чистым удалением.
+            </p>
+            <div class="dl-meta" data-release-meta="setup">win-x64 · Self-Contained · ReadyToRun</div>
+            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="setup">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+              <span data-i18n="dl.setup.btn">Скачать Setup.exe</span>
+            </a>
+          </article>
+
+          <article class="dl-card">
+            <span class="dl-badge" data-i18n="dl.port.badge">Без установки</span>
+            <h3 data-i18n="dl.port.title">Портативная версия (Portable ZIP)</h3>
+            <p data-i18n="dl.port.desc">
+              Распакуйте в любую папку или на флешку — все настройки и профили хранятся рядом с программой, без записей в реестр Windows.
+            </p>
+            <div class="dl-meta" data-release-meta="portable">win-x64 · Zero Registry · USB Ready</div>
+            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="portable">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+              <span data-i18n="dl.port.btn">Скачать Portable ZIP</span>
+            </a>
+          </article>
+
+          <article class="dl-card">
+            <span class="dl-badge" data-i18n="dl.ent.badge">Enterprise / GPO</span>
+            <h3 data-i18n="dl.ent.title">MSI, плагины и CLI</h3>
+            <p data-i18n="dl.ent.desc">
+              Корпоративный пакет MSI с шаблонами групповых политик ADMX/ADML, 15 подписанных модулей .zpkg и консольная утилита zilore-cli.
+            </p>
+            <div class="dl-meta" data-release-meta="msi">MSI WiX v5 · GPO · 15 .zpkg · CLI</div>
+            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="msi">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
+              <span data-i18n="dl.ent.btn">Все файлы релиза</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="verify-box">
+          <div class="verify-head">
+            <h3 data-i18n="verify.title">Проверка контрольной суммы SHA-256 (PowerShell)</h3>
+            <span class="dl-meta" data-release-date>Релиз: GitHub Releases</span>
+          </div>
+          <pre class="cmd-box"><code>Get-FileHash .\ZiloreConnect_Setup_v1.0.0_win-x64.exe -Algorithm SHA256</code></pre>
+          <div class="verify-links">
+            <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="verify.sums">Сверить с SHA256SUMS.txt на GitHub</a>
+            <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/RELEASE_NOTES_v1.0.0.md" target="_blank" rel="noopener noreferrer" data-i18n="verify.notes">Список изменений v1.0.0</a>
+            <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/tree/main/docs" target="_blank" rel="noopener noreferrer" data-i18n="verify.docs">Документация (RU / EN)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="faq.kicker">Частые вопросы</span>
+          <h2 class="section-title" data-i18n="faq.title">Коротко о главном</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span data-i18n="q1.q">Чем Zilore Connect отличается от PuTTY, WinSCP и Electron-клиентов?</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="q1.a">
+                Вам не нужно держать открытыми три разные программы и тратить сотни мегабайт RAM на встроенный браузер.
+                Zilore Connect объединяет быстрый нативный терминал, двухпанельный SFTP, редактор, архиватор и мониторинг Linux в едином интерфейсе Windows 11.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="q2.q">Почему Windows SmartScreen может показать предупреждение при первом запуске?</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="q2.a">
+                SmartScreen оценивает репутацию новых дистрибутивов по статистике скачиваний до накопления истории или покупки EV-сертификата.
+                Перед запуском всегда сверяйте SHA-256 файла с официальным релизом на GitHub.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="q3.q">Можно ли перенести все серверы, пароли и ключи на другой ПК?</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="q3.a">
+                Да. В разделе «Настройки → Серверы» или по правому клику на списке серверов нажмите «Бэкап всех серверов (.zilorevault)» —
+                программа создаст один зашифрованный файл AES-256-GCM с вашим мастер-паролем, который восстанавливается в один клик на новой системе.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="q4.q">Работает ли программа в закрытых сетях без доступа в интернет?</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="q4.a">
+                Полностью. Zilore Connect не требует облачного аккаунта, работает полностью офлайн, поддерживает собственный сервер командных секретов ZiloreTeamVault.Server и управление через групповые политики GPO.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="q5.q">Куда сообщать об ошибках или предложить новую функцию?</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-body">
+              <p data-i18n="q5.a">
+                Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть встроенный экспорт очищенного диагностического отчёта без паролей и личных IP-адресов.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Zilore Connect</strong> · © 2026 Zilore · <a href="mailto:support@zilore.app">support@zilore.app</a>
+      </div>
+      <nav class="footer-links" aria-label="Ссылки подвала">
+        <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">Релизы</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Приватность</a>
+        <a href=".well-known/security.txt">Security.txt</a>
+        <a href="https://zilore.app" target="_blank" rel="noopener noreferrer">zilore.app</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

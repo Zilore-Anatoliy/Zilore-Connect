@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <title>Приватность и безопасность — Zilore Connect</title>
+  <meta name="description" content="Политика приватности сайта connect.zilore.app и приложения Zilore Connect: ноль телеметрии, ноль трекеров, локальное шифрование.">
+  <link rel="canonical" href="https://connect.zilore.app/privacy.html">
+  <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f3f3" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+        <span>Zilore Connect</span>
+      </a>
+      <a class="btn btn-ghost btn-sm" href="index.html">← На главную</a>
+    </div>
+  </header>
+
+  <main class="prose-page">
+    <div class="container">
+      <article class="prose-card">
+        <h1>Приватность и безопасность</h1>
+        <p>Коротко и без юридической воды: как обращаются с данными сайт <strong>connect.zilore.app</strong> и настольное приложение <strong>Zilore Connect</strong>.</p>
+
+        <h2>1. Сайт connect.zilore.app</h2>
+        <ul>
+          <li><strong>Без трекеров и рекламы:</strong> на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.</li>
+          <li><strong>Без файлов cookie:</strong> сайт не устанавливает отслеживающие cookie. Выбранная тема или язык (при использовании переключателя) хранятся только локально в вашем браузере.</li>
+          <li><strong>Хостинг:</strong> статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS.</li>
+        </ul>
+
+        <h2>2. Приложение Zilore Connect</h2>
+        <ul>
+          <li><strong>Локальное хранение:</strong> все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены Windows DPAPI (либо вашим мастер-паролем в контейнере <code>.zilorevault</code> на базе AES-256-GCM).</li>
+          <li><strong>Ноль фоновой телеметрии:</strong> программа не собирает статистику использования, адреса ваших серверов или вводимые команды.</li>
+          <li><strong>Сетевые запросы по желанию:</strong> проверка обновлений (OTA) обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 + подпись перед установкой.</li>
+        </ul>
+
+        <h2>3. Сообщить об уязвимости</h2>
+        <p>Если вы нашли проблему безопасности в приложении или на сайте, напишите напрямую на <a href="mailto:support@zilore.app">support@zilore.app</a> или ознакомьтесь с <a href=".well-known/security.txt">security.txt</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Zilore Connect</strong> · © 2026 Zilore</span>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
