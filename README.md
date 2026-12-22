@@ -16,7 +16,9 @@
   <p>
     <a href="https://connect.zilore.app"><strong>Официальный сайт (connect.zilore.app)</strong></a> ·
     <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><strong>Скачать v1.0.0</strong></a> ·
-    <a href="RELEASE_NOTES_v1.0.0.md">Что нового</a> ·
+    <a href="https://connect.zilore.app/docs.html">Документация</a> ·
+    <a href="https://connect.zilore.app/security.html">Безопасность</a> ·
+    <a href="https://connect.zilore.app/changelog.html">История релизов</a> ·
     <a href="README_EN.md">English Version</a>
   </p>
 </div>
@@ -29,11 +31,11 @@
 
 ---
 
-## Зачем нужен Zilore Connect
+## Создано для людей и системных администраторов
 
-Обычно для работы с Linux-серверами приходится держать открытыми сразу три-четыре программы: терминал, SFTP-клиент, редактор конфигов и отдельные утилиты мониторинга — либо мириться с медленными Electron-приложениями на сотни мегабайт памяти.
+**Zilore Connect** разрабатывается в первую очередь ради удобства в ежедневной работе с серверами — без навязанных подписок, лишних кликов и тяжести Electron.
 
-**Zilore Connect** объединяет всё это в одном быстром нативном приложении Windows на **.NET 10**: без регистрации, без облачных аккаунтов и с полным отсутствием фоновой телеметрии.
+Обычно для администрирования Linux-серверов приходится держать открытыми сразу три-четыре разные утилиты: терминал, SFTP-клиент, редактор конфигов и мониторинг. Zilore Connect объединяет всё это в одном быстром нативном приложении для Windows 10/11: с мгновенным запуском, работой в закрытых сетях без интернета и полным отсутствием телеметрии.
 
 ---
 
@@ -143,4 +145,5 @@ Get-FileHash .\ZiloreConnect_Setup_v1.0.0_win-x64.exe -Algorithm SHA256
 * **Руководство администратора (GPO / MSI / TeamVault):** [Русский (`docs/ADMIN_GUIDE_RU.md`)](docs/ADMIN_GUIDE_RU.md) · [English (`docs/ADMIN_GUIDE_EN.md`)](docs/ADMIN_GUIDE_EN.md)
 * **Горячие клавиши:** [Русский (`docs/KEYBOARD_SHORTCUTS_RU.md`)](docs/KEYBOARD_SHORTCUTS_RU.md) · [English (`docs/KEYBOARD_SHORTCUTS_EN.md`)](docs/KEYBOARD_SHORTCUTS_EN.md)
 * **Лицензия и юридические документы:** [Лицензионное соглашение (RU)](legal/License_RU.txt) · [EULA (EN)](legal/License_EN.txt) · [Сторонние компоненты](legal/THIRD-PARTY-NOTICES.txt)
-* **Обратная связь и баг-репорты:** [GitHub Issues](https://github.com/Zilore-Anatoliy/Zilore-Connect/issues) · `support@zilore.app` · [https://connect.zilore.app](https://connect.zilore.app)
+* **Корпоративный портал:** [connect.zilore.app](https://connect.zilore.app) · [Документация](https://connect.zilore.app/docs.html) · [Центр безопасности](https://connect.zilore.app/security.html) · [Приватность](https://connect.zilore.app/privacy.html)
+* **Обратная связь и баг-репорты:** [GitHub Issues](https://github.com/Zilore-Anatoliy/Zilore-Connect/issues) · `support@zilore.app`

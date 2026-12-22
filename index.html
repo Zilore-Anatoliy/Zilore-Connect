@@ -6,14 +6,13 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; media-src 'none'; worker-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
 
-  <title>Zilore Connect — Быстрая рабочая станция SSH, SFTP и DevOps для Windows</title>
-  <meta name="description" content="Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности, встроенный редактор и 15 готовых модулей для Windows 10/11.">
+  <title>Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows</title>
+  <meta name="description" content="Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности и 15 модулей для системных администраторов на Windows 10/11.">
   <link rel="canonical" href="https://connect.zilore.app/">
 
-  <!-- Apple, PWA & Theme-Aware Favicons -->
-  <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#202020">
+  <meta name="theme-color" content="#1c1e22" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1e22">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Zilore Connect">
@@ -24,18 +23,17 @@
   <link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
 
-  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zilore Connect">
-  <meta property="og:title" content="Zilore Connect — SSH, SFTP и DevOps для Windows">
-  <meta property="og:description" content="Быстрый нативный терминал без Electron, постквантовая защита SSH, двухпанельный SFTP, монитор сервера и центр безопасности Linux.">
+  <meta property="og:title" content="Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows">
+  <meta property="og:description" content="Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности и 15 модулей для системных администраторов на Windows 10/11.">
   <meta property="og:url" content="https://connect.zilore.app/">
   <meta property="og:image" content="https://connect.zilore.app/assets/img/og-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Zilore Connect — SSH, SFTP и DevOps для Windows">
-  <meta name="twitter:description" content="Единое быстрое приложение для администрирования серверов на Windows 10/11.">
+  <meta name="twitter:title" content="Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows">
+  <meta name="twitter:description" content="Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности и 15 модулей для системных администраторов на Windows 10/11.">
   <meta name="twitter:image" content="https://connect.zilore.app/assets/img/og-preview.png">
 
   <script src="assets/js/theme-init.js"></script>
@@ -43,7 +41,6 @@
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
-  <div class="snow-layer" aria-hidden="true"><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg></span></div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -56,15 +53,12 @@
       <nav class="main-nav" aria-label="Основная навигация">
         <a class="nav-link" href="#features" data-i18n="nav.features">Возможности</a>
         <a class="nav-link" href="#screenshots" data-i18n="nav.screenshots">Скриншоты</a>
-        <a class="nav-link" href="#security" data-i18n="nav.security">Безопасность</a>
-        <a class="nav-link" href="#download" data-i18n="nav.download">Скачать</a>
-        <a class="nav-link" href="#faq" data-i18n="nav.faq">Вопросы</a>
+        <a class="nav-link" href="docs.html" data-i18n="nav.docs">Документация</a>
+        <a class="nav-link" href="security.html" data-i18n="nav.security">Безопасность</a>
+        <a class="nav-link" href="changelog.html" data-i18n="nav.changelog">Релизы</a>
       </nav>
 
       <div class="header-actions">
-        <button id="festive-toggle" class="ctrl-btn ctrl-btn-festive" type="button" aria-label="Выключить новогоднее оформление" aria-pressed="true">
-          <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg>
-        </button>
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
         <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
           <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
@@ -75,102 +69,6 @@
           <span data-i18n="nav.cta">Скачать</span>
         </a>
       </div>
-    </div>
-    <div class="garland-strip" aria-hidden="true">
-      <svg class="garland-svg" viewBox="0 0 1200 30" preserveAspectRatio="xMidYMin slice">
-        <path class="garland-pine" d="M0,3 Q60,15 120,3 T240,3 T360,3 T480,3 T600,3 T720,3 T840,3 T960,3 T1080,3 T1200,3"/>
-        <path class="garland-wire" d="M0,3 Q60,15 120,3 T240,3 T360,3 T480,3 T600,3 T720,3 T840,3 T960,3 T1080,3 T1200,3"/>
-        <circle class="bulb-glow bulb-a" cx="30" cy="15" r="7.5" fill="#facc15"/>
-        <rect class="bulb-cap" x="28.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-a" cx="30" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
-        <circle class="bulb-glow bulb-b" cx="90" cy="13" r="7.5" fill="#38bdf8"/>
-        <rect class="bulb-cap" x="88.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-b" cx="90" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
-        <circle class="bulb-glow bulb-c" cx="150" cy="15" r="7.5" fill="#4ade80"/>
-        <rect class="bulb-cap" x="148.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-c" cx="150" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
-        <circle class="bulb-glow bulb-d" cx="210" cy="13" r="7.5" fill="#fb7185"/>
-        <rect class="bulb-cap" x="208.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-d" cx="210" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
-        <circle class="bulb-glow bulb-a" cx="270" cy="15" r="7.5" fill="#facc15"/>
-        <rect class="bulb-cap" x="268.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-a" cx="270" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
-        <circle class="bulb-glow bulb-b" cx="330" cy="13" r="7.5" fill="#38bdf8"/>
-        <rect class="bulb-cap" x="328.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-b" cx="330" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
-        <circle class="bulb-glow bulb-c" cx="390" cy="15" r="7.5" fill="#4ade80"/>
-        <rect class="bulb-cap" x="388.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-c" cx="390" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
-        <circle class="bulb-glow bulb-d" cx="450" cy="13" r="7.5" fill="#fb7185"/>
-        <rect class="bulb-cap" x="448.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-d" cx="450" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
-        <circle class="bulb-glow bulb-a" cx="510" cy="15" r="7.5" fill="#facc15"/>
-        <rect class="bulb-cap" x="508.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-a" cx="510" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
-        <circle class="bulb-glow bulb-b" cx="570" cy="13" r="7.5" fill="#38bdf8"/>
-        <rect class="bulb-cap" x="568.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-b" cx="570" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
-        <circle class="bulb-glow bulb-c" cx="630" cy="15" r="7.5" fill="#4ade80"/>
-        <rect class="bulb-cap" x="628.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-c" cx="630" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
-        <circle class="bulb-glow bulb-d" cx="690" cy="13" r="7.5" fill="#fb7185"/>
-        <rect class="bulb-cap" x="688.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-d" cx="690" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
-        <circle class="bulb-glow bulb-a" cx="750" cy="15" r="7.5" fill="#facc15"/>
-        <rect class="bulb-cap" x="748.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-a" cx="750" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
-        <circle class="bulb-glow bulb-b" cx="810" cy="13" r="7.5" fill="#38bdf8"/>
-        <rect class="bulb-cap" x="808.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-b" cx="810" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
-        <circle class="bulb-glow bulb-c" cx="870" cy="15" r="7.5" fill="#4ade80"/>
-        <rect class="bulb-cap" x="868.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-c" cx="870" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
-        <circle class="bulb-glow bulb-d" cx="930" cy="13" r="7.5" fill="#fb7185"/>
-        <rect class="bulb-cap" x="928.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-d" cx="930" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
-        <circle class="bulb-glow bulb-a" cx="990" cy="15" r="7.5" fill="#facc15"/>
-        <rect class="bulb-cap" x="988.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-a" cx="990" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
-        <circle class="bulb-glow bulb-b" cx="1050" cy="13" r="7.5" fill="#38bdf8"/>
-        <rect class="bulb-cap" x="1048.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-b" cx="1050" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
-        <circle class="bulb-glow bulb-c" cx="1110" cy="15" r="7.5" fill="#4ade80"/>
-        <rect class="bulb-cap" x="1108.4" y="9" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-c" cx="1110" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
-        <circle class="bulb-glow bulb-d" cx="1170" cy="13" r="7.5" fill="#fb7185"/>
-        <rect class="bulb-cap" x="1168.4" y="7" width="3.2" height="2.8" rx="0.8"/>
-        <ellipse class="bulb-core bulb-d" cx="1170" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
-        <g class="ornament-sway">
-          <line x1="120" y1="3" x2="120" y2="14" stroke="#facc15" stroke-width="1"/>
-          <rect x="118" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
-          <circle cx="120" cy="20.5" r="5.2" fill="#fb7185"/>
-          <circle cx="118.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
-        </g>
-        <g class="ornament-sway ornament-sway-alt">
-          <line x1="360" y1="3" x2="360" y2="14" stroke="#facc15" stroke-width="1"/>
-          <rect x="358" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
-          <circle cx="360" cy="20.5" r="5.2" fill="#facc15"/>
-          <circle cx="358.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
-        </g>
-        <g class="ornament-sway">
-          <line x1="600" y1="3" x2="600" y2="14" stroke="#facc15" stroke-width="1"/>
-          <rect x="598" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
-          <circle cx="600" cy="20.5" r="5.2" fill="#38bdf8"/>
-          <circle cx="598.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
-        </g>
-        <g class="ornament-sway ornament-sway-alt">
-          <line x1="840" y1="3" x2="840" y2="14" stroke="#facc15" stroke-width="1"/>
-          <rect x="838" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
-          <circle cx="840" cy="20.5" r="5.2" fill="#4ade80"/>
-          <circle cx="838.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
-        </g>
-        <g class="ornament-sway">
-          <line x1="1080" y1="3" x2="1080" y2="14" stroke="#facc15" stroke-width="1"/>
-          <rect x="1078" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
-          <circle cx="1080" cy="20.5" r="5.2" fill="#fb7185"/>
-          <circle cx="1078.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
-        </g>
-      </svg>
     </div>
   </header>
 
@@ -184,10 +82,6 @@
               <span class="eyebrow-dot" aria-hidden="true"></span>
               <span data-i18n="hero.eyebrow">Windows 10 / 11 · Постквантовый SSH</span>
             </div>
-            <a class="eyebrow eyebrow-festive festive-only" href="#holiday-2027">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-gift"></use></svg>
-              <span data-i18n="hero.ny">С наступающим 2027 годом!</span>
-            </a>
           </div>
 
           <h1 class="hero-title" data-i18n="hero.title">Единая рабочая станция SSH, SFTP и DevOps</h1>
@@ -202,9 +96,9 @@
               <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
               <span data-hero-download-label>Скачать Zilore Connect v1.0.0</span>
             </a>
-            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg>
-              <span data-i18n="hero.github">Открыть на GitHub</span>
+            <a class="btn btn-secondary" href="docs.html">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-book"></use></svg>
+              <span data-i18n="hero.docs">Документация</span>
             </a>
           </div>
 
@@ -215,7 +109,7 @@
             </li>
             <li>
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
-              <span data-i18n="hero.fact2">Ноль телеметрии и аккаунтов</span>
+              <span data-i18n="hero.fact2">Ноль телеметрии и облачных аккаунтов</span>
             </li>
             <li>
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
@@ -224,7 +118,6 @@
           </ul>
         </div>
 
-        <!-- Live Interactive App Preview -->
         <div class="showcase-shell" role="region" aria-label="Живой предпросмотр интерфейса Zilore Connect">
           <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-terminal" checked>
           <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-security">
@@ -268,7 +161,6 @@
                 </span>
               </button>
             </div>
-
             <div class="showcase-panel panel-security">
               <button class="shot-trigger" type="button" data-lightbox-index="1" data-shot-key="g2" aria-label="Центр безопасности и аудита Linux">
                 <img src="assets/screenshots/02-security-center.webp" width="1207" height="763" alt="Центр безопасности и аудита Linux" loading="lazy" decoding="async">
@@ -278,7 +170,6 @@
                 </span>
               </button>
             </div>
-
             <div class="showcase-panel panel-monitor">
               <button class="shot-trigger" type="button" data-lightbox-index="2" data-shot-key="g3" aria-label="Каталог расширений: 15 готовых модулей">
                 <img src="assets/screenshots/03-enterprise-plugins.webp" width="1037" height="701" alt="Каталог расширений: 15 готовых модулей" loading="lazy" decoding="async">
@@ -288,7 +179,6 @@
                 </span>
               </button>
             </div>
-
             <div class="showcase-panel panel-editor">
               <button class="shot-trigger" type="button" data-lightbox-index="3" data-shot-key="g4" aria-label="Встроенный текстовый редактор">
                 <img src="assets/screenshots/04-live-editor.webp" width="1026" height="672" alt="Встроенный текстовый редактор" loading="lazy" decoding="async">
@@ -311,12 +201,56 @@
       </div>
     </section>
 
+    <!-- ==================== HUMAN-FIRST & SYSADMIN PHILOSOPHY ==================== -->
+    <section id="philosophy" class="section">
+      <div class="container">
+        <div class="manifesto-card">
+          <div class="manifesto-head">
+            <span class="section-kicker" data-i18n="phil.kicker">Философия продукта</span>
+            <h2 data-i18n="phil.title">Создано для людей и системных администраторов</h2>
+            <p data-i18n="phil.lead">
+              Zilore Connect разрабатывается в первую очередь ради живого удобства в ежедневной работе с серверами — без навязанных подписок, лишних кликов и перегруженных интерфейсов. Каждый инструмент доводится до того состояния, которым комфортно пользоваться самому каждый день.
+            </p>
+          </div>
+          <div class="manifesto-pillars">
+            <article class="pillar-item">
+              <div class="card-icon">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-users"></use></svg>
+              </div>
+              <h3 data-i18n="phil.p1.title">Удобство в каждой детали</h3>
+              <p data-i18n="phil.p1.desc">
+                Одинаковая логика окон, понятные горячие клавиши, поиск команд по Ctrl+K, закрепление нужных окон поверх экрана и спокойный дизайн без визуального шума.
+              </p>
+            </article>
+            <article class="pillar-item">
+              <div class="card-icon">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-clock"></use></svg>
+              </div>
+              <h3 data-i18n="phil.p2.title">Экономия времени и ресурсов ПК</h3>
+              <p data-i18n="phil.p2.desc">
+                Никакого встроенного браузера на сотни мегабайт RAM. Программа открывается мгновенно, стабильно держит сессию при слабом интернете и работает полностью офлайн.
+              </p>
+            </article>
+            <article class="pillar-item">
+              <div class="card-icon card-icon-emerald">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+              </div>
+              <h3 data-i18n="phil.p3.title">Уважение к приватности</h3>
+              <p data-i18n="phil.p3.desc">
+                Адреса серверов, пароли и SSH-ключи остаются исключительно на вашем компьютере. Никакой обязательной регистрации и ноль фоновой телеметрии.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== FEATURES ==================== -->
     <section id="features" class="section section-soft">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker" data-i18n="features.kicker">Что внутри</span>
-          <h2 class="section-title" data-i18n="features.title">Всё нужное для серверов — без перегруза и лишних окон</h2>
+          <h2 class="section-title" data-i18n="features.title">Всё нужное для серверов — в одном рабочем пространстве</h2>
           <p class="section-desc" data-i18n="features.desc">
             Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым и понятным приложением.
           </p>
@@ -324,68 +258,39 @@
 
         <div class="cards-grid">
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg></div>
             <h3 data-i18n="f1.title">Быстрый нативный терминал</h3>
-            <p data-i18n="f1.desc">
-              Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, отдельное выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.
-            </p>
+            <p data-i18n="f1.desc">Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.</p>
             <div class="card-tag" data-i18n="f1.tag">SSH · Локальная консоль · Авто-переподключение</div>
           </article>
-
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-folder"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-folder"></use></svg></div>
             <h3 data-i18n="f2.title">Двухпанельный SFTP</h3>
-            <p data-i18n="f2.desc">
-              Удобная адресная строка Ctrl+L, сравнение папок, групповое переименование, докачка после обрывов и бережная работа с любыми дисками — NVMe, SSD и HDD.
-            </p>
+            <p data-i18n="f2.desc">Удобная адресная строка Ctrl+L, сравнение папок, групповое переименование, докачка после обрывов и бережная работа с любыми дисками — NVMe, SSD и HDD.</p>
             <div class="card-tag" data-i18n="f2.tag">Быстрая передача · Сравнение · Докачка</div>
           </article>
-
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-monitor"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-monitor"></use></svg></div>
             <h3 data-i18n="f3.title">Монитор, Docker, Cron и UFW</h3>
-            <p data-i18n="f3.desc">
-              Живые графики процессора, памяти, дисков и сети, список процессов, управление контейнерами Docker, службами systemd, задачами Cron и правилами файрвола.
-            </p>
+            <p data-i18n="f3.desc">Живые графики процессора, памяти, дисков и сети, список процессов, управление контейнерами Docker, службами systemd, задачами Cron и правилами файрвола.</p>
             <div class="card-tag" data-i18n="f3.tag">Мониторинг · Контейнеры · Файрвол</div>
           </article>
-
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg></div>
             <h3 data-i18n="f4.title">Центр безопасности Linux</h3>
-            <p data-i18n="f4.desc">
-              Проверка настроек сервера с понятной оценкой до 100 баллов, безопасным предпросмотром команд перед выполнением, исправлением замечаний в 1 клик и готовыми отчётами.
-            </p>
+            <p data-i18n="f4.desc">Проверка настроек сервера с понятной оценкой до 100 баллов, безопасным предпросмотром команд перед выполнением, исправлением замечаний в 1 клик и готовыми отчётами.</p>
             <div class="card-tag" data-i18n="f4.tag">Аудит сервера · Предпросмотр · Отчёты</div>
           </article>
-
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg></div>
             <h3 data-i18n="f5.title">Редактор, архиватор и HashTab</h3>
-            <p data-i18n="f5.desc">
-              Редактирование конфигов прямо на сервере с автобэкапом .bak, встроенный архиватор (ZIP, 7z, tar.zst с паролем) и быстрая сверка контрольных сумм файлов.
-            </p>
+            <p data-i18n="f5.desc">Редактирование конфигов прямо на сервере с автобэкапом .bak, встроенный архиватор (ZIP, 7z, tar.zst с паролем) и быстрая сверка контрольных сумм файлов.</p>
             <div class="card-tag" data-i18n="f5.tag">Редактор по SFTP · Архивы · Проверка хешей</div>
           </article>
-
           <article class="card">
-            <div class="card-icon">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-cloud"></use></svg>
-            </div>
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-cloud"></use></svg></div>
             <h3 data-i18n="f6.title">15 готовых модулей и облака</h3>
-            <p data-i18n="f6.desc">
-              Подключаемые расширения для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS, облачных дисков и командного хранилища TeamVault.
-            </p>
+            <p data-i18n="f6.desc">Подключаемые расширения для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS, облачных дисков и командного хранилища TeamVault.</p>
             <div class="card-tag" data-i18n="f6.tag">Облака · Роутеры · Виртуализация</div>
           </article>
         </div>
@@ -411,16 +316,14 @@
       </div>
     </section>
 
-    <!-- ==================== LIVE SCREENSHOTS GALLERY WITH FILTERS ==================== -->
+    <!-- ==================== SCREENSHOTS ==================== -->
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-head section-head-split">
           <div class="section-head-copy">
             <span class="section-kicker" data-i18n="gal.kicker">Живой интерфейс</span>
             <h2 class="section-title" data-i18n="gal.title">Скриншоты программы v1.0.0</h2>
-            <p class="section-desc" data-i18n="gal.desc">
-              Нажмите на любой экран, чтобы рассмотреть детали в полном разрешении. На смартфонах работают свайпы, на ПК и ТВ — стрелки.
-            </p>
+            <p class="section-desc" data-i18n="gal.desc">Нажмите на любой экран, чтобы рассмотреть детали в полном разрешении. На смартфонах работают свайпы, на ПК и ТВ — стрелки.</p>
           </div>
           <div class="gallery-filters" role="group" aria-label="Фильтр скриншотов">
             <button class="filter-pill" type="button" data-gallery-filter="all" aria-pressed="true" data-i18n="gal.f.all">Все (10)</button>
@@ -565,57 +468,43 @@
       </div>
     </section>
 
-    <!-- ==================== SECURITY ==================== -->
+    <!-- ==================== SECURITY SUMMARY ==================== -->
     <section id="security" class="section section-soft">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker" data-i18n="sec.kicker">Надёжная защита</span>
           <h2 class="section-title" data-i18n="sec.title">Ваши ключи и серверы принадлежат только вам</h2>
-          <p class="section-desc" data-i18n="sec.desc">
-            Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не собирает телеметрию.
-          </p>
+          <p class="section-desc" data-i18n="sec.desc">Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не собирает телеметрию.</p>
         </div>
 
         <div class="security-grid">
           <article class="card">
-            <div class="card-icon card-icon-emerald">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
-            </div>
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg></div>
             <h3 data-i18n="s1.title">Постквантовое шифрование SSH (PQC)</h3>
-            <p data-i18n="s1.desc">
-              На современных серверах OpenSSH автоматически включается гибридный постквантовый обмен ключами (mlkem768x25519) с индикатором PQC в нижней строке и строгой защитой от подмены сервера.
-            </p>
+            <p data-i18n="s1.desc">На современных серверах OpenSSH автоматически включается гибридный постквантовый обмен ключами (mlkem768x25519) с индикатором PQC в нижней строке и строгой защитой от подмены сервера.</p>
           </article>
-
           <article class="card">
-            <div class="card-icon card-icon-emerald">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"></use></svg>
-            </div>
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"></use></svg></div>
             <h3 data-i18n="s2.title">Зашифрованное хранилище и бэкап серверов</h3>
-            <p data-i18n="s2.desc">
-              Данные на ПК защищены средствами Windows. В любой момент все серверы с логинами, паролями и ключами можно сохранить в один зашифрованный файл .zilorevault (AES-256) или открыть базу KeePass.
-            </p>
+            <p data-i18n="s2.desc">Данные на ПК защищены средствами Windows. В любой момент все серверы с логинами, паролями и ключами можно сохранить в один зашифрованный файл .zilorevault (AES-256) или открыть базу KeePass.</p>
           </article>
-
           <article class="card">
-            <div class="card-icon card-icon-emerald">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-server"></use></svg>
-            </div>
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-server"></use></svg></div>
             <h3 data-i18n="s3.title">Изолированная защита расширений</h3>
-            <p data-i18n="s3.desc">
-              Подключаемые модули работают в отдельной песочнице с ограниченными правами, контролем памяти и проверкой цифровой подписи — расширение не может вмешаться в основную программу.
-            </p>
+            <p data-i18n="s3.desc">Подключаемые модули работают в отдельной песочнице с ограниченными правами, контролем памяти и проверкой цифровой подписи — расширение не может вмешаться в основную программу.</p>
           </article>
-
           <article class="card">
-            <div class="card-icon card-icon-emerald">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg>
-            </div>
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg></div>
             <h3 data-i18n="s4.title">Проверка подлинности и ноль телеметрии</h3>
-            <p data-i18n="s4.desc">
-              Каждый выпуск публикуется с контрольными суммами SHA-256, а встроенное обновление всегда сверяет целостность файла до запуска. Никакого скрытого сбора данных.
-            </p>
+            <p data-i18n="s4.desc">Каждый выпуск публикуется с контрольными суммами SHA-256, а встроенное обновление всегда сверяет целостность файла до запуска. Никакого скрытого сбора данных.</p>
           </article>
+        </div>
+
+        <div class="section-action-row">
+          <a class="btn btn-secondary" href="security.html">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+            <span data-i18n="sec.more">Подробнее в Центре безопасности</span>
+          </a>
         </div>
       </div>
     </section>
@@ -626,44 +515,34 @@
         <div class="section-head">
           <span class="section-kicker" data-i18n="dl.kicker">Загрузка и установка</span>
           <h2 class="section-title"><span data-i18n="dl.title.prefix">Скачать Zilore Connect </span><span data-release-version>v1.0.0</span></h2>
-          <p class="section-desc" data-i18n="dl.desc">
-            Для Windows 10 (1809+) и Windows 11 (64-bit). Все необходимые системные библиотеки уже внутри — ничего дополнительно скачивать не придётся.
-          </p>
+          <p class="section-desc" data-i18n="dl.desc">Для Windows 10 (1809+) и Windows 11 (64-bit). Все необходимые системные библиотеки уже внутри — ничего дополнительно скачивать не придётся.</p>
         </div>
 
         <div class="download-grid">
           <article class="dl-card dl-card-featured">
             <span class="dl-badge" data-i18n="dl.rec">Рекомендуется</span>
             <h3 data-i18n="dl.setup.title">Установщик Windows (Setup EXE)</h3>
-            <p data-i18n="dl.setup.desc">
-              Быстрая установка для себя или всех пользователей с ярлыками, сохранением настроек при обновлении и аккуратным удалением.
-            </p>
+            <p data-i18n="dl.setup.desc">Быстрая установка для себя или всех пользователей с ярлыками, сохранением настроек при обновлении и аккуратным удалением.</p>
             <div class="dl-meta" data-release-meta="setup">Windows 10/11 x64 · Всё включено</div>
             <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="setup">
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
               <span data-i18n="dl.setup.btn">Скачать Setup.exe</span>
             </a>
           </article>
-
           <article class="dl-card">
             <span class="dl-badge" data-i18n="dl.port.badge">Без установки</span>
             <h3 data-i18n="dl.port.title">Портативная версия (Portable ZIP)</h3>
-            <p data-i18n="dl.port.desc">
-              Распакуйте в любую папку или на флешку — настройки и профили хранятся рядом с программой, без записей в реестр Windows.
-            </p>
+            <p data-i18n="dl.port.desc">Распакуйте в любую папку или на флешку — настройки и профили хранятся рядом с программой, без записей в реестр Windows.</p>
             <div class="dl-meta" data-release-meta="portable">Windows x64 · Готова к флешке</div>
             <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="portable">
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
               <span data-i18n="dl.port.btn">Скачать Portable ZIP</span>
             </a>
           </article>
-
           <article class="dl-card">
             <span class="dl-badge" data-i18n="dl.ent.badge">Для компаний</span>
             <h3 data-i18n="dl.ent.title">MSI, модули и CLI</h3>
-            <p data-i18n="dl.ent.desc">
-              Корпоративный пакет MSI с политиками GPO, набор из 15 подключаемых модулей и консольная утилита zilore-cli.
-            </p>
+            <p data-i18n="dl.ent.desc">Корпоративный пакет MSI с политиками GPO, набор из 15 подключаемых модулей и консольная утилита zilore-cli.</p>
             <div class="dl-meta" data-release-meta="msi">MSI · GPO · 15 модулей · CLI</div>
             <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-asset="msi">
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-external"></use></svg>
@@ -686,14 +565,15 @@
           </div>
           <div class="verify-links">
             <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-release-sums data-i18n="verify.sums">Сверить с SHA256SUMS.txt на GitHub</a>
-            <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/RELEASE_NOTES_v1.0.0.md" target="_blank" rel="noopener noreferrer" data-i18n="verify.notes">Что нового в v1.0.0</a>
-            <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/tree/main/docs" target="_blank" rel="noopener noreferrer" data-i18n="verify.docs">Руководства (RU / EN)</a>
+            <a href="changelog.html" data-i18n="verify.notes">Что нового в v1.0.0</a>
+            <a href="docs.html" data-i18n="verify.docs">Документация и клавиши</a>
+            <a href="terms.html" data-i18n="footer.terms">Лицензия (EULA)</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== BALANCED 2-COL FAQ + NEW YEAR 2027 GIFT & COUNTDOWN ==================== -->
+    <!-- ==================== FAQ & CORPORATE SUPPORT ==================== -->
     <section id="faq" class="section section-soft">
       <div class="container">
         <div class="section-head">
@@ -709,101 +589,67 @@
                 <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
               </summary>
               <div class="faq-body">
-                <p data-i18n="q1.a">
-                  Вам не нужно держать открытыми три разные программы и тратить сотни мегабайт RAM на встроенный браузер.
-                  Zilore Connect объединяет быстрый нативный терминал, двухпанельный SFTP, редактор, архиватор и мониторинг Linux в едином интерфейсе Windows 11.
-                </p>
+                <p data-i18n="q1.a">Вам не нужно держать открытыми три разные программы и тратить сотни мегабайт RAM на встроенный браузер. Zilore Connect объединяет быстрый нативный терминал, двухпанельный SFTP, редактор, архиватор и мониторинг Linux в едином интерфейсе Windows 11.</p>
               </div>
             </details>
-
             <details class="faq-item">
               <summary>
                 <span data-i18n="q2.q">Почему Windows SmartScreen может показать предупреждение при первом запуске?</span>
                 <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
               </summary>
               <div class="faq-body">
-                <p data-i18n="q2.a">
-                  SmartScreen оценивает репутацию новых программ по статистике скачиваний, пока приложение набирает историю установок.
-                  Перед запуском всегда можно сверить SHA-256 файла с официальным релизом на GitHub.
-                </p>
+                <p data-i18n="q2.a">SmartScreen оценивает репутацию новых программ по статистике скачиваний, пока приложение набирает историю установок. Перед запуском всегда можно сверить SHA-256 файла с официальным релизом на GitHub.</p>
               </div>
             </details>
-
             <details class="faq-item">
               <summary>
                 <span data-i18n="q3.q">Можно ли перенести все серверы, пароли и ключи на другой ПК?</span>
                 <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
               </summary>
               <div class="faq-body">
-                <p data-i18n="q3.a">
-                  Да. В разделе «Настройки → Серверы» или по правому клику на списке серверов нажмите «Бэкап всех серверов (.zilorevault)» —
-                  программа создаст один зашифрованный файл AES-256 с вашим мастер-паролем, который восстанавливается в один клик на новом компьютере.
-                </p>
+                <p data-i18n="q3.a">Да. В разделе «Настройки → Серверы» или по правому клику на списке серверов нажмите «Бэкап всех серверов (.zilorevault)» — программа создаст один зашифрованный файл AES-256 с вашим мастер-паролем, который восстанавливается в один клик на новом компьютере.</p>
               </div>
             </details>
-
             <details class="faq-item">
               <summary>
                 <span data-i18n="q4.q">Работает ли программа в закрытых сетях без доступа в интернет?</span>
                 <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
               </summary>
               <div class="faq-body">
-                <p data-i18n="q4.a">
-                  Полностью. Zilore Connect не требует облачного аккаунта, работает полностью офлайн, поддерживает собственный сервер командных секретов TeamVault и групповые политики Windows.
-                </p>
+                <p data-i18n="q4.a">Полностью. Zilore Connect не требует облачного аккаунта, работает полностью офлайн, поддерживает собственный сервер командных секретов TeamVault и групповые политики Windows.</p>
               </div>
             </details>
-
             <details class="faq-item">
               <summary>
                 <span data-i18n="q5.q">Куда сообщать об ошибках или предложить новую функцию?</span>
                 <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron"></use></svg>
               </summary>
               <div class="faq-body">
-                <p data-i18n="q5.a">
-                  Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть кнопка создания очищенного отчёта диагностики без паролей и личных IP-адресов.
-                </p>
+                <p data-i18n="q5.a">Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть кнопка создания очищенного отчёта диагностики без паролей и личных IP-адресов.</p>
               </div>
             </details>
           </div>
 
           <aside class="faq-aside">
-            <div id="holiday-2027" class="holiday-card festive-only">
-              <img class="holiday-corner" src="assets/img/pine-corner.svg" width="112" height="45" alt="" loading="lazy">
-              <img class="holiday-art" src="assets/img/newyear-tree-gifts.svg" width="248" height="155" alt="" loading="lazy">
-              <h3 data-i18n="ny.card.title">С наступающим Новым 2027 годом!</h3>
-              <p data-i18n="ny.card.desc">
-                Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.
-              </p>
-
-              <div id="ny-countdown" class="countdown-row" aria-label="Обратный отсчёт до Нового 2027 года">
-                <div class="cd-cell"><span id="cd-days" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.d">дн</span></div>
-                <div class="cd-cell"><span id="cd-hours" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.h">ч</span></div>
-                <div class="cd-cell"><span id="cd-mins" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.m">мин</span></div>
-                <div class="cd-cell"><span id="cd-secs" class="cd-num">--</span><span class="cd-lbl" data-i18n="ny.cd.s">сек</span></div>
-              </div>
-
-              <div class="gift-action-wrap">
-                <div id="gift-burst-host" class="gift-burst-host" aria-hidden="true"></div>
-                <button id="open-gift-btn" class="btn btn-secondary btn-sm gift-btn" type="button">
-                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-gift"></use></svg>
-                  <span data-i18n="ny.gift.btn">Открыть новогоднее пожелание</span>
-                </button>
-                <div id="gift-wish-box" class="gift-wish-box" role="status" aria-live="polite" hidden></div>
-              </div>
-            </div>
-
             <div class="support-card">
-              <h3 data-i18n="sup.title">Документация и помощь</h3>
-              <p data-i18n="sup.desc">Нужна подсказка по настройке или есть идея для следующей версии? Мы всегда на связи.</p>
+              <h3 data-i18n="sup.title">Документация и поддержка</h3>
+              <p data-i18n="sup.desc">Руководства, горячие клавиши, политика безопасности и прямая связь с разработчиком.</p>
               <div class="support-links">
-                <a id="doc-guide-link" class="support-link" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/USER_GUIDE_RU.md" target="_blank" rel="noopener noreferrer">
+                <a class="support-link" href="docs.html">
                   <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-book"></use></svg>
                   <span data-i18n="sup.guide">Руководство пользователя</span>
                 </a>
-                <a id="doc-keys-link" class="support-link" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/KEYBOARD_SHORTCUTS_RU.md" target="_blank" rel="noopener noreferrer">
+                <a class="support-link" href="docs.html#shortcuts">
                   <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg>
                   <span data-i18n="sup.keys">Горячие клавиши</span>
+                </a>
+                <a class="support-link" href="security.html">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
+                  <span data-i18n="nav.security">Центр безопасности</span>
+                </a>
+                <a class="support-link" href="changelog.html">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-file"></use></svg>
+                  <span data-i18n="nav.changelog">История релизов</span>
                 </a>
                 <a class="support-link" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/issues" target="_blank" rel="noopener noreferrer">
                   <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg>
@@ -822,25 +668,56 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Zilore Connect</strong> · © 2026 Zilore · <a href="mailto:support@zilore.app">support@zilore.app</a>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+            <span>Zilore Connect</span>
+          </a>
+          <p class="footer-brand-desc" data-i18n="footer.about">
+            Нативная рабочая станция SSH, SFTP и DevOps для Windows. Создана для людей и системных администраторов — быстро, локально и без лишнего шума.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.product">Продукт</h3>
+          <ul>
+            <li><a href="index.html#features" data-i18n="nav.features">Возможности</a></li>
+            <li><a href="index.html#screenshots" data-i18n="nav.screenshots">Скриншоты</a></li>
+            <li><a href="index.html#download" data-i18n="nav.download">Скачать</a></li>
+            <li><a href="changelog.html" data-i18n="nav.changelog">История релизов</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.resources">Ресурсы</h3>
+          <ul>
+            <li><a href="docs.html" data-i18n="nav.docs">Документация</a></li>
+            <li><a href="docs.html#shortcuts" data-i18n="sup.keys">Горячие клавиши</a></li>
+            <li><a href="security.html" data-i18n="nav.security">Центр безопасности</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.legal">Правовая информация и связь</h3>
+          <ul>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Приватность</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Лицензия (EULA)</a></li>
+            <li><a href=".well-known/security.txt">Security.txt</a></li>
+            <li><a href="mailto:support@zilore.app">support@zilore.app</a></li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-festive festive-only">
-        <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg>
-        <span data-i18n="footer.ny">С наступающим 2027 годом!</span>
+
+      <div class="footer-bottom">
+        <span>© 2026 Zilore · <span data-i18n="footer.rights">Все права защищены</span></span>
+        <span><a href="https://zilore.app" target="_blank" rel="noopener noreferrer">zilore.app</a> · <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">GitHub Releases</a></span>
       </div>
-      <nav class="footer-links" aria-label="Ссылки подвала">
-        <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">Релизы</a>
-        <a href="privacy.html" data-i18n="footer.privacy">Приватность</a>
-        <a href=".well-known/security.txt">Security.txt</a>
-        <a href="https://zilore.app" target="_blank" rel="noopener noreferrer">zilore.app</a>
-      </nav>
     </div>
   </footer>
 
-  <!-- Floating Back-to-Top Button -->
   <button id="back-to-top" class="back-top-btn" type="button" aria-label="Наверх">
     <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"></use></svg>
   </button>

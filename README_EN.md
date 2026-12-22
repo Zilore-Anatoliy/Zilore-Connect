@@ -16,7 +16,9 @@
   <p>
     <a href="https://connect.zilore.app"><strong>Official Website (connect.zilore.app)</strong></a> ·
     <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><strong>Download v1.0.0</strong></a> ·
-    <a href="RELEASE_NOTES_v1.0.0.md">Release Notes</a> ·
+    <a href="https://connect.zilore.app/docs.html">Documentation</a> ·
+    <a href="https://connect.zilore.app/security.html">Security</a> ·
+    <a href="https://connect.zilore.app/changelog.html">Changelog</a> ·
     <a href="README.md">Русская версия</a>
   </p>
 </div>
@@ -29,11 +31,11 @@
 
 ---
 
-## Why Zilore Connect
+## Built for People and System Administrators
 
-Managing Linux servers on Windows usually means juggling separate terminal, SFTP, config editor, and monitoring tools — or running heavy Electron apps that consume hundreds of megabytes of RAM.
+**Zilore Connect** is designed first and foremost for everyday comfort when managing servers — without forced subscriptions, unnecessary clicks, or Electron bloat.
 
-**Zilore Connect** brings everything together into one fast native **.NET 10** desktop workstation: no account registration, no cloud lock-in, and zero background telemetry.
+Managing Linux infrastructure on Windows usually means juggling three or four separate utilities for SSH, SFTP, config editing, and monitoring. Zilore Connect unifies everything into one fast native Windows 10/11 desktop workstation: instant startup, full offline readiness, and zero telemetry.
 
 ---
 
@@ -143,4 +145,5 @@ Get-FileHash .\ZiloreConnect_Setup_v1.0.0_win-x64.exe -Algorithm SHA256
 * **Administrator Guide (GPO / MSI / TeamVault):** [English (`docs/ADMIN_GUIDE_EN.md`)](docs/ADMIN_GUIDE_EN.md) · [Русский (`docs/ADMIN_GUIDE_RU.md`)](docs/ADMIN_GUIDE_RU.md)
 * **Keyboard Shortcuts:** [English (`docs/KEYBOARD_SHORTCUTS_EN.md`)](docs/KEYBOARD_SHORTCUTS_EN.md) · [Русский (`docs/KEYBOARD_SHORTCUTS_RU.md`)](docs/KEYBOARD_SHORTCUTS_RU.md)
 * **License & Legal:** [EULA (EN)](legal/License_EN.txt) · [Лицензия (RU)](legal/License_RU.txt) · [Third-Party Notices](legal/THIRD-PARTY-NOTICES.txt)
-* **Support & Bug Reports:** [GitHub Issues](https://github.com/Zilore-Anatoliy/Zilore-Connect/issues) · `support@zilore.app` · [https://connect.zilore.app](https://connect.zilore.app)
+* **Corporate Portal:** [connect.zilore.app](https://connect.zilore.app) · [Documentation](https://connect.zilore.app/docs.html) · [Security Center](https://connect.zilore.app/security.html) · [Privacy](https://connect.zilore.app/privacy.html)
+* **Support & Bug Reports:** [GitHub Issues](https://github.com/Zilore-Anatoliy/Zilore-Connect/issues) · `support@zilore.app`

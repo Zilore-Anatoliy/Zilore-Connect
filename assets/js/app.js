@@ -15,58 +15,49 @@
   var DOC_LINKS = {
     ru: {
       guide: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/USER_GUIDE_RU.md',
+      admin: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/ADMIN_GUIDE_RU.md',
       keys: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/KEYBOARD_SHORTCUTS_RU.md'
     },
     en: {
       guide: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/USER_GUIDE_EN.md',
+      admin: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/ADMIN_GUIDE_EN.md',
       keys: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/KEYBOARD_SHORTCUTS_EN.md'
     }
   };
 
-  var GIFT_WISHES = {
-    ru: [
-      'С наступающим 2027! Совет: нажмите Ctrl+K в Zilore Connect, чтобы за секунду найти любой сервер, сниппет или инструмент.',
-      'Пусть в 2027 году аптайм держится на 99.99%! Совет: при подключении к OpenSSH проверьте зелёный значок PQC в нижней строке.',
-      'Ни одного потерянного конфига в новом году! Совет: сохраните все серверы с паролями и ключами в один зашифрованный файл .zilorevault.',
-      'Спокойных дежурств и быстрых релизов! Совет: включите предпросмотр (Dry-Run) в Центре безопасности, чтобы проверить команду до запуска.',
-      'Счастливого Нового 2027 года! Совет: кнопка с булавкой (Pin) закрепляет консоль, монитор или редактор поверх всех окон Windows.'
-    ],
-    en: [
-      'Happy New Year 2027! Tip: press Ctrl+K in Zilore Connect to jump straight to any server, snippet, or tool in one second.',
-      'Wishing you 99.99% uptime in 2027! Tip: look for the green PQC badge in the status bar confirming post-quantum SSH encryption.',
-      'Zero lost configs in the new year! Tip: back up all servers, passwords, and keys into one AES-256 .zilorevault file in a single click.',
-      'Smooth deployments and quiet nights! Tip: toggle Dry-Run preview in the Linux Security Center to inspect commands before execution.',
-      'Have a wonderful 2027! Tip: use the Pin button in Terminal, Monitor, Editor, VNC, or RDP to keep critical windows always on top.'
-    ]
-  };
-
   var I18N = {
     ru: {
-      'meta.home.title': 'Zilore Connect — Быстрая рабочая станция SSH, SFTP и DevOps для Windows',
-      'meta.home.desc': 'Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности, встроенный редактор и 15 готовых модулей для Windows 10/11.',
+      'meta.home.title': 'Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows',
+      'meta.home.desc': 'Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности и 15 модулей для системных администраторов на Windows 10/11.',
+      'meta.docs.title': 'Документация и горячие клавиши — Zilore Connect',
+      'meta.docs.desc': 'Быстрый старт, ключевые сценарии администрирования, резервный перенос профилей и справочник горячих клавиш Zilore Connect v1.0.0.',
+      'meta.security.title': 'Центр безопасности — Zilore Connect',
+      'meta.security.desc': 'Архитектура защиты Zilore Connect: постквантовый SSH (PQC), локальное шифрование паролей и бэкапов, песочница плагинов и проверка SHA-256.',
+      'meta.changelog.title': 'История релизов — Zilore Connect',
+      'meta.changelog.desc': 'Что нового в Zilore Connect v1.0.0: нативный GPU-терминал, постквантовый SSH, двухпанельный SFTP, Центр безопасности Linux и 15 модулей.',
       'meta.privacy.title': 'Приватность и безопасность — Zilore Connect',
       'meta.privacy.desc': 'Политика приватности сайта connect.zilore.app и приложения Zilore Connect: ноль телеметрии, ноль трекеров, локальное шифрование.',
+      'meta.terms.title': 'Лицензионное соглашение (EULA) — Zilore Connect',
+      'meta.terms.desc': 'Условия использования программного обеспечения Zilore Connect для личной и корпоративной работы.',
       'meta.notfound.title': '404 — Страница не найдена · Zilore Connect',
       'meta.notfound.desc': 'Запрошенная страница на connect.zilore.app не найдена.',
 
       'skip': 'Перейти к основному содержанию',
       'nav.features': 'Возможности',
       'nav.screenshots': 'Скриншоты',
+      'nav.docs': 'Документация',
       'nav.security': 'Безопасность',
+      'nav.changelog': 'Релизы',
       'nav.download': 'Скачать',
-      'nav.faq': 'Вопросы',
       'nav.cta': 'Скачать',
-      'nav.home': 'На главную',
-      'nav.back': '← На главную',
 
       'hero.eyebrow': 'Windows 10 / 11 · Постквантовый SSH',
-      'hero.ny': 'С наступающим 2027 годом!',
       'hero.title': 'Единая рабочая станция SSH, SFTP и DevOps',
       'hero.lead': 'Быстрая нативная программа для управления серверами без тяжести Electron. Терминал, двухпанельный SFTP, живой мониторинг, проверка безопасности Linux и встроенный редактор — в одном чистом окне.',
       'hero.download': 'Скачать Zilore Connect',
-      'hero.github': 'Открыть на GitHub',
+      'hero.docs': 'Документация',
       'hero.fact1': 'Мгновенный запуск без браузерного движка',
-      'hero.fact2': 'Ноль телеметрии и аккаунтов',
+      'hero.fact2': 'Ноль телеметрии и облачных аккаунтов',
       'hero.fact3': 'Русский и английский интерфейс',
       'hero.status': 'Нативный интерфейс · 10 живых скриншотов',
       'hero.status.right': '15 модулей · Офлайн-готовность',
@@ -76,12 +67,21 @@
       'tab.plugins': 'Модули и облака',
       'tab.editor': 'Редактор',
 
-      'features.kicker': 'Что внутри',
-      'features.title': 'Всё нужное для серверов — без перегруза и лишних окон',
-      'features.desc': 'Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым и понятным приложением.',
+      'phil.kicker': 'Философия продукта',
+      'phil.title': 'Создано для людей и системных администраторов',
+      'phil.lead': 'Zilore Connect разрабатывается в первую очередь ради живого удобства в ежедневной работе с серверами — без навязанных подписок, лишних кликов и перегруженных интерфейсов. Каждый инструмент доводится до того состояния, которым комфортно пользоваться самому каждый день.',
+      'phil.p1.title': 'Удобство в каждой детали',
+      'phil.p1.desc': 'Одинаковая логика окон, понятные горячие клавиши, поиск команд по Ctrl+K, закрепление нужных окон поверх экрана и спокойный дизайн без визуального шума.',
+      'phil.p2.title': 'Экономия времени и ресурсов ПК',
+      'phil.p2.desc': 'Никакого встроенного браузера на сотни мегабайт RAM. Программа открывается мгновенно, стабильно держит сессию при слабом интернете и работает полностью офлайн.',
+      'phil.p3.title': 'Уважение к приватности',
+      'phil.p3.desc': 'Адреса серверов, пароли и SSH-ключи остаются исключительно на вашем компьютере. Никакой обязательной регистрации и ноль фоновой телеметрии.',
 
+      'features.kicker': 'Что внутри',
+      'features.title': 'Всё нужное для серверов — в одном рабочем пространстве',
+      'features.desc': 'Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым и понятным приложением.',
       'f1.title': 'Быстрый нативный терминал',
-      'f1.desc': 'Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, отдельное выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.',
+      'f1.desc': 'Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.',
       'f1.tag': 'SSH · Локальная консоль · Авто-переподключение',
       'f2.title': 'Двухпанельный SFTP',
       'f2.desc': 'Удобная адресная строка Ctrl+L, сравнение папок, групповое переименование, докачка после обрывов и бережная работа с любыми дисками — NVMe, SSD и HDD.',
@@ -139,6 +139,7 @@
       'sec.kicker': 'Надёжная защита',
       'sec.title': 'Ваши ключи и серверы принадлежат только вам',
       'sec.desc': 'Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не собирает телеметрию.',
+      'sec.more': 'Подробнее в Центре безопасности',
       's1.title': 'Постквантовое шифрование SSH (PQC)',
       's1.desc': 'На современных серверах OpenSSH автоматически включается гибридный постквантовый обмен ключами (mlkem768x25519) с индикатором PQC в нижней строке и строгой защитой от подмены сервера.',
       's2.title': 'Зашифрованное хранилище и бэкап серверов',
@@ -172,7 +173,7 @@
       'verify.selectHint': 'Выделено (Ctrl+C)',
       'verify.sums': 'Сверить с SHA256SUMS.txt на GitHub',
       'verify.notes': 'Что нового в v1.0.0',
-      'verify.docs': 'Руководства (RU / EN)',
+      'verify.docs': 'Документация и клавиши',
 
       'faq.kicker': 'Частые вопросы',
       'faq.title': 'Коротко о главном',
@@ -187,78 +188,154 @@
       'q5.q': 'Куда сообщать об ошибках или предложить новую функцию?',
       'q5.a': 'Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть кнопка создания очищенного отчёта диагностики без паролей и личных IP-адресов.',
 
-      'ny.card.title': 'С наступающим Новым 2027 годом!',
-      'ny.card.title.arrived': 'С Новым 2027 годом!',
-      'ny.card.desc': 'Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.',
-      'ny.cd.d': 'дн',
-      'ny.cd.h': 'ч',
-      'ny.cd.m': 'мин',
-      'ny.cd.s': 'сек',
-      'ny.gift.btn': 'Открыть новогоднее пожелание',
-      'ny.gift.next': 'Ещё одно пожелание',
-      'sup.title': 'Документация и помощь',
-      'sup.desc': 'Нужна подсказка по настройке или есть идея для следующей версии? Мы всегда на связи.',
+      'sup.title': 'Документация и поддержка',
+      'sup.desc': 'Руководства, горячие клавиши, политика безопасности и прямая связь с разработчиком.',
       'sup.guide': 'Руководство пользователя',
       'sup.keys': 'Горячие клавиши',
       'sup.issues': 'Сообщить о проблеме (GitHub)',
 
-      'footer.ny': 'С наступающим 2027 годом!',
-      'footer.releases': 'Релизы',
-      'footer.privacy': 'Приватность',
-      'footer.home': 'Главная',
+      'docs.kicker': 'Документация',
+      'docs.h1': 'Руководство пользователя и горячие клавиши',
+      'docs.lead': 'Всё, что нужно для комфортного старта за 2 минуты и быстрой ежедневной работы с серверами. Полные руководства также встроены в саму программу по клавишам F1 и Shift+F1.',
+      'docs.start.title': 'Быстрый старт за 3 шага',
+      'docs.s1.t': 'Установите или распакуйте',
+      'docs.s1.d': 'Запустите Setup.exe или распакуйте Portable ZIP в любую папку. Дополнительные компоненты .NET 10 уже включены в дистрибутив.',
+      'docs.s2.t': 'Добавьте сервер и ключи',
+      'docs.s2.d': 'Откройте «Настройки → Серверы» (Ctrl+,), укажите адрес, логин и SSH-ключ или пароль. Поддерживаются ProxyJump и Windows SSH-Agent.',
+      'docs.s3.t': 'Управляйте в одном окне',
+      'docs.s3.d': 'Передавайте файлы в двухпанельном SFTP, открывайте консоль, монитор сервера или Центр безопасности Linux — всё синхронизировано по текущей сессии.',
+      'docs.keys.title': 'Основные горячие клавиши',
+      'docs.keys.desc': 'Большинство действий в Zilore Connect выполняется без отрыва рук от клавиатуры.',
+      'docs.col.key': 'Сочетание',
+      'docs.col.act': 'Действие',
+      'docs.k1': 'Командная палитра — мгновенный поиск серверов, сниппетов и инструментов',
+      'docs.k2': 'Перейти к адресной строке активной панели проводника (Windows / SFTP)',
+      'docs.k3': 'Открыть Центр управления и настроек (работает без блокировки главного окна)',
+      'docs.k4': 'Показать или скрыть скрытые файлы (.dot) в обеих панелях',
+      'docs.k5': 'Групповое переименование файлов (Multi-Rename)',
+      'docs.k6': 'Быстрая передача выбранных файлов между ПК и сервером',
+      'docs.k7': 'Открыть встроенное офлайн-руководство / полный справочник клавиш',
+      'docs.corp.title': 'Перенос профилей и корпоративное развёртывание',
+      'docs.c1': 'Бэкап всех серверов: в разделе «Настройки → Серверы» или по правому клику на списке серверов выберите «Бэкап» — создаётся один зашифрованный файл .zilorevault (AES-256) со всеми адресами, логинами, паролями и ключами.',
+      'docs.c2': 'Для корпоративных сетей: доступен MSI-пакет, шаблоны групповых политик Windows (ADMX/ADML), консольная утилита zilore-cli и собственный сервер командных секретов Zilore TeamVault.',
+      'docs.c3': 'Полные текстовые руководства также доступны в репозитории GitHub для офлайн-чтения и печати.',
+      'docs.btn.user': 'Полное руководство (Markdown)',
+      'docs.btn.admin': 'Руководство администратора (GPO / MSI)',
+      'docs.btn.keys': 'Все горячие клавиши',
 
-      'privacy.h1': 'Приватность и безопасность',
+      'secp.kicker': 'Центр доверия и безопасности',
+      'secp.h1': 'Архитектура защиты и проверка подлинности',
+      'secp.lead': 'Zilore Connect спроектирован по принципу «сначала безопасность и локальный контроль»: ваши ключи не покидают устройство, а каждый релиз проверяется криптографически.',
+      'secp.verify.h2': 'Как проверить целостность скачанного дистрибутива',
+      'secp.verify.p': 'Перед установкой вычислите хеш SHA-256 в PowerShell и сравните полученную строку с официальным файлом SHA256SUMS.txt в GitHub Releases:',
+      'secp.report.h2': 'Ответственное раскрытие уязвимостей',
+      'secp.report.p': 'Если вы обнаружили проблему безопасности в настольном приложении или на сайте connect.zilore.app, сообщите нам конфиденциально до публичного раскрытия:',
+      'secp.r1': 'Прямой адрес: support@zilore.app (укажите [SECURITY] в теме письма).',
+      'secp.r2': 'Первичное подтверждение получения обращения — в течение 48 часов.',
+      'secp.r3': 'Поддерживаемые версии: ветка 1.0.x (актуальный выпуск).',
+
+      'chg.kicker': 'История версий',
+      'chg.h1': 'Релизы Zilore Connect',
+      'chg.lead': 'Ключевые улучшения каждого стабильного выпуска, состав дистрибутива и прямые ссылки на официальные сборки.',
+      'chg.v100.title': 'Zilore Connect v1.0.0 — Стабильный выпуск',
+      'chg.v100.date': 'Декабрь 2026',
+      'chg.v100.mods': '15 модулей',
+      'chg.s1.h': 'Терминал и устойчивость на слабом интернете',
+      'chg.s1.1': 'Нативный GPU-рендеринг терминала с чёткими шрифтами, поддержкой HiDPI и нулевым расходом памяти встроенного браузера.',
+      'chg.s1.2': 'Предиктивный локальный ввод при высокой задержке сети, мгновенная проверка канала при смене Wi-Fi/VPN и авто-подхват сессий tmux.',
+      'chg.s1.3': 'Выносное окно терминала с закреплением поверх окон (Pin), локальная консоль и распознавание QR-кодов.',
+      'chg.s2.h': 'Двухпанельный SFTP, редактор и архиватор',
+      'chg.s2.1': 'Единая адресная строка Ctrl+L, сравнение папок, групповое переименование и автоматическая подстройка под NVMe, SSD и HDD.',
+      'chg.s2.2': 'Многовкладочный редактор конфигов по SFTP с резервными копиями .bak и встроенный архиватор (ZIP, 7z, tar.zst с шифрованием).',
+      'chg.s2.3': 'Проверка контрольных сумм по 8 алгоритмам за один проход (HashTab).',
+      'chg.s3.h': 'Мониторинг, безопасность Linux и бэкап серверов',
+      'chg.s3.1': 'Монитор сервера в реальном времени: CPU, RAM, диски, сеть, Docker/Podman, systemd, Cron и UFW.',
+      'chg.s3.2': 'Центр безопасности Linux: 100-балльная оценка, полноширинный поиск, предпросмотр Dry-Run и исправления в 1 клик.',
+      'chg.s3.3': 'Бэкап и восстановление всех серверов с паролями и ключами в один зашифрованный файл .zilorevault (AES-256).',
+      'chg.s3.4': 'Обновлённые окна VNC Viewer, RDP-клиента и NetOps-консоли в едином стиле Windows 11 Fluent, а также немодальный Центр настроек.',
+      'chg.btn.dl': 'Скачать v1.0.0 на GitHub',
+      'chg.btn.verify': 'Варианты установки и SHA-256',
+
+      'privacy.kicker': 'Приватность',
+      'privacy.h1': 'Приватность и ноль телеметрии',
       'privacy.lead': 'Коротко и без юридической воды: как обращаются с данными сайт connect.zilore.app и настольное приложение Zilore Connect.',
       'privacy.h2.1': '1. Сайт connect.zilore.app',
       'privacy.s1.1': 'Без трекеров и рекламы: на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.',
-      'privacy.s1.2': 'Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема, язык и новогодний режим хранятся только локально в вашем браузере.',
-      'privacy.s1.3': 'Хостинг: статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS. Единственный опциональный сетевой запрос — получение номера последнего релиза из официального GitHub API.',
+      'privacy.s1.2': 'Без отслеживающих cookie: выбранная тема и язык хранятся только локально в вашем браузере.',
+      'privacy.s1.3': 'Статический хостинг: страницы доставляются по защищённому соединению HTTPS.',
       'privacy.h2.2': '2. Приложение Zilore Connect',
       'privacy.s2.1': 'Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены средствами Windows (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256).',
       'privacy.s2.2': 'Ноль фоновой телеметрии: программа не собирает статистику использования, адреса ваших серверов или вводимые команды.',
-      'privacy.s2.3': 'Сетевые запросы по желанию: проверка обновлений обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.',
-      'privacy.h2.3': '3. Сообщить об уязвимости',
-      'privacy.s3.1': 'Если вы нашли проблему безопасности в приложении или на сайте, напишите напрямую на support@zilore.app или ознакомьтесь с файлом security.txt.',
+      'privacy.s2.3': 'Сетевые запросы по желанию: проверка обновлений обращается только к официальному источнику релизов и сверяет контрольную сумму SHA-256 перед установкой.',
+      'privacy.h2.3': '3. Контакты и официальные тексты',
+      'privacy.s3.1': 'По вопросам приватности и безопасности обращайтесь напрямую на support@zilore.app.',
+
+      'terms.kicker': 'Правовая информация',
+      'terms.h1': 'Лицензионное соглашение (EULA)',
+      'terms.lead': 'Краткое изложение ключевых условий использования Zilore Connect и прямые ссылки на полные юридические тексты.',
+      'terms.h2.1': 'Ключевые положения',
+      'terms.p1': 'Правообладатель: Zilore (Республика Беларусь), официальный портал — connect.zilore.app, связь — support@zilore.app.',
+      'terms.p2': 'Использование программы (включая установщик Setup.exe, MSI и портативную сборку Portable) означает согласие с условиями действующего Лицензионного соглашения.',
+      'terms.p3': 'Ответственность за сохранность мастер-паролей, резервных копий .zilorevault и правомерный доступ к администрируемым серверам несёт пользователь.',
+      'terms.p4': 'Полный перечень используемых открытых библиотек и их лицензий поставляется вместе с приложением в файле THIRD-PARTY-NOTICES.txt.',
+      'terms.h2.2': 'Официальные тексты документов',
+      'terms.docs.desc': 'Полные редакции соглашений доступны локально на сайте и внутри приложения в разделе «О программе → Правовая информация»:',
+      'terms.btn.ru': 'Лицензионное соглашение (RU)',
+      'terms.btn.en': 'End User License Agreement (EN)',
+      'terms.btn.tp': 'Сторонние компоненты',
 
       'e404.title': 'Страница не найдена',
       'e404.desc': 'Возможно, ссылка устарела или была введена с опечаткой.',
       'e404.home': 'Вернуться на connect.zilore.app',
       'e404.dl': 'Скачать на GitHub',
 
+      'footer.about': 'Нативная рабочая станция SSH, SFTP и DevOps для Windows. Создана для людей и системных администраторов — быстро, локально и без лишнего шума.',
+      'footer.col.product': 'Продукт',
+      'footer.col.resources': 'Ресурсы',
+      'footer.col.legal': 'Правовая информация и связь',
+      'footer.privacy': 'Приватность',
+      'footer.terms': 'Лицензия (EULA)',
+      'footer.rights': 'Все права защищены',
+      'footer.releases': 'GitHub Releases',
+
       'aria.theme.toLight': 'Переключить на светлую тему',
       'aria.theme.toDark': 'Переключить на тёмную тему',
       'aria.lang.switch': 'Switch language to English',
-      'aria.festive.off': 'Выключить новогоднее оформление',
-      'aria.festive.on': 'Включить новогоднее оформление',
       'aria.top': 'Наверх',
       'aria.lb.prev': 'Предыдущий скриншот',
       'aria.lb.next': 'Следующий скриншот',
       'aria.lb.close': 'Закрыть просмотр'
     },
     en: {
-      'meta.home.title': 'Zilore Connect — Fast Native SSH, SFTP & DevOps Workstation for Windows',
-      'meta.home.desc': 'Native SSH client with Post-Quantum encryption, dual-pane SFTP, Linux monitor, security audit, built-in editor, and 15 ready-made modules for Windows 10/11.',
-      'meta.privacy.title': 'Privacy & Security — Zilore Connect',
+      'meta.home.title': 'Zilore Connect — Corporate Native SSH, SFTP & DevOps Workstation for Windows',
+      'meta.home.desc': 'Native SSH client with Post-Quantum encryption, dual-pane SFTP, Linux monitor, security audit, and 15 modules built for system administrators on Windows 10/11.',
+      'meta.docs.title': 'Documentation & Keyboard Shortcuts — Zilore Connect',
+      'meta.docs.desc': 'Quick start guide, core server workflows, encrypted profile transfer, and keyboard shortcuts reference for Zilore Connect v1.0.0.',
+      'meta.security.title': 'Security & Trust Center — Zilore Connect',
+      'meta.security.desc': 'Zilore Connect security architecture: Post-Quantum SSH (PQC), local credential and backup encryption, isolated plugin sandbox, and SHA-256 verification.',
+      'meta.changelog.title': 'Release History — Zilore Connect',
+      'meta.changelog.desc': 'What is new in Zilore Connect v1.0.0: native GPU terminal, Post-Quantum SSH, dual-pane SFTP, Linux Security Center, and 15 modules.',
+      'meta.privacy.title': 'Privacy & Zero Telemetry — Zilore Connect',
       'meta.privacy.desc': 'Privacy policy for connect.zilore.app and Zilore Connect desktop app: zero telemetry, zero trackers, local encryption.',
+      'meta.terms.title': 'License Agreement (EULA) — Zilore Connect',
+      'meta.terms.desc': 'Terms of use for Zilore Connect software across personal and corporate environments.',
       'meta.notfound.title': '404 — Page Not Found · Zilore Connect',
       'meta.notfound.desc': 'The requested page on connect.zilore.app was not found.',
 
       'skip': 'Skip to main content',
       'nav.features': 'Features',
       'nav.screenshots': 'Screenshots',
+      'nav.docs': 'Docs',
       'nav.security': 'Security',
+      'nav.changelog': 'Releases',
       'nav.download': 'Download',
-      'nav.faq': 'FAQ',
       'nav.cta': 'Download',
-      'nav.home': 'Home',
-      'nav.back': '← Back to Home',
 
       'hero.eyebrow': 'Windows 10 / 11 · Post-Quantum SSH',
-      'hero.ny': 'Happy New Year 2027!',
       'hero.title': 'Unified SSH, SFTP & DevOps Workstation',
       'hero.lead': 'A fast native server management tool without Electron bloat. Terminal, dual-pane SFTP, live monitoring, Linux security audit, and config editor — in one clean window.',
       'hero.download': 'Download Zilore Connect',
-      'hero.github': 'View on GitHub',
+      'hero.docs': 'Documentation',
       'hero.fact1': 'Instant launch with zero browser bloat',
       'hero.fact2': 'Zero telemetry or cloud accounts',
       'hero.fact3': 'English & Russian interface',
@@ -270,10 +347,19 @@
       'tab.plugins': 'Modules & Cloud',
       'tab.editor': 'Editor',
 
-      'features.kicker': 'What is inside',
-      'features.title': 'Everything for your servers — without clutter',
-      'features.desc': 'Zilore Connect replaces separate terminal, SFTP, config editor, and monitoring utilities with one fast and intuitive Windows app.',
+      'phil.kicker': 'Product Philosophy',
+      'phil.title': 'Built for People and System Administrators',
+      'phil.lead': 'Zilore Connect is crafted first and foremost for everyday comfort when working with servers — without forced subscriptions, redundant clicks, or cluttered layouts. Every tool is refined to feel effortless in daily operations.',
+      'phil.p1.title': 'Thoughtful Everyday Comfort',
+      'phil.p1.desc': 'Consistent window logic, intuitive shortcuts, instant Ctrl+K command palette, always-on-top pinning for key tools, and a calm interface free of visual noise.',
+      'phil.p2.title': 'Respect for Time & PC Resources',
+      'phil.p2.desc': 'No embedded browser eating hundreds of megabytes of RAM. Instant launch, resilient sessions over unstable links, and full offline capability.',
+      'phil.p3.title': 'Respect for Privacy',
+      'phil.p3.desc': 'Server addresses, passwords, and SSH keys remain strictly on your machine. No mandatory registration and zero background telemetry.',
 
+      'features.kicker': 'What is inside',
+      'features.title': 'Everything for your servers — in one workspace',
+      'features.desc': 'Zilore Connect replaces separate terminal, SFTP, config editor, and monitoring utilities with one fast and intuitive Windows app.',
       'f1.title': 'Fast Native Terminal',
       'f1.desc': 'Crisp font rendering with zero browser engine overhead. Full htop, vim, and tmux fidelity, pop-out window, local console, and responsive typing even on high-latency links.',
       'f1.tag': 'SSH · Local Console · Auto-Reconnect',
@@ -333,6 +419,7 @@
       'sec.kicker': 'Solid protection',
       'sec.title': 'Your keys and servers belong strictly to you',
       'sec.desc': 'All passwords, keys, and server profiles stay locally on your PC. No registration required and zero telemetry.',
+      'sec.more': 'Explore the Security Center',
       's1.title': 'Post-Quantum SSH Encryption (PQC)',
       's1.desc': 'Automatically negotiates hybrid post-quantum key exchange (mlkem768x25519) on modern OpenSSH servers with a live PQC badge and strict host key verification.',
       's2.title': 'Encrypted Vault & 1-Click Server Backup',
@@ -366,7 +453,7 @@
       'verify.selectHint': 'Selected (Ctrl+C)',
       'verify.sums': 'Compare with SHA256SUMS.txt on GitHub',
       'verify.notes': 'What is new in v1.0.0',
-      'verify.docs': 'Guides (RU / EN)',
+      'verify.docs': 'Docs & Shortcuts',
 
       'faq.kicker': 'FAQ',
       'faq.title': 'Quick answers',
@@ -381,49 +468,119 @@
       'q5.q': 'Where should I report bugs or request features?',
       'q5.a': 'Open an issue on GitHub Issues or email support@zilore.app. The app also includes a 1-click sanitized diagnostic report that strips passwords and private IP addresses.',
 
-      'ny.card.title': 'Happy New Year 2027!',
-      'ny.card.title.arrived': 'Welcome to 2027!',
-      'ny.card.desc': 'Wishing you rock-solid uptime, smooth deployments, and peaceful holidays with zero midnight alerts.',
-      'ny.cd.d': 'd',
-      'ny.cd.h': 'h',
-      'ny.cd.m': 'm',
-      'ny.cd.s': 's',
-      'ny.gift.btn': 'Open New Year Wish',
-      'ny.gift.next': 'Another Wish',
-      'sup.title': 'Documentation & Help',
-      'sup.desc': 'Need a quick setup tip or have an idea for the next release? We are always glad to help.',
+      'sup.title': 'Documentation & Support',
+      'sup.desc': 'Guides, keyboard shortcuts, security policy, and direct contact with the developer.',
       'sup.guide': 'User Guide',
       'sup.keys': 'Keyboard Shortcuts',
       'sup.issues': 'Report an Issue (GitHub)',
 
-      'footer.ny': 'Happy New Year 2027!',
-      'footer.releases': 'Releases',
-      'footer.privacy': 'Privacy',
-      'footer.home': 'Home',
+      'docs.kicker': 'Documentation',
+      'docs.h1': 'User Guide & Keyboard Shortcuts',
+      'docs.lead': 'Everything you need to get started in 2 minutes and work comfortably every day. Full offline guides are also bundled inside the app via F1 and Shift+F1.',
+      'docs.start.title': 'Quick Start in 3 Steps',
+      'docs.s1.t': 'Install or Extract',
+      'docs.s1.d': 'Run Setup.exe or extract Portable ZIP to any folder. All required .NET 10 runtime libraries are already bundled.',
+      'docs.s2.t': 'Add Your Server & Keys',
+      'docs.s2.d': 'Open Settings → Servers (Ctrl+,), enter host, username, and SSH key or password. ProxyJump and Windows SSH-Agent are supported out of the box.',
+      'docs.s3.t': 'Manage in One Window',
+      'docs.s3.d': 'Transfer files in dual-pane SFTP, open the console, live Server Monitor, or Linux Security Center — all synchronized to your active session.',
+      'docs.keys.title': 'Core Keyboard Shortcuts',
+      'docs.keys.desc': 'Most workflows in Zilore Connect can be driven smoothly without leaving the keyboard.',
+      'docs.col.key': 'Shortcut',
+      'docs.col.act': 'Action',
+      'docs.k1': 'Command Palette — instant search across servers, snippets, and tools',
+      'docs.k2': 'Focus the address bar in the active explorer pane (Windows / SFTP)',
+      'docs.k3': 'Open Settings Center (non-modal, does not block the main window)',
+      'docs.k4': 'Show or hide hidden (.dot) files in both panes',
+      'docs.k5': 'Batch Multi-Rename Tool',
+      'docs.k6': 'Quick file transfer between local PC and remote server',
+      'docs.k7': 'Open built-in offline User Guide / full Keyboard Shortcuts reference',
+      'docs.corp.title': 'Profile Backup & Enterprise Deployment',
+      'docs.c1': 'Full Server Backup: in Settings → Servers or via right-click on the server list, choose "Backup" to export one AES-256 encrypted .zilorevault file with all hosts, logins, passwords, and keys.',
+      'docs.c2': 'For corporate environments: MSI installer, Windows Group Policy templates (ADMX/ADML), standalone zilore-cli, and self-hosted Zilore TeamVault server are available.',
+      'docs.c3': 'Full Markdown guides are also available in the GitHub repository for offline reading and printing.',
+      'docs.btn.user': 'Full User Guide (Markdown)',
+      'docs.btn.admin': 'Administrator Guide (GPO / MSI)',
+      'docs.btn.keys': 'All Keyboard Shortcuts',
 
-      'privacy.h1': 'Privacy & Security',
+      'secp.kicker': 'Security & Trust Center',
+      'secp.h1': 'Protection Architecture & Release Verification',
+      'secp.lead': 'Zilore Connect is built around security and local ownership first: your keys never leave your device, and every release is cryptographically verifiable.',
+      'secp.verify.h2': 'How to Verify a Downloaded Package',
+      'secp.verify.p': 'Before installing, compute the SHA-256 hash in PowerShell and compare it with the official SHA256SUMS.txt file on GitHub Releases:',
+      'secp.report.h2': 'Coordinated Vulnerability Disclosure',
+      'secp.report.p': 'If you discover a security issue in the desktop app or on connect.zilore.app, please report it privately prior to public disclosure:',
+      'secp.r1': 'Direct email: support@zilore.app (include [SECURITY] in the subject line).',
+      'secp.r2': 'Initial acknowledgment within 48 hours.',
+      'secp.r3': 'Supported versions: 1.0.x branch (current release).',
+
+      'chg.kicker': 'Version History',
+      'chg.h1': 'Zilore Connect Releases',
+      'chg.lead': 'Key highlights of each stable release, distribution contents, and direct links to official packages.',
+      'chg.v100.title': 'Zilore Connect v1.0.0 — Stable Release',
+      'chg.v100.date': 'December 2026',
+      'chg.v100.mods': '15 Modules',
+      'chg.s1.h': 'Terminal & High-Latency Resilience',
+      'chg.s1.1': 'Native GPU terminal rendering with crisp fonts, HiDPI support, and zero embedded browser memory overhead.',
+      'chg.s1.2': 'Predictive local echo on high-RTT links, instant network roaming check on Wi-Fi/VPN switches, and optional tmux auto-attach.',
+      'chg.s1.3': 'Pop-out terminal window with always-on-top Pin toggle, local console, and QR code recognition.',
+      'chg.s2.h': 'Dual-Pane SFTP, Editor & Archiver',
+      'chg.s2.1': 'Unified Ctrl+L address bar, folder diff, batch multi-rename, and automatic I/O adaptation for NVMe, SSD, and HDD drives.',
+      'chg.s2.2': 'Multi-tab remote SFTP config editor with .bak safety backups and built-in encrypted archiver (ZIP, 7z, tar.zst).',
+      'chg.s2.3': 'Single-pass checksum verification across 8 algorithms (HashTab).',
+      'chg.s3.h': 'Monitoring, Linux Security & Server Backup',
+      'chg.s3.1': 'Real-time Server Monitor: CPU, RAM, disks, network, Docker/Podman, systemd, Cron, and UFW.',
+      'chg.s3.2': 'Linux Security Center: 100-point hardening score, full-width search, Dry-Run preview, and 1-click remediation.',
+      'chg.s3.3': '1-click backup and restore of all servers, passwords, and keys into a single AES-256 .zilorevault file.',
+      'chg.s3.4': 'Unified Windows 11 Fluent redesign of VNC Viewer, RDP Client, and NetOps Console, plus non-modal Settings Center.',
+      'chg.btn.dl': 'Download v1.0.0 on GitHub',
+      'chg.btn.verify': 'Install Options & SHA-256',
+
+      'privacy.kicker': 'Privacy',
+      'privacy.h1': 'Privacy & Zero Telemetry',
       'privacy.lead': 'Short and straightforward: how connect.zilore.app and the Zilore Connect desktop application handle your data.',
       'privacy.h2.1': '1. connect.zilore.app Website',
       'privacy.s1.1': 'Zero trackers or ads: this site uses no Google Analytics, advertising pixels, or external font/script CDNs.',
-      'privacy.s1.2': 'Zero tracking cookies: no tracking cookies are set. Your selected theme, language, and festive mode are stored locally in your browser.',
-      'privacy.s1.3': 'Hosting: static assets are served over HTTPS via GitHub Pages. The only optional request fetches the latest release metadata from the official GitHub API.',
+      'privacy.s1.2': 'Zero tracking cookies: your selected theme and language are stored strictly locally in your browser.',
+      'privacy.s1.3': 'Static hosting: pages are delivered over HTTPS.',
       'privacy.h2.2': '2. Zilore Connect Desktop Application',
       'privacy.s2.1': 'Local-first storage: all server profiles, passwords, and private keys remain strictly on your machine protected by Windows security (or your master password inside an AES-256 .zilorevault archive).',
       'privacy.s2.2': 'Zero background telemetry: the app never collects usage analytics, server addresses, or terminal commands.',
-      'privacy.s2.3': 'Optional update checks: update checks query only the official GitHub Releases repository and verify SHA-256 checksums and signatures before launch.',
-      'privacy.h2.3': '3. Report a Vulnerability',
-      'privacy.s3.1': 'If you discover a security issue in the application or website, contact support@zilore.app or see security.txt.',
+      'privacy.s2.3': 'Optional update checks: update checks query only the official release source and verify the SHA-256 checksum before launch.',
+      'privacy.h2.3': '3. Contact & Official Texts',
+      'privacy.s3.1': 'For privacy and security inquiries, contact support@zilore.app directly.',
+
+      'terms.kicker': 'Legal',
+      'terms.h1': 'End User License Agreement (EULA)',
+      'terms.lead': 'A concise summary of key usage terms for Zilore Connect along with links to the full official legal texts.',
+      'terms.h2.1': 'Key Provisions',
+      'terms.p1': 'Rights Holder: Zilore (Republic of Belarus), official portal — connect.zilore.app, contact — support@zilore.app.',
+      'terms.p2': 'Installing or running the software (including Setup.exe, MSI, and Portable builds) constitutes acceptance of the active License Agreement.',
+      'terms.p3': 'The user is solely responsible for safeguarding master passwords, .zilorevault backups, and authorized access to managed servers.',
+      'terms.p4': 'The complete inventory of open-source libraries and their licenses is bundled in THIRD-PARTY-NOTICES.txt.',
+      'terms.h2.2': 'Official Legal Documents',
+      'terms.docs.desc': 'Full texts are available locally on this portal and inside the application under About → Legal:',
+      'terms.btn.ru': 'License Agreement (RU)',
+      'terms.btn.en': 'End User License Agreement (EN)',
+      'terms.btn.tp': 'Third-Party Notices',
 
       'e404.title': 'Page Not Found',
       'e404.desc': 'The link may be outdated or mistyped.',
       'e404.home': 'Return to connect.zilore.app',
       'e404.dl': 'Download on GitHub',
 
+      'footer.about': 'Native SSH, SFTP, and DevOps workstation for Windows. Built for people and system administrators — fast, local, and clutter-free.',
+      'footer.col.product': 'Product',
+      'footer.col.resources': 'Resources',
+      'footer.col.legal': 'Legal & Contact',
+      'footer.privacy': 'Privacy',
+      'footer.terms': 'License (EULA)',
+      'footer.rights': 'All rights reserved',
+      'footer.releases': 'GitHub Releases',
+
       'aria.theme.toLight': 'Switch to light theme',
       'aria.theme.toDark': 'Switch to dark theme',
       'aria.lang.switch': 'Переключить язык на русский',
-      'aria.festive.off': 'Disable New Year decorations',
-      'aria.festive.on': 'Enable New Year decorations',
       'aria.top': 'Back to top',
       'aria.lb.prev': 'Previous screenshot',
       'aria.lb.next': 'Next screenshot',
@@ -448,8 +605,7 @@
     lang: document.documentElement.lang === 'en' ? 'en' : 'ru',
     version: 'v1.0.0',
     setupFile: 'ZiloreConnect_Setup_v1.0.0_win-x64.exe',
-    publishedAt: '',
-    giftIndex: -1
+    publishedAt: ''
   };
 
   var lightboxState = {
@@ -474,10 +630,6 @@
     return 'dark';
   }
 
-  function isFestiveActive() {
-    return document.documentElement.getAttribute('data-festive') !== 'off';
-  }
-
   function syncThemeControls() {
     var theme = getEffectiveTheme();
     var dict = I18N[state.lang] || I18N.ru;
@@ -489,23 +641,11 @@
       btn.setAttribute('title', lbl);
     }
     var metas = document.querySelectorAll('meta[name="theme-color"]');
-    var color = theme === 'light' ? '#f3f4f6' : '#202020';
+    var color = theme === 'light' ? '#f5f6f8' : '#1c1e22';
     for (var i = 0; i < metas.length; i++) {
       if (!metas[i].getAttribute('media')) {
         metas[i].setAttribute('content', color);
       }
-    }
-  }
-
-  function syncFestiveControl() {
-    var active = isFestiveActive();
-    var dict = I18N[state.lang] || I18N.ru;
-    var btn = document.getElementById('festive-toggle');
-    if (btn) {
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-      var label = active ? dict['aria.festive.off'] : dict['aria.festive.on'];
-      btn.setAttribute('aria-label', label);
-      btn.setAttribute('title', label);
     }
   }
 
@@ -514,13 +654,6 @@
     document.documentElement.setAttribute('data-theme', theme);
     safeStorageSet(window.localStorage, 'zc_theme', theme);
     syncThemeControls();
-  }
-
-  function applyFestive(enabled) {
-    var val = enabled ? 'on' : 'off';
-    document.documentElement.setAttribute('data-festive', val);
-    safeStorageSet(window.localStorage, 'zc_festive', val);
-    syncFestiveControl();
   }
 
   function updateReleaseDateText() {
@@ -535,8 +668,10 @@
   function syncLocalizedLinksAndMedia(dict) {
     var links = DOC_LINKS[state.lang] || DOC_LINKS.ru;
     var guideEl = document.getElementById('doc-guide-link');
+    var adminEl = document.getElementById('doc-admin-link');
     var keysEl = document.getElementById('doc-keys-link');
     if (guideEl) guideEl.setAttribute('href', links.guide);
+    if (adminEl) adminEl.setAttribute('href', links.admin);
     if (keysEl) keysEl.setAttribute('href', links.keys);
 
     var triggers = document.querySelectorAll('[data-shot-key]');
@@ -554,16 +689,6 @@
     if (topBtn) {
       topBtn.setAttribute('aria-label', dict['aria.top']);
       topBtn.setAttribute('title', dict['aria.top']);
-    }
-
-    if (state.giftIndex >= 0) {
-      var wishBox = document.getElementById('gift-wish-box');
-      var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
-      if (wishBox && !wishBox.hidden && wishes[state.giftIndex]) {
-        wishBox.textContent = wishes[state.giftIndex];
-      }
-      var giftBtnLbl = document.querySelector('#open-gift-btn span');
-      if (giftBtnLbl) giftBtnLbl.textContent = dict['ny.gift.next'];
     }
   }
 
@@ -602,13 +727,11 @@
 
     updateReleaseDateText();
     syncThemeControls();
-    syncFestiveControl();
     syncLocalizedLinksAndMedia(dict);
     var openDlg = document.getElementById('lightbox');
     if (openDlg && openDlg.open) renderLightboxSlide();
   }
 
-  /* Strict URL normalizer & allowlist check (immune to ../ path traversal & spoofed hosts) */
   function normalizeSafeReleaseUrl(rawUrl) {
     if (typeof rawUrl !== 'string' || rawUrl.length > 512) return '';
     try {
@@ -685,9 +808,9 @@
       if (data.setup.name) {
         state.setupFile = data.setup.name;
         var cmdEl = document.getElementById('sha-cmd');
-        if (cmdEl) {
-          cmdEl.textContent = 'Get-FileHash .\\' + state.setupFile + ' -Algorithm SHA256';
-        }
+        if (cmdEl) cmdEl.textContent = 'Get-FileHash .\\' + state.setupFile + ' -Algorithm SHA256';
+        var cmdSec = document.getElementById('sha-cmd-sec');
+        if (cmdSec) cmdSec.textContent = 'Get-FileHash .\\' + state.setupFile + ' -Algorithm SHA256';
       }
     }
 
@@ -753,7 +876,7 @@
   }
 
   function loadLatestRelease() {
-    if (!document.querySelector('[data-release-asset="setup"]')) return;
+    if (!document.querySelector('[data-release-asset="setup"]') && !document.getElementById('sha-cmd-sec')) return;
     var cachedRaw = safeStorageGet(window.sessionStorage, RELEASE_CACHE_KEY);
     if (cachedRaw) {
       try {
@@ -790,9 +913,7 @@
         safeStorageSet(window.sessionStorage, RELEASE_CACHE_KEY, JSON.stringify({ ts: Date.now(), payload: parsed }));
         applyReleaseData(parsed);
       })
-      .catch(function () {
-        // Offline or rate-limited: static v1.0.0 release links remain active
-      })
+      .catch(function () { /* offline fallback active */ })
       .finally(function () {
         if (timer !== null) window.clearTimeout(timer);
       });
@@ -904,12 +1025,10 @@
       grid.classList.toggle('is-filtered', cat !== 'all');
       for (var i = 0; i < cards.length; i++) {
         var cardCat = cards[i].getAttribute('data-category');
-        var visible = cat === 'all' || cardCat === cat;
-        cards[i].classList.toggle('is-hidden', !visible);
+        cards[i].classList.toggle('is-hidden', !(cat === 'all' || cardCat === cat));
       }
       for (var b = 0; b < filterBtns.length; b++) {
-        var bCat = filterBtns[b].getAttribute('data-gallery-filter');
-        filterBtns[b].setAttribute('aria-pressed', bCat === cat ? 'true' : 'false');
+        filterBtns[b].setAttribute('aria-pressed', filterBtns[b].getAttribute('data-gallery-filter') === cat ? 'true' : 'false');
       }
     }
 
@@ -919,75 +1038,6 @@
           applyFilter(btn.getAttribute('data-gallery-filter') || 'all');
         });
       })(filterBtns[i]);
-    }
-  }
-
-  function initNewYearCountdownAndGift() {
-    var cdWrap = document.getElementById('ny-countdown');
-    var dEl = document.getElementById('cd-days');
-    var hEl = document.getElementById('cd-hours');
-    var mEl = document.getElementById('cd-mins');
-    var sEl = document.getElementById('cd-secs');
-
-    if (cdWrap && dEl && hEl && mEl && sEl) {
-      var targetMs = new Date(2027, 0, 1, 0, 0, 0).getTime();
-      var pad2 = function (v) { return v < 10 ? '0' + v : String(v); };
-
-      var tick = function () {
-        var diff = targetMs - Date.now();
-        if (diff <= 0) {
-          cdWrap.hidden = true;
-          var titleEl = document.querySelector('#holiday-2027 h3');
-          if (titleEl) {
-            titleEl.setAttribute('data-i18n', 'ny.card.title.arrived');
-            var dict = I18N[state.lang] || I18N.ru;
-            titleEl.textContent = dict['ny.card.title.arrived'];
-          }
-          return false;
-        }
-        var totalSec = Math.floor(diff / 1000);
-        dEl.textContent = String(Math.floor(totalSec / 86400));
-        hEl.textContent = pad2(Math.floor((totalSec % 86400) / 3600));
-        mEl.textContent = pad2(Math.floor((totalSec % 3600) / 60));
-        sEl.textContent = pad2(totalSec % 60);
-        return true;
-      };
-
-      if (tick()) {
-        var cdTimer = window.setInterval(function () {
-          if (!document.hidden && !tick()) {
-            window.clearInterval(cdTimer);
-          }
-        }, 1000);
-      }
-    }
-
-    var giftBtn = document.getElementById('open-gift-btn');
-    var wishBox = document.getElementById('gift-wish-box');
-    var burstHost = document.getElementById('gift-burst-host');
-    if (giftBtn && wishBox) {
-      giftBtn.addEventListener('click', function () {
-        var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
-        state.giftIndex = (state.giftIndex + 1) % wishes.length;
-        wishBox.textContent = wishes[state.giftIndex];
-        wishBox.hidden = false;
-
-        var dict = I18N[state.lang] || I18N.ru;
-        var lbl = giftBtn.querySelector('span');
-        if (lbl) lbl.textContent = dict['ny.gift.next'];
-
-        if (burstHost && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-          while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
-          for (var p = 1; p <= 16; p++) {
-            var sp = document.createElement('span');
-            sp.className = 'gift-spark gift-spark-' + p;
-            burstHost.appendChild(sp);
-          }
-          window.setTimeout(function () {
-            while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
-          }, 950);
-        }
-      });
     }
   }
 
@@ -1024,17 +1074,13 @@
       for (var k = 0; k < entries.length; k++) {
         if (entries[k].isIntersecting) {
           var activeId = entries[k].target.id;
-          for (var m = 0; m < links.length; m++) {
-            links[m].classList.remove('is-active');
-          }
+          for (var m = 0; m < links.length; m++) links[m].classList.remove('is-active');
           if (map[activeId]) map[activeId].classList.add('is-active');
         }
       }
     }, { rootMargin: '-32% 0px -58% 0px', threshold: 0 });
 
-    for (var t = 0; t < targets.length; t++) {
-      observer.observe(targets[t]);
-    }
+    for (var t = 0; t < targets.length; t++) observer.observe(targets[t]);
   }
 
   function renderLightboxSlide() {
@@ -1128,10 +1174,7 @@
     if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
     if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
 
-    dlg.addEventListener('click', function (ev) {
-      if (ev.target === dlg) closeLightbox();
-    });
-
+    dlg.addEventListener('click', function (ev) { if (ev.target === dlg) closeLightbox(); });
     dlg.addEventListener('keydown', function (ev) {
       if (ev.key === 'ArrowLeft') { ev.preventDefault(); step(-1); }
       else if (ev.key === 'ArrowRight') { ev.preventDefault(); step(1); }
@@ -1162,14 +1205,6 @@
     dlg.addEventListener('close', restoreFocusAndScroll);
   }
 
-  function initVisibilityPause() {
-    var syncHidden = function () {
-      document.documentElement.setAttribute('data-tab-hidden', document.hidden ? 'true' : 'false');
-    };
-    document.addEventListener('visibilitychange', syncHidden);
-    syncHidden();
-  }
-
   function initControls() {
     var themeBtn = document.getElementById('theme-toggle');
     if (themeBtn) {
@@ -1184,23 +1219,14 @@
         applyLanguage(state.lang === 'ru' ? 'en' : 'ru');
       });
     }
-
-    var festiveBtn = document.getElementById('festive-toggle');
-    if (festiveBtn) {
-      festiveBtn.addEventListener('click', function () {
-        applyFestive(!isFestiveActive());
-      });
-    }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    initVisibilityPause();
     initControls();
     applyLanguage(state.lang);
     initCopyButtons();
     initShowcaseAccessibility();
     initGalleryFilters();
-    initNewYearCountdownAndGift();
     initScrollSpyAndBackToTop();
     initLightbox();
     loadLatestRelease();

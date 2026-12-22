@@ -1,6 +1,6 @@
 # Zilore Connect — Complete Keyboard Shortcuts & Mouse Reference
 
-All shortcuts below are verified against **Zilore Connect v0.1.0**.
+All shortcuts below are verified against **Zilore Connect v1.0.0**.
 Open this reference inside the app with **`Shift+F1`** (open the User Guide with **`F1`**).
 
 ---
@@ -130,7 +130,7 @@ Open this reference inside the app with **`Shift+F1`** (open the User Guide with
 
 ---
 
-## 8. Quick-Launch v0.1.0 Modules via Command Palette (`Ctrl+K`)
+## 8. Quick-Launch v1.0.0 Modules via Command Palette (`Ctrl+K`)
 
 | Tag in `Ctrl+K` | Module |
 | :--- | :--- |

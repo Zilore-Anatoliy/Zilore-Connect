@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; media-src 'none'; worker-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+
+  <title>Центр безопасности — Zilore Connect</title>
+  <meta name="description" content="Архитектура защиты Zilore Connect: постквантовый SSH (PQC), локальное шифрование паролей и бэкапов, песочница плагинов, проверка SHA-256 и политика раскрытия уязвимостей.">
+  <link rel="canonical" href="https://connect.zilore.app/security.html">
+
+  <meta name="theme-color" content="#1c1e22" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1e22">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Zilore Connect">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon-dark.ico" sizes="any" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/icons/favicon-light.ico" sizes="any" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zilore Connect">
+  <meta property="og:title" content="Центр безопасности — Zilore Connect">
+  <meta property="og:description" content="Архитектура защиты Zilore Connect: постквантовый SSH (PQC), локальное шифрование паролей и бэкапов, песочница плагинов, проверка SHA-256 и политика раскрытия уязвимостей.">
+  <meta property="og:url" content="https://connect.zilore.app/security.html">
+  <meta property="og:image" content="https://connect.zilore.app/assets/img/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Центр безопасности — Zilore Connect">
+  <meta name="twitter:description" content="Архитектура защиты Zilore Connect: постквантовый SSH (PQC), локальное шифрование паролей и бэкапов, песочница плагинов, проверка SHA-256 и политика раскрытия уязвимостей.">
+  <meta name="twitter:image" content="https://connect.zilore.app/assets/img/og-preview.png">
+
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="security">
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zilore Connect">
+        <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+        <span>Zilore Connect</span>
+        <span class="version-pill" data-release-version>v1.0.0</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html#features" data-i18n="nav.features">Возможности</a>
+        <a class="nav-link" href="index.html#screenshots" data-i18n="nav.screenshots">Скриншоты</a>
+        <a class="nav-link" href="docs.html" data-i18n="nav.docs">Документация</a>
+        <a class="nav-link" href="security.html" aria-current="page" data-i18n="nav.security">Безопасность</a>
+        <a class="nav-link" href="changelog.html" data-i18n="nav.changelog">Релизы</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
+          <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
+          <svg class="icon icon-sm icon-theme-moon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="index.html#download">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+          <span data-i18n="nav.cta">Скачать</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker" data-i18n="secp.kicker">Центр доверия и безопасности</span>
+        <h1 data-i18n="secp.h1">Архитектура защиты и проверка подлинности</h1>
+        <p data-i18n="secp.lead">Zilore Connect спроектирован по принципу «сначала безопасность и локальный контроль»: ваши ключи не покидают устройство, а каждый релиз проверяется криптографически.</p>
+      </div>
+    </section>
+
+    <section class="prose-page">
+      <div class="container prose-stack">
+        <div class="security-grid">
+          <article class="card">
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg></div>
+            <h3 data-i18n="s1.title">Постквантовое шифрование SSH (PQC)</h3>
+            <p data-i18n="s1.desc">На современных серверах OpenSSH автоматически включается гибридный постквантовый обмен ключами (mlkem768x25519) с индикатором PQC в нижней строке и строгой защитой от подмены сервера.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-lock"></use></svg></div>
+            <h3 data-i18n="s2.title">Зашифрованное хранилище и бэкап серверов</h3>
+            <p data-i18n="s2.desc">Данные на ПК защищены средствами Windows. В любой момент все серверы с логинами, паролями и ключами можно сохранить в один зашифрованный файл .zilorevault (AES-256) или открыть базу KeePass.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-server"></use></svg></div>
+            <h3 data-i18n="s3.title">Изолированная защита расширений</h3>
+            <p data-i18n="s3.desc">Подключаемые модули работают в отдельной песочнице с ограниченными правами, контролем памяти и проверкой цифровой подписи — расширение не может вмешаться в основную программу.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon card-icon-emerald"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"></use></svg></div>
+            <h3 data-i18n="s4.title">Проверка подлинности и ноль телеметрии</h3>
+            <p data-i18n="s4.desc">Каждый выпуск публикуется с контрольными суммами SHA-256, а встроенное обновление всегда сверяет целостность файла до запуска. Никакого скрытого сбора данных.</p>
+          </article>
+        </div>
+
+        <article class="prose-card">
+          <h2 data-i18n="secp.verify.h2">Как проверить целостность скачанного дистрибутива</h2>
+          <p data-i18n="secp.verify.p">Перед установкой вычислите хеш SHA-256 в PowerShell и сравните полученную строку с официальным файлом SHA256SUMS.txt в GitHub Releases:</p>
+          <div class="cmd-wrap">
+            <pre class="cmd-box"><code id="sha-cmd-sec">Get-FileHash .\ZiloreConnect_Setup_v1.0.0_win-x64.exe -Algorithm SHA256</code></pre>
+            <button class="copy-btn" type="button" data-copy-target="sha-cmd-sec">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-copy"></use></svg>
+              <span data-copy-label data-i18n="verify.copy">Копировать</span>
+            </button>
+          </div>
+          <div class="section-action-row">
+            <a class="btn btn-primary btn-sm" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="verify.sums">Сверить с SHA256SUMS.txt на GitHub</a>
+            <a class="btn btn-secondary btn-sm" href=".well-known/security.txt">security.txt (RFC 9116)</a>
+          </div>
+        </article>
+
+        <article class="prose-card">
+          <h2 data-i18n="secp.report.h2">Ответственное раскрытие уязвимостей</h2>
+          <p data-i18n="secp.report.p">Если вы обнаружили проблему безопасности в настольном приложении или на сайте connect.zilore.app, сообщите нам конфиденциально до публичного раскрытия:</p>
+          <ul>
+            <li data-i18n="secp.r1">Прямой адрес: support@zilore.app (укажите [SECURITY] в теме письма).</li>
+            <li data-i18n="secp.r2">Первичное подтверждение получения обращения — в течение 48 часов.</li>
+            <li data-i18n="secp.r3">Поддерживаемые версии: ветка 1.0.x (актуальный выпуск).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+            <span>Zilore Connect</span>
+          </a>
+          <p class="footer-brand-desc" data-i18n="footer.about">
+            Нативная рабочая станция SSH, SFTP и DevOps для Windows. Создана для людей и системных администраторов — быстро, локально и без лишнего шума.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.product">Продукт</h3>
+          <ul>
+            <li><a href="index.html#features" data-i18n="nav.features">Возможности</a></li>
+            <li><a href="index.html#screenshots" data-i18n="nav.screenshots">Скриншоты</a></li>
+            <li><a href="index.html#download" data-i18n="nav.download">Скачать</a></li>
+            <li><a href="changelog.html" data-i18n="nav.changelog">История релизов</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.resources">Ресурсы</h3>
+          <ul>
+            <li><a href="docs.html" data-i18n="nav.docs">Документация</a></li>
+            <li><a href="docs.html#shortcuts" data-i18n="sup.keys">Горячие клавиши</a></li>
+            <li><a href="security.html" data-i18n="nav.security">Центр безопасности</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.col.legal">Правовая информация и связь</h3>
+          <ul>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Приватность</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Лицензия (EULA)</a></li>
+            <li><a href=".well-known/security.txt">Security.txt</a></li>
+            <li><a href="mailto:support@zilore.app">support@zilore.app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Zilore · <span data-i18n="footer.rights">Все права защищены</span></span>
+        <span><a href="https://zilore.app" target="_blank" rel="noopener noreferrer">zilore.app</a> · <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="footer.releases">GitHub Releases</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-top-btn" type="button" aria-label="Наверх">
+    <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"></use></svg>
+  </button>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
