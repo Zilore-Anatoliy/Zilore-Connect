@@ -61,7 +61,7 @@
       <sub><strong>Центр безопасности Linux:</strong> 20 модулей, Dry-Run, поиск и аудит</sub>
     </td>
     <td width="50%">
-      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 модулей SDK v4.1"></a><br>
+      <a href="assets/screenshots/03-modules-plugins.webp"><img src="assets/screenshots/03-modules-plugins.webp" alt="Enterprise Hub — 15 модулей SDK v4.1"></a><br>
       <sub><strong>Enterprise Hub:</strong> 15 готовых модулей в изолированной песочнице с проверкой подписи</sub>
     </td>
   </tr>

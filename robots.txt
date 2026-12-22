@@ -1,10 +1,14 @@
 # Zilore Connect Official Portal (https://connect.zilore.app)
-# Search engines are welcome; aggressive scrapers and AI harvesters are disallowed.
+# Standard search engines (Google, Bing, Yandex, DuckDuckGo) are welcome.
+# Aggressive scrapers, SEO crawlers, and AI harvesters are disallowed.
 
 User-agent: GPTBot
 Disallow: /
 
 User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
 Disallow: /
 
 User-agent: CCBot
@@ -14,6 +18,18 @@ User-agent: ClaudeBot
 Disallow: /
 
 User-agent: anthropic-ai
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Applebot-Extended
 Disallow: /
 
 User-agent: Bytespider
@@ -35,6 +51,12 @@ User-agent: MJ12bot
 Disallow: /
 
 User-agent: DotBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: BLEXBot
 Disallow: /
 
 User-agent: *

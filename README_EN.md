@@ -61,7 +61,7 @@ Managing Linux infrastructure on Windows usually means juggling three or four se
       <sub><strong>Linux Security Center:</strong> 20 modules, Dry-Run preview, full-width search &amp; audit</sub>
     </td>
     <td width="50%">
-      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 Built-in Modules"></a><br>
+      <a href="assets/screenshots/03-modules-plugins.webp"><img src="assets/screenshots/03-modules-plugins.webp" alt="Enterprise Hub — 15 Built-in Modules"></a><br>
       <sub><strong>Enterprise Hub:</strong> 15 ready-made modules running in an isolated sandbox with signature checks</sub>
     </td>
   </tr>
