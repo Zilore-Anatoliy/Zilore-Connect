@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; media-src 'none'; worker-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; manifest-src 'self'; media-src 'none'; worker-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
 
   <title>Zilore Connect — Корпоративная рабочая станция SSH, SFTP и DevOps для Windows</title>
@@ -36,8 +36,9 @@
   <meta name="twitter:description" content="Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности и 15 модулей для системных администраторов на Windows 10/11.">
   <meta name="twitter:image" content="https://connect.zilore.app/assets/img/og-preview.png">
 
-  <script src="assets/js/theme-init.js"></script>
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" as="image" href="assets/screenshots/01-main-explorer.webp" fetchpriority="high">
+  <script src="assets/js/theme-init.js" integrity="sha384-XI3p8K5k2fpP2m+G+9i8ZmF4pnJtDZlmcYXJs6CTzQTy0zOqEM4JdytshxsD/10G"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-NeE9LjsDEr1G8cq/cSUSedTgXS4oCOFsDLtADNy27JGQjX5GkyTi7Eyh1iM5bCkL">
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main" data-i18n="skip">Перейти к основному содержанию</a>
@@ -46,7 +47,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Zilore Connect">
-        <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+        <img class="brand-icon" src="assets/icons/icon-64.png" width="30" height="30" alt="">
         <span>Zilore Connect</span>
         <span class="version-pill" data-release-version>v1.0.0</span>
       </a>
@@ -862,7 +863,7 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="index.html">
-            <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
+            <img class="brand-icon" src="assets/icons/icon-64.png" width="30" height="30" alt="">
             <span>Zilore Connect</span>
           </a>
           <p class="footer-brand-desc" data-i18n="footer.about">
@@ -940,6 +941,6 @@
     </div>
   </dialog>
 
-  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/app.js" integrity="sha384-J6AfBXo9+0VjlSw2OEjJKtVsYYTGcWbzkriCYOoyWIqxVQNRz0kp4E60ufUQmmpB" defer></script>
 </body>
 </html>

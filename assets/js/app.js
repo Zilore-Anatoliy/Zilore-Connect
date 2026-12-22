@@ -4,7 +4,7 @@
   var REPO_NAME = 'Zilore-Connect';
   var ALLOWED_RELEASE_HOST = 'github.com';
   var ALLOWED_RELEASE_PATH_PREFIX = '/' + REPO_OWNER + '/' + REPO_NAME + '/releases/';
-  var API_LATEST_URL = 'https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/releases/latest';
+  var LOCAL_RELEASE_URL = 'release-info.json';
   var RELEASE_CACHE_KEY = 'zc_release_cache_v2';
   var RELEASE_CACHE_TTL_MS = 15 * 60 * 1000;
   var VERSION_REGEX = /^[vV]?\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$/;
@@ -280,7 +280,7 @@
       'privacy.h2.1': '1. Сайт connect.zilore.app',
       'privacy.s1.1': 'Без трекеров и рекламы: на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.',
       'privacy.s1.2': 'Без отслеживающих cookie: выбранная тема и язык хранятся только локально в вашем браузере.',
-      'privacy.s1.3': 'Статический хостинг: страницы доставляются по защищённому соединению HTTPS.',
+      'privacy.s1.3': 'Полная автономность: все ресурсы и данные о версиях загружаются строго с connect.zilore.app по HTTPS — ноль сторонних запросов и CDN.',
       'privacy.h2.2': '2. Приложение Zilore Connect',
       'privacy.s2.1': 'Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены средствами Windows (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256).',
       'privacy.s2.2': 'Ноль фоновой телеметрии: программа не собирает статистику использования, адреса ваших серверов или вводимые команды.',
@@ -581,7 +581,7 @@
       'privacy.h2.1': '1. connect.zilore.app Website',
       'privacy.s1.1': 'Zero trackers or ads: this site uses no Google Analytics, advertising pixels, or external font/script CDNs.',
       'privacy.s1.2': 'Zero tracking cookies: your selected theme and language are stored strictly locally in your browser.',
-      'privacy.s1.3': 'Static hosting: pages are delivered over HTTPS.',
+      'privacy.s1.3': '100% self-contained: all assets and release metadata are served strictly from connect.zilore.app over HTTPS with zero third-party network calls.',
       'privacy.h2.2': '2. Zilore Connect Desktop Application',
       'privacy.s2.1': 'Local-first storage: all server profiles, passwords, and private keys remain strictly on your machine protected by Windows security (or your master password inside an AES-256 .zilorevault archive).',
       'privacy.s2.2': 'Zero background telemetry: the app never collects usage analytics, server addresses, or terminal commands.',
@@ -935,45 +935,6 @@
     }
   }
 
-  function parseGitHubRelease(raw) {
-    if (!raw || typeof raw !== 'object' || typeof raw.tag_name !== 'string') return null;
-    if (!VERSION_REGEX.test(raw.tag_name)) return null;
-
-    var pubDate = typeof raw.published_at === 'string' && raw.published_at.length >= 10 ? raw.published_at.slice(0, 10) : '';
-    var out = {
-      tag: raw.tag_name,
-      publishedAt: ISO_DATE_REGEX.test(pubDate) ? pubDate : '',
-      setup: null,
-      portable: null,
-      msi: null,
-      sumsUrl: null
-    };
-
-    var assets = Array.isArray(raw.assets) ? raw.assets : [];
-    for (var i = 0; i < assets.length; i++) {
-      var a = assets[i];
-      if (!a || typeof a.name !== 'string') continue;
-      var safeUrl = normalizeSafeReleaseUrl(a.browser_download_url);
-      if (!safeUrl) continue;
-      var lower = a.name.toLowerCase();
-      var entry = {
-        name: FILENAME_REGEX.test(a.name) ? a.name : '',
-        url: safeUrl,
-        sizeText: formatMb(a.size)
-      };
-      if (!out.setup && lower.indexOf('setup') !== -1 && lower.slice(-4) === '.exe') {
-        out.setup = entry;
-      } else if (!out.portable && lower.indexOf('portable') !== -1 && lower.slice(-4) === '.zip') {
-        out.portable = entry;
-      } else if (!out.msi && lower.slice(-4) === '.msi') {
-        out.msi = entry;
-      } else if (!out.sumsUrl && lower === 'sha256sums.txt') {
-        out.sumsUrl = entry.url;
-      }
-    }
-    return sanitizeReleasePayload(out);
-  }
-
   function loadLatestRelease() {
     if (!document.querySelector('[data-release-asset="setup"]') && !document.getElementById('sha-cmd-sec')) return;
     var cachedRaw = safeStorageGet(window.sessionStorage, RELEASE_CACHE_KEY);
@@ -992,12 +953,12 @@
 
     if (typeof window.fetch !== 'function') return;
     var controller = typeof window.AbortController === 'function' ? new window.AbortController() : null;
-    var timer = controller ? window.setTimeout(function () { controller.abort(); }, 5000) : null;
+    var timer = controller ? window.setTimeout(function () { controller.abort(); }, 4000) : null;
 
-    window.fetch(API_LATEST_URL, {
+    window.fetch(LOCAL_RELEASE_URL, {
       method: 'GET',
-      headers: { 'Accept': 'application/vnd.github+json' },
-      cache: 'default',
+      headers: { 'Accept': 'application/json' },
+      cache: 'no-cache',
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
       signal: controller ? controller.signal : undefined
@@ -1007,12 +968,12 @@
         return resp.json();
       })
       .then(function (json) {
-        var parsed = parseGitHubRelease(json);
+        var parsed = sanitizeReleasePayload(json);
         if (!parsed) return;
         safeStorageSet(window.sessionStorage, RELEASE_CACHE_KEY, JSON.stringify({ ts: Date.now(), payload: parsed }));
         applyReleaseData(parsed);
       })
-      .catch(function () { /* offline fallback active */ })
+      .catch(function () { /* offline or local file:// fallback active */ })
       .finally(function () {
         if (timer !== null) window.clearTimeout(timer);
       });

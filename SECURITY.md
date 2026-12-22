@@ -14,7 +14,7 @@
 - **Isolated Plugin Sandbox (SDK v4.1):** Out-of-process `PluginWorker` with Windows Job Objects (CPU/RAM quotas), Low Integrity Level (`Low-IL`), unified `CreateDefaultPolicy()` (preventing in-process downgrade), publisher SHA-256 certificate pinning, and SSRF egress allowlists.
 - **Archiver & Explorer Safety:** Pre-flight blocking of Zip-Slip, Zip-Bomb, Symlink/ReparsePoint traversal, and NTFS Alternate Data Streams (`::$DATA`).
 - **Verifiable Releases & OTA Pinning:** Every release includes `SHA256SUMS.txt` and CycloneDX SBOM; OTA updater verifies SHA-256 checksums, certificate pins, and PE version anti-downgrade before launching updates.
-- **Zero-Vulnerability Web Portal (`connect.zilore.app`):** Static GitHub Pages hosting with Hardened CSP (`default-src 'none'`, `img-src 'self'`, `script-src 'self'`, zero `data:` / `unsafe-inline`), strict URL normalization via `new URL()`, zero third-party CDNs/trackers, and zero DOM-XSS sinks.
+- **Zero-Vulnerability Web Portal (`connect.zilore.app`):** Static GitHub Pages hosting with zero third-party network calls (`default-src 'none'`, `connect-src 'self'`, `img-src 'self'`, `script-src 'self'`), SHA-384 Subresource Integrity (SRI) on all local CSS/JS assets, local `release-info.json` metadata synced via GitHub Actions, and zero DOM-XSS sinks.
 
 ## Reporting a Vulnerability
 
