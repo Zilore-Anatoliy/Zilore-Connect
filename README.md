@@ -6,12 +6,11 @@
   <p><strong>Единая нативная рабочая станция SSH, SFTP, NetOps и DevOps для Windows 10 / 11</strong></p>
 
   <p>
-    <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><img src="assets/badges/version-1.0.0.svg" alt="Release v1.0.0 GA"></a>
+    <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><img src="assets/badges/version-1.0.0.svg" alt="Release v1.0.0"></a>
     <img src="assets/badges/platform-win10-11.svg" alt="Windows 10 / 11 x64">
-    <img src="assets/badges/dotnet-10.svg" alt=".NET 10 Native">
-    <img src="assets/badges/pqc-ssh.svg" alt="Post-Quantum SSH mlkem768x25519">
-    <img src="assets/badges/sdk-4.1.svg" alt="15 Plugins SDK v4.1">
-    <img src="assets/badges/tests-2765.svg" alt="2 765+ Tests PASS">
+    <img src="assets/badges/native-win11.svg" alt="Native GPU Engine">
+    <img src="assets/badges/pqc-ssh.svg" alt="Post-Quantum SSH">
+    <img src="assets/badges/plugins-15.svg" alt="15 Modules">
   </p>
 
   <p>
@@ -47,7 +46,7 @@
 | **Монитор сервера** | Живые графики CPU, RAM, дисков и сети, точный ICMP-пинг, управление процессами, **Docker / Podman**, **systemd**, **Cron** и **UFW**. |
 | **Центр безопасности Linux** | Аудит конфигурации по 100-балльной шкале, предпросмотр команд (`Dry-Run`), исправления в 1 клик, отчёты HTML и SARIF. |
 | **Редактор, архиватор, HashTab** | Многовкладочный редактор конфигов прямо по SFTP, архиватор (ZIP64, AES-256, 7z, tar.zst) и проверка хешей по 8 алгоритмам за один проход. |
-| **15 плагинов SDK v4.1** | Изолированные модули для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk и `Zilore TeamVault`. |
+| **15 готовых модулей** | Изолированные модули для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk и `Zilore TeamVault`. |
 
 ---
 
@@ -61,7 +60,7 @@
     </td>
     <td width="50%">
       <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 модулей SDK v4.1"></a><br>
-      <sub><strong>Enterprise Hub:</strong> 15 подписанных плагинов SDK v4.1 в песочнице Low-IL</sub>
+      <sub><strong>Enterprise Hub:</strong> 15 готовых модулей в изолированной песочнице с проверкой подписи</sub>
     </td>
   </tr>
   <tr>
@@ -115,7 +114,7 @@
 
 * **Постквантовый гибридный SSH (`PQC`):** приоритет `mlkem768x25519-sha256` и `sntrup761x25519-sha512` с индикатором `PQC` в статусной строке и строгой проверкой отпечатков хостов (TOFU).
 * **Локальное шифрование и бэкап серверов:** Windows DPAPI v2 на диске + экспорт и восстановление всех профилей (адреса, логины, пароли, ключи) в один файл `.zilorevault` (`AES-256-GCM`, `PBKDF2 210 000`) и поддержка KeePass KDBX4.
-* **Песочница плагинов (SDK v4.1):** отдельный процесс `PluginWorker` с пониженными правами `Low-IL`, квотами CPU/RAM через `JobObject` и проверкой подписи издателя.
+* **Изолированная защита расширений:** подключаемые модули запускаются в отдельной песочнице с ограниченными правами, контролем ресурсов и проверкой подписи.
 * **Ноль телеметрии:** все данные и логи остаются только на вашем ПК. Подробнее — в [SECURITY.md](SECURITY.md) и [PRIVACY.md](PRIVACY.md).
 
 ---

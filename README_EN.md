@@ -6,12 +6,11 @@
   <p><strong>Unified Native SSH, SFTP, NetOps &amp; DevOps Workstation for Windows 10 / 11</strong></p>
 
   <p>
-    <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><img src="assets/badges/version-1.0.0.svg" alt="Release v1.0.0 GA"></a>
+    <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest"><img src="assets/badges/version-1.0.0.svg" alt="Release v1.0.0"></a>
     <img src="assets/badges/platform-win10-11.svg" alt="Windows 10 / 11 x64">
-    <img src="assets/badges/dotnet-10.svg" alt=".NET 10 Native">
-    <img src="assets/badges/pqc-ssh.svg" alt="Post-Quantum SSH mlkem768x25519">
-    <img src="assets/badges/sdk-4.1.svg" alt="15 Plugins SDK v4.1">
-    <img src="assets/badges/tests-2765.svg" alt="2,765+ Tests PASS">
+    <img src="assets/badges/native-win11.svg" alt="Native GPU Engine">
+    <img src="assets/badges/pqc-ssh.svg" alt="Post-Quantum SSH">
+    <img src="assets/badges/plugins-15.svg" alt="15 Modules">
   </p>
 
   <p>
@@ -47,7 +46,7 @@ Managing Linux servers on Windows usually means juggling separate terminal, SFTP
 | **Server Monitor** | Live CPU, RAM, disk, and network charts, accurate ICMP RTT ping, process manager, **Docker / Podman**, **systemd**, **Cron**, and **UFW** firewall management. |
 | **Linux Security Center** | Automated 100-point hardening audit, safe `Dry-Run` preview mode, 1-click remediation commands, and HTML / SARIF compliance reports. |
 | **Editor, Archiver & HashTab** | Multi-tab remote SFTP config editor, built-in archiver (ZIP64, AES-256, 7z, tar.zst), and single-pass checksum verification across 8 hash algorithms. |
-| **15 SDK v4.1 Plugins** | Sandboxed extensions for Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk, and `Zilore TeamVault`. |
+| **15 Built-in Modules** | Sandboxed extensions for Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk, and `Zilore TeamVault`. |
 
 ---
 
@@ -60,8 +59,8 @@ Managing Linux servers on Windows usually means juggling separate terminal, SFTP
       <sub><strong>Linux Security Center:</strong> 20 modules, Dry-Run preview, full-width search &amp; audit</sub>
     </td>
     <td width="50%">
-      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 SDK v4.1 Plugins"></a><br>
-      <sub><strong>Enterprise Hub:</strong> 15 signed SDK v4.1 plugins running in Low-IL sandbox</sub>
+      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 Built-in Modules"></a><br>
+      <sub><strong>Enterprise Hub:</strong> 15 ready-made modules running in an isolated sandbox with signature checks</sub>
     </td>
   </tr>
   <tr>
@@ -115,7 +114,7 @@ Managing Linux servers on Windows usually means juggling separate terminal, SFTP
 
 * **Post-Quantum Hybrid SSH (`PQC`):** Prioritizes `mlkem768x25519-sha256` and `sntrup761x25519-sha512` with a live `PQC` status badge and fail-closed host key verification (TOFU).
 * **Local Encryption & 1-Click Backup:** Windows DPAPI v2 at rest + full encrypted backup/restore of all servers, credentials, and keys into `.zilorevault` (`AES-256-GCM`, `PBKDF2 210,000`), plus KeePass KDBX4 support.
-* **Isolated Plugin Sandbox (SDK v4.1):** Out-of-process `PluginWorker` with Windows `Low-IL` restricted tokens, `JobObject` CPU/RAM quotas, and publisher SHA-256 certificate pinning.
+* **Isolated Extension Sandbox:** Connected modules run inside a restricted sandbox with memory/CPU limits and digital signature verification.
 * **Zero Telemetry:** All data and logs remain strictly local on your device. See [SECURITY.md](SECURITY.md) and [PRIVACY.md](PRIVACY.md).
 
 ---

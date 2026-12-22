@@ -11,8 +11,8 @@
 
   var I18N = {
     ru: {
-      'meta.home.title': 'Zilore Connect — Нативная рабочая станция SSH, SFTP и DevOps для Windows',
-      'meta.home.desc': 'Быстрый нативный клиент SSH, двухпанельный SFTP, мониторинг Linux, аудит безопасности, встроенный редактор и 15 изолированных модулей для Windows 10/11.',
+      'meta.home.title': 'Zilore Connect — Быстрая рабочая станция SSH, SFTP и DevOps для Windows',
+      'meta.home.desc': 'Нативный клиент SSH с постквантовой защитой, двухпанельный SFTP, мониторинг Linux, аудит безопасности, встроенный редактор и 15 готовых модулей для Windows 10/11.',
       'meta.privacy.title': 'Приватность и безопасность — Zilore Connect',
       'meta.privacy.desc': 'Политика приватности сайта connect.zilore.app и приложения Zilore Connect: ноль телеметрии, ноль трекеров, локальное шифрование.',
       'meta.notfound.title': '404 — Страница не найдена · Zilore Connect',
@@ -20,6 +20,7 @@
 
       'skip': 'Перейти к основному содержанию',
       'nav.features': 'Возможности',
+      'nav.screenshots': 'Скриншоты',
       'nav.security': 'Безопасность',
       'nav.download': 'Скачать',
       'nav.faq': 'Вопросы',
@@ -27,123 +28,138 @@
       'nav.home': 'На главную',
       'nav.back': '← На главную',
 
-      'hero.eyebrow': 'Windows 10 / 11 x64 · .NET 10 · Постквантовый SSH',
+      'hero.eyebrow': 'Windows 10 / 11 · Постквантовый SSH',
+      'hero.ny': 'С наступающим 2027 годом!',
       'hero.title': 'Единая рабочая станция SSH, SFTP и DevOps',
-      'hero.lead': 'Быстрый нативный инструмент для администрирования серверов без тяжести Electron. Терминал, двухпанельный SFTP, живой мониторинг, аудит Linux и встроенный редактор — в одном чистом окне.',
+      'hero.lead': 'Быстрая нативная программа для управления серверами без тяжести Electron. Терминал, двухпанельный SFTP, живой мониторинг, проверка безопасности Linux и встроенный редактор — в одном чистом окне.',
       'hero.download': 'Скачать Zilore Connect',
       'hero.github': 'Открыть на GitHub',
-      'hero.fact1': 'Нативный GPU-рендеринг',
-      'hero.fact2': 'Ноль телеметрии',
+      'hero.fact1': 'Мгновенный запуск без браузерного движка',
+      'hero.fact2': 'Ноль телеметрии и аккаунтов',
       'hero.fact3': 'Русский и английский интерфейс',
+      'hero.status': 'Нативный интерфейс · 10 живых скриншотов',
+      'hero.status.right': '15 модулей · Офлайн-готовность',
 
       'tab.terminal': 'Проводник и SFTP',
       'tab.security': 'Безопасность',
+      'tab.plugins': 'Модули и облака',
       'tab.editor': 'Редактор',
-      'nav.screenshots': 'Скриншоты',
-      'hero.status': 'Нативный интерфейс · 10 живых скриншотов',
-      'tab.plugins': 'Плагины SDK v4.1',
-      'gal.kicker': 'Живой интерфейс',
-      'gal.title': 'Скриншоты реальной программы v1.0.0',
-      'gal.desc': 'Нажмите на любой экран, чтобы открыть его в полном разрешении. Поддерживаются стрелки клавиатуры и пульт Smart TV.',
-      'gal.zoom': 'Увеличить',
-      'g1.title': 'Двухпанельный проводник и SFTP',
-      'g1.desc': 'Локальный диск Windows и удалённый SFTP-сервер в одном окне с адресной строкой Ctrl+L и телеметрией.',
-      'g2.title': 'Центр безопасности и аудита Linux',
-      'g2.desc': '20 модулей, 100-балльный индекс безопасности, полноширинный поиск, предпросмотр Dry-Run и исправления в 1 клик.',
-      'g3.title': 'Enterprise Hub: 15 модулей SDK v4.1',
-      'g3.desc': 'Изолированный запуск плагинов в отдельном процессе (Out-of-Process Low-IL) с квотами RAM/CPU и проверкой подписи.',
-      'g4.title': 'Встроенный текстовый редактор',
-      'g4.desc': 'Многовкладочный редактор конфигов с бэкапом .bak, подсветкой синтаксиса, кодировками и закреплением поверх окон.',
-      'g5.title': 'Облачный мост (Cloud ⇄ Server Bridge)',
-      'g5.desc': 'Прямая передача данных между S3 / MinIO, Nextcloud, Google Drive, Яндекс Диском, WebDAV и сервером без диска.',
-      'g6.title': 'Центр резервного копирования серверов',
-      'g6.desc': 'Снимки Linux VPS/VDS (Web Stack, базы данных, Docker) в tar.zst с расписанием, Restic/Borg и схемой GFS 3-2-1.',
-      'g7.title': 'DNS (DoH) и сетевая диагностика',
-      'g7.desc': 'Проверка DNS, SPF/DKIM/DMARC, открытых портов TCP, Traceroute, MTR, замеры скорости iPerf3 и инспектор сокетов.',
-      'g8.title': 'Настройки и 4 темы Windows 11 Fluent 2',
-      'g8.desc': 'Авто ОС, Светлая, Тёмная и OLED-темы, масштаб UI 90–125%, живой предпросмотр шрифтов и гибкая настройка модулей.',
-      'g9.title': 'Шифрованный DNS (DoH/DoT/DoQ) и Anti-DPI',
-      'g9.desc': 'Защищённый резолвинг DoH/DoT/DoQ, политика TLS 1.3, фрагментация ClientHello и туннелирование SSH-over-TLS (443).',
-      'g10.title': 'Командная палитра (Ctrl+K)',
-      'g10.desc': 'Мгновенный поиск по серверам, сниппетам и 72 встроенным инструментам прямо с клавиатуры без лишних кликов.',
-      'aria.lb.prev': 'Предыдущий скриншот',
-      'aria.lb.next': 'Следующий скриншот',
-      'aria.lb.close': 'Закрыть просмотр',
 
       'features.kicker': 'Что внутри',
       'features.title': 'Всё нужное для серверов — без перегруза и лишних окон',
-      'features.desc': 'Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым приложением на .NET 10.',
+      'features.desc': 'Zilore Connect заменяет связку из терминала, SFTP-клиента, редактора конфигов и утилит мониторинга одним быстрым и понятным приложением.',
 
-      'f1.title': 'Нативный GPU-терминал',
-      'f1.desc': 'Прямой рендеринг DirectWrite без WebView2-нагрузки. Корректная работа htop, vim и tmux, выносное окно, локальный ConPTY и мгновенный предиктивный ввод при высоком пинге.',
+      'f1.title': 'Быстрый нативный терминал',
+      'f1.desc': 'Плавная отрисовка шрифтов без нагрузки встроенного браузера. Чёткая работа htop, vim и tmux, отдельное выносное окно, локальная консоль и быстрый отклик даже при слабом интернете.',
+      'f1.tag': 'SSH · Локальная консоль · Авто-переподключение',
       'f2.title': 'Двухпанельный SFTP',
-      'f2.desc': 'Единая адресная строка Ctrl+L, сравнение папок, пакетное переименование, дозакачка обрывов и автоподстройка потоков под NVMe, SSD и HDD без тормозов диска.',
+      'f2.desc': 'Удобная адресная строка Ctrl+L, сравнение папок, групповое переименование, докачка после обрывов и бережная работа с любыми дисками — NVMe, SSD и HDD.',
+      'f2.tag': 'Быстрая передача · Сравнение · Докачка',
       'f3.title': 'Монитор, Docker, Cron и UFW',
-      'f3.desc': 'Живые графики CPU, RAM, дисков и сети, просмотр процессов, управление контейнерами Docker/Podman, службами systemd, задачами Cron и правилами файрвола UFW.',
+      'f3.desc': 'Живые графики процессора, памяти, дисков и сети, список процессов, управление контейнерами Docker, службами systemd, задачами Cron и правилами файрвола.',
+      'f3.tag': 'Мониторинг · Контейнеры · Файрвол',
       'f4.title': 'Центр безопасности Linux',
-      'f4.desc': 'Автоматический аудит конфигурации сервера с оценкой по 100-балльной шкале, режимом предпросмотра (Dry-Run), исправлением замечаний в 1 клик и экспортом в HTML / SARIF.',
+      'f4.desc': 'Проверка настроек сервера с понятной оценкой до 100 баллов, безопасным предпросмотром команд перед выполнением, исправлением замечаний в 1 клик и готовыми отчётами.',
+      'f4.tag': 'Аудит сервера · Предпросмотр · Отчёты',
       'f5.title': 'Редактор, архиватор и HashTab',
-      'f5.desc': 'Многовкладочный редактор конфигов прямо по SFTP, встроенный архиватор (ZIP64, AES-256, 7z, tar.zst) и быстрая проверка контрольных сумм по 8 алгоритмам за один проход.',
-      'f6.title': '15 модулей SDK v4.1 и TeamVault',
-      'f6.desc': 'Подключаемые плагины для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS SSM и корпоративного хранилища Zilore TeamVault.',
+      'f5.desc': 'Редактирование конфигов прямо на сервере с автобэкапом .bak, встроенный архиватор (ZIP, 7z, tar.zst с паролем) и быстрая сверка контрольных сумм файлов.',
+      'f5.tag': 'Редактор по SFTP · Архивы · Проверка хешей',
+      'f6.title': '15 готовых модулей и облака',
+      'f6.desc': 'Подключаемые расширения для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS, облачных дисков и командного хранилища TeamVault.',
+      'f6.tag': 'Облака · Роутеры · Виртуализация',
 
-      'm1': 'автотестов с 0 предупреждений',
-      'm2': 'подписанных модулей SDK v4.1',
-      'm3': 'лишней памяти браузера в терминале',
-      'm4': 'Dark, Light, OLED и High Contrast',
-      'm3.val': '0 МБ',
+      'm1.val': '100% нативно',
+      'm1': 'без тяжёлого движка Electron',
+      'm2.val': '15 модулей',
+      'm2': 'для облаков, серверов и роутеров',
+      'm3': 'постквантовая защита соединения',
       'm4.val': '4 темы',
+      'm4': 'Светлая, Тёмная, OLED и Контраст',
 
-      'sec.kicker': 'Безопасность без компромиссов',
-      'sec.title': 'Спроектировано для продакшн-инфраструктуры',
-      'sec.desc': 'Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не отправляет телеметрию.',
-      's1.title': 'Постквантовый гибридный SSH (PQC)',
-      's1.desc': 'При подключении к современным OpenSSH-серверам автоматически используется гибридный обмен ключами mlkem768x25519-sha256 с индикатором PQC в строке статуса и строгой проверкой отпечатков хоста (TOFU).',
-      's2.title': 'Зашифрованный Vault и бэкап серверов',
-      's2.desc': 'Локальная защита через Windows DPAPI + экспорт и восстановление всех серверов с паролями и ключами в один файл .zilorevault (AES-256-GCM, PBKDF2 210 000 итераций), плюс совместимость с KeePass KDBX4.',
-      's3.title': 'Изолированная песочница плагинов',
-      's3.desc': 'Внешние модули запускаются в отдельном процессе PluginWorker с пониженными правами (Low-IL), лимитами памяти/CPU через JobObject, проверкой подписи и SHA-256 отпечатка издателя.',
-      's4.title': 'Прозрачность релизов и SBOM',
-      's4.desc': 'Каждый выпуск сопровождается файлом контрольных сумм SHA256SUMS.txt, спецификацией компонентов SBOM (CycloneDX) и автоматическим контролем целостности перед установкой обновлений.',
+      'gal.kicker': 'Живой интерфейс',
+      'gal.title': 'Скриншоты программы v1.0.0',
+      'gal.desc': 'Нажмите на любой экран, чтобы рассмотреть детали в полном разрешении. Поддерживаются стрелки клавиатуры и пульт Smart TV.',
+      'gal.zoom': 'Увеличить',
+      'g1.title': 'Двухпанельный проводник и SFTP',
+      'g1.desc': 'Локальный диск Windows и удалённый SFTP-сервер рядом в одном окне с быстрой строкой пути Ctrl+L.',
+      'g2.title': 'Центр безопасности и аудита Linux',
+      'g2.desc': 'Наглядная проверка защиты сервера, удобный поиск, предпросмотр команд перед запуском и исправления в один клик.',
+      'g3.title': 'Каталог расширений: 15 готовых модулей',
+      'g3.desc': 'Готовые интеграции с облаками и роутерами в изолированной защищённой среде с проверкой подписи.',
+      'g4.title': 'Встроенный текстовый редактор',
+      'g4.desc': 'Удобный редактор конфигов с вкладками, резервными копиями .bak, подсветкой синтаксиса и закреплением поверх окон.',
+      'g5.title': 'Облачный мост (Облако ⇄ Сервер)',
+      'g5.desc': 'Передача файлов напрямую между S3, Nextcloud, Google Drive, Яндекс Диском, WebDAV и вашим сервером.',
+      'g6.title': 'Резервное копирование серверов',
+      'g6.desc': 'Снимки сайтов, баз данных и контейнеров Docker по расписанию с выгрузкой в облако или на диск.',
+      'g7.title': 'DNS и сетевая диагностика',
+      'g7.desc': 'Проверка DNS, почтовых записей, открытых портов, трассировки маршрута и скорости канала в одном окне.',
+      'g8.title': 'Настройки и 4 темы оформления',
+      'g8.desc': 'Светлая, Тёмная, OLED и Авто ОС, плавный масштаб шрифта 90–125% и понятный интерфейс Windows 11.',
+      'g9.title': 'Шифрованный DNS и защита канала',
+      'g9.desc': 'Защищённый DNS (DoH / DoT / DoQ), современный TLS 1.3 и стабильное подключение на сложных сетях.',
+      'g10.title': 'Командная палитра (Ctrl+K)',
+      'g10.desc': 'Мгновенный поиск по серверам, сохранённым командам и встроенным инструментам прямо с клавиатуры.',
 
-      'dl.kicker': 'Загрузка и проверка',
+      'sec.kicker': 'Надёжная защита',
+      'sec.title': 'Ваши ключи и серверы принадлежат только вам',
+      'sec.desc': 'Все пароли, ключи и профили хранятся локально на вашем компьютере. Программа не требует регистрации и не собирает телеметрию.',
+      's1.title': 'Постквантовое шифрование SSH (PQC)',
+      's1.desc': 'На современных серверах OpenSSH автоматически включается гибридный постквантовый обмен ключами (mlkem768x25519) с индикатором PQC в нижней строке и строгой защитой от подмены сервера.',
+      's2.title': 'Зашифрованное хранилище и бэкап серверов',
+      's2.desc': 'Данные на ПК защищены средствами Windows. В любой момент все серверы с логинами, паролями и ключами можно сохранить в один зашифрованный файл .zilorevault (AES-256) или открыть базу KeePass.',
+      's3.title': 'Изолированная защита расширений',
+      's3.desc': 'Подключаемые модули работают в отдельной песочнице с ограниченными правами, контролем памяти и проверкой цифровой подписи — расширение не может вмешаться в основную программу.',
+      's4.title': 'Проверка подлинности и ноль телеметрии',
+      's4.desc': 'Каждый выпуск публикуется с контрольными суммами SHA-256, а встроенное обновление всегда сверяет целостность файла до запуска. Никакого скрытого сбора данных.',
+
+      'dl.kicker': 'Загрузка и установка',
       'dl.title.prefix': 'Скачать Zilore Connect ',
-      'dl.desc': 'Требуется Windows 10 (1809+) или Windows 11 (64-bit). Все компоненты .NET 10 уже включены в дистрибутив — ничего докачивать не нужно.',
+      'dl.desc': 'Для Windows 10 (1809+) и Windows 11 (64-bit). Все необходимые системные библиотеки уже внутри — ничего дополнительно скачивать не придётся.',
       'dl.rec': 'Рекомендуется',
       'dl.setup.title': 'Установщик Windows (Setup EXE)',
-      'dl.setup.desc': 'Полная установка для одного пользователя или всей системы с ярлыками, резервным сохранением настроек при обновлении и чистым удалением.',
+      'dl.setup.desc': 'Быстрая установка для себя или всех пользователей с ярлыками, сохранением настроек при обновлении и аккуратным удалением.',
       'dl.setup.btn': 'Скачать Setup.exe',
       'dl.port.badge': 'Без установки',
       'dl.port.title': 'Портативная версия (Portable ZIP)',
-      'dl.port.desc': 'Распакуйте в любую папку или на флешку — все настройки и профили хранятся рядом с программой, без записей в реестр Windows.',
+      'dl.port.desc': 'Распакуйте в любую папку или на флешку — настройки и профили хранятся рядом с программой, без записей в реестр Windows.',
       'dl.port.btn': 'Скачать Portable ZIP',
-      'dl.ent.badge': 'Enterprise / GPO',
-      'dl.ent.title': 'MSI, плагины и CLI',
-      'dl.ent.desc': 'Корпоративный пакет MSI с шаблонами групповых политик ADMX/ADML, 15 подписанных модулей .zpkg и консольная утилита zilore-cli.',
+      'dl.ent.badge': 'Для компаний',
+      'dl.ent.title': 'MSI, модули и CLI',
+      'dl.ent.desc': 'Корпоративный пакет MSI с политиками GPO, набор из 15 подключаемых модулей и консольная утилита zilore-cli.',
       'dl.ent.btn': 'Все файлы релиза',
 
-      'verify.title': 'Проверка контрольной суммы SHA-256 (PowerShell)',
-      'verify.date.default': 'Релиз: GitHub Releases',
+      'verify.title': 'Проверка подлинности файла (SHA-256 в PowerShell)',
+      'verify.date.default': 'Источник: GitHub Releases',
       'verify.date.prefix': 'Опубликован: ',
       'verify.copy': 'Копировать',
       'verify.copied': 'Скопировано',
       'verify.sums': 'Сверить с SHA256SUMS.txt на GitHub',
-      'verify.notes': 'Список изменений v1.0.0',
-      'verify.docs': 'Документация (RU / EN)',
+      'verify.notes': 'Что нового в v1.0.0',
+      'verify.docs': 'Руководства (RU / EN)',
 
       'faq.kicker': 'Частые вопросы',
       'faq.title': 'Коротко о главном',
       'q1.q': 'Чем Zilore Connect отличается от PuTTY, WinSCP и Electron-клиентов?',
       'q1.a': 'Вам не нужно держать открытыми три разные программы и тратить сотни мегабайт RAM на встроенный браузер. Zilore Connect объединяет быстрый нативный терминал, двухпанельный SFTP, редактор, архиватор и мониторинг Linux в едином интерфейсе Windows 11.',
       'q2.q': 'Почему Windows SmartScreen может показать предупреждение при первом запуске?',
-      'q2.a': 'SmartScreen оценивает репутацию новых дистрибутивов по статистике скачиваний до накопления истории или покупки EV-сертификата. Перед запуском всегда сверяйте SHA-256 файла с официальным релизом на GitHub.',
+      'q2.a': 'SmartScreen оценивает репутацию новых программ по статистике скачиваний, пока приложение набирает историю установок. Перед запуском всегда можно сверить SHA-256 файла с официальным релизом на GitHub.',
       'q3.q': 'Можно ли перенести все серверы, пароли и ключи на другой ПК?',
-      'q3.a': 'Да. В разделе «Настройки → Серверы» или по правому клику на списке серверов нажмите «Бэкап всех серверов (.zilorevault)» — программа создаст один зашифрованный файл AES-256-GCM с вашим мастер-паролем, который восстанавливается в один клик на новой системе.',
+      'q3.a': 'Да. В разделе «Настройки → Серверы» или по правому клику на списке серверов нажмите «Бэкап всех серверов (.zilorevault)» — программа создаст один зашифрованный файл AES-256 с вашим мастер-паролем, который восстанавливается в один клик на новом компьютере.',
       'q4.q': 'Работает ли программа в закрытых сетях без доступа в интернет?',
-      'q4.a': 'Полностью. Zilore Connect не требует облачного аккаунта, работает полностью офлайн, поддерживает собственный сервер командных секретов ZiloreTeamVault.Server и управление через групповые политики GPO.',
+      'q4.a': 'Полностью. Zilore Connect не требует облачного аккаунта, работает полностью офлайн, поддерживает собственный сервер командных секретов TeamVault и групповые политики Windows.',
       'q5.q': 'Куда сообщать об ошибках или предложить новую функцию?',
-      'q5.a': 'Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть встроенный экспорт очищенного диагностического отчёта без паролей и личных IP-адресов.',
+      'q5.a': 'Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть кнопка создания очищенного отчёта диагностики без паролей и личных IP-адресов.',
 
+      'ny.card.title': 'С наступающим Новым 2027 годом!',
+      'ny.card.desc': 'Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.',
+      'sup.title': 'Документация и помощь',
+      'sup.desc': 'Нужна подсказка по настройке или есть идея для следующей версии? Мы всегда на связи.',
+      'sup.guide': 'Руководство пользователя',
+      'sup.keys': 'Горячие клавиши',
+      'sup.issues': 'Сообщить о проблеме (GitHub)',
+
+      'footer.ny': 'С наступающим 2027 годом!',
       'footer.releases': 'Релизы',
       'footer.privacy': 'Приватность',
       'footer.home': 'Главная',
@@ -152,12 +168,12 @@
       'privacy.lead': 'Коротко и без юридической воды: как обращаются с данными сайт connect.zilore.app и настольное приложение Zilore Connect.',
       'privacy.h2.1': '1. Сайт connect.zilore.app',
       'privacy.s1.1': 'Без трекеров и рекламы: на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.',
-      'privacy.s1.2': 'Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема и язык хранятся только локально в вашем браузере.',
+      'privacy.s1.2': 'Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема, язык и новогодний режим хранятся только локально в вашем браузере.',
       'privacy.s1.3': 'Хостинг: статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS. Единственный опциональный сетевой запрос — получение номера последнего релиза из официального GitHub API.',
       'privacy.h2.2': '2. Приложение Zilore Connect',
-      'privacy.s2.1': 'Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены Windows DPAPI (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256-GCM).',
+      'privacy.s2.1': 'Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены средствами Windows (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256).',
       'privacy.s2.2': 'Ноль фоновой телеметрии: программа не собирает статистику использования, адреса ваших серверов или вводимые команды.',
-      'privacy.s2.3': 'Сетевые запросы по желанию: проверка обновлений (OTA) обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.',
+      'privacy.s2.3': 'Сетевые запросы по желанию: проверка обновлений обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.',
       'privacy.h2.3': '3. Сообщить об уязвимости',
       'privacy.s3.1': 'Если вы нашли проблему безопасности в приложении или на сайте, напишите напрямую на support@zilore.app или ознакомьтесь с файлом security.txt.',
 
@@ -168,11 +184,16 @@
 
       'aria.theme.toLight': 'Переключить на светлую тему',
       'aria.theme.toDark': 'Переключить на тёмную тему',
-      'aria.lang.switch': 'Switch language to English'
+      'aria.lang.switch': 'Switch language to English',
+      'aria.festive.off': 'Выключить новогоднее оформление',
+      'aria.festive.on': 'Включить новогоднее оформление',
+      'aria.lb.prev': 'Предыдущий скриншот',
+      'aria.lb.next': 'Следующий скриншот',
+      'aria.lb.close': 'Закрыть просмотр'
     },
     en: {
-      'meta.home.title': 'Zilore Connect — Native SSH, SFTP & DevOps Workstation for Windows',
-      'meta.home.desc': 'Fast native SSH client, dual-pane SFTP, live Linux monitoring, security audit, built-in editor, and 15 sandboxed modules for Windows 10/11.',
+      'meta.home.title': 'Zilore Connect — Fast Native SSH, SFTP & DevOps Workstation for Windows',
+      'meta.home.desc': 'Native SSH client with Post-Quantum encryption, dual-pane SFTP, Linux monitor, security audit, built-in editor, and 15 ready-made modules for Windows 10/11.',
       'meta.privacy.title': 'Privacy & Security — Zilore Connect',
       'meta.privacy.desc': 'Privacy policy for connect.zilore.app and Zilore Connect desktop app: zero telemetry, zero trackers, local encryption.',
       'meta.notfound.title': '404 — Page Not Found · Zilore Connect',
@@ -180,6 +201,7 @@
 
       'skip': 'Skip to main content',
       'nav.features': 'Features',
+      'nav.screenshots': 'Screenshots',
       'nav.security': 'Security',
       'nav.download': 'Download',
       'nav.faq': 'FAQ',
@@ -187,123 +209,138 @@
       'nav.home': 'Home',
       'nav.back': '← Back to Home',
 
-      'hero.eyebrow': 'Windows 10 / 11 x64 · .NET 10 · Post-Quantum SSH',
+      'hero.eyebrow': 'Windows 10 / 11 · Post-Quantum SSH',
+      'hero.ny': 'Happy New Year 2027!',
       'hero.title': 'Unified SSH, SFTP & DevOps Workstation',
-      'hero.lead': 'A fast native server administration tool without Electron bloat. Terminal, dual-pane SFTP, live telemetry, Linux security audit, and config editor — in one clean window.',
+      'hero.lead': 'A fast native server management tool without Electron bloat. Terminal, dual-pane SFTP, live monitoring, Linux security audit, and config editor — in one clean window.',
       'hero.download': 'Download Zilore Connect',
       'hero.github': 'View on GitHub',
-      'hero.fact1': 'Native GPU rendering',
-      'hero.fact2': 'Zero telemetry',
-      'hero.fact3': 'English & Russian UI',
+      'hero.fact1': 'Instant launch with zero browser bloat',
+      'hero.fact2': 'Zero telemetry or cloud accounts',
+      'hero.fact3': 'English & Russian interface',
+      'hero.status': 'Native UI · 10 live screenshots',
+      'hero.status.right': '15 Modules · Offline-Ready',
 
       'tab.terminal': 'Explorer & SFTP',
       'tab.security': 'Security',
+      'tab.plugins': 'Modules & Cloud',
       'tab.editor': 'Editor',
-      'nav.screenshots': 'Screenshots',
-      'hero.status': 'Native UI · 10 live screenshots',
-      'tab.plugins': 'SDK v4.1 Plugins',
-      'gal.kicker': 'Live interface',
-      'gal.title': 'Real Screenshots of v1.0.0',
-      'gal.desc': 'Click any screenshot to inspect it at full resolution. Supports keyboard arrow keys and Smart TV D-pad.',
-      'gal.zoom': 'Zoom',
-      'g1.title': 'Dual-Pane Explorer & SFTP',
-      'g1.desc': 'Local Windows drive and remote SFTP server side by side with unified Ctrl+L address bar and telemetry.',
-      'g2.title': 'Linux Security & Audit Center',
-      'g2.desc': '20 modules, 100-point security score, full-width search, safe Dry-Run preview, and 1-click remediation.',
-      'g3.title': 'Enterprise Hub: 15 SDK v4.1 Plugins',
-      'g3.desc': 'Out-of-process Low-IL plugin isolation with RAM/CPU quotas, DPAPI v2 hardware entropy, and signature verification.',
-      'g4.title': 'Built-in Multi-Tab Editor',
-      'g4.desc': 'Multi-tab config editor with .bak backups, syntax highlighting, encoding controls, and always-on-top pinning.',
-      'g5.title': 'Cloud Storage & Server Bridge',
-      'g5.desc': 'Direct Zero-Disk transfers between S3/MinIO, Nextcloud, Google Drive, Yandex Disk, WebDAV, and SSH servers.',
-      'g6.title': 'Server Backup & Restore Center',
-      'g6.desc': 'Linux VPS/VDS snapshots (Web Stack, DBs, Docker) in tar.zst with schedules, Restic/Borg engines, and GFS 3-2-1.',
-      'g7.title': 'DNS (DoH) & Network Diagnostics',
-      'g7.desc': 'DNS/DoH inspector, SPF/DKIM/DMARC checks, TCP ports, Traceroute, MTR, iPerf3 throughput, and socket inspector.',
-      'g8.title': 'Settings & 4 Windows 11 Fluent 2 Themes',
-      'g8.desc': 'Auto OS, Light, Dark, and OLED themes, 90–125% UI scale, live font preview, and modular configuration.',
-      'g9.title': 'Encrypted DNS (DoH/DoT/DoQ) & Anti-DPI',
-      'g9.desc': 'Encrypted DoH/DoT/DoQ resolution, TLS 1.3 policy, ClientHello fragmentation, and SSH-over-TLS (443) tunneling.',
-      'g10.title': 'Command Palette (Ctrl+K)',
-      'g10.desc': 'Instant keyboard search across servers, snippets, and 72 built-in DevOps tools without touching the mouse.',
-      'aria.lb.prev': 'Previous screenshot',
-      'aria.lb.next': 'Next screenshot',
-      'aria.lb.close': 'Close viewer',
 
       'features.kicker': 'What is inside',
       'features.title': 'Everything for your servers — without clutter',
-      'features.desc': 'Zilore Connect replaces separate terminal, SFTP, config editor, and monitoring utilities with one responsive native .NET 10 desktop application.',
+      'features.desc': 'Zilore Connect replaces separate terminal, SFTP, config editor, and monitoring utilities with one fast and intuitive Windows app.',
 
-      'f1.title': 'Native GPU Terminal',
-      'f1.desc': 'DirectWrite rendering with zero WebView2 overhead. Full htop, vim, and tmux fidelity, pop-out window, local ConPTY, and predictive local echo for high-latency links.',
+      'f1.title': 'Fast Native Terminal',
+      'f1.desc': 'Crisp font rendering with zero browser engine overhead. Full htop, vim, and tmux fidelity, pop-out window, local console, and responsive typing even on high-latency links.',
+      'f1.tag': 'SSH · Local Console · Auto-Reconnect',
       'f2.title': 'Dual-Pane SFTP',
-      'f2.desc': 'Unified Ctrl+L address bar, folder comparison, batch multi-rename, resumable transfers, and automatic I/O tuning for NVMe, SSD, and rotational HDD drives.',
+      'f2.desc': 'Unified Ctrl+L address bar, folder comparison, batch multi-rename, resumable transfers, and automatic speed tuning for NVMe, SSD, and HDD drives.',
+      'f2.tag': 'Fast Transfers · Folder Diff · Resume',
       'f3.title': 'Monitor, Docker, Cron & UFW',
-      'f3.desc': 'Live CPU, RAM, disk, and network charts, process management, Docker/Podman containers, systemd services, interactive Cron jobs, and UFW firewall rules.',
+      'f3.desc': 'Live CPU, RAM, disk, and network charts, process manager, Docker containers, systemd services, interactive Cron jobs, and firewall rules.',
+      'f3.tag': 'Live Monitor · Containers · Firewall',
       'f4.title': 'Linux Security Center',
-      'f4.desc': 'Automated server hardening audit scored out of 100, safe Dry-Run preview mode, 1-click remediation commands, and HTML / SARIF compliance reports.',
+      'f4.desc': 'Automated server check scored out of 100, safe Dry-Run command preview, 1-click fixes for common issues, and clean exportable audit reports.',
+      'f4.tag': 'Server Audit · Dry-Run · Reports',
       'f5.title': 'Live Editor, Archiver & HashTab',
-      'f5.desc': 'Multi-tab remote SFTP editor, built-in archive manager (ZIP64, AES-256, 7z, tar.zst), and single-pass checksum verification across 8 hash algorithms.',
-      'f6.title': '15 SDK v4.1 Plugins & TeamVault',
-      'f6.desc': 'Modular extensions for Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS SSM, and self-hosted Zilore TeamVault.',
+      'f5.desc': 'Edit server configs directly over SFTP with automatic .bak backups, manage ZIP/7z/tar.zst archives with encryption, and verify file checksums in one pass.',
+      'f5.tag': 'Remote Editor · Archives · Checksums',
+      'f6.title': '15 Ready-Made Modules & Clouds',
+      'f6.desc': 'Extensions for Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, MikroTik, Keenetic, Hyper-V, AWS, cloud storage drives, and self-hosted TeamVault.',
+      'f6.tag': 'Clouds · Routers · Virtualization',
 
-      'm1': 'automated tests with 0 warnings',
-      'm2': 'signed SDK v4.1 plugin modules',
-      'm3': 'browser memory wasted in terminal',
-      'm4': 'Dark, Light, OLED & High Contrast',
-      'm3.val': '0 MB',
-      'm4.val': '4 themes',
+      'm1.val': '100% Native',
+      'm1': 'zero heavy Electron runtime',
+      'm2.val': '15 Modules',
+      'm2': 'for clouds, servers, and routers',
+      'm3': 'post-quantum connection protection',
+      'm4.val': '4 Themes',
+      'm4': 'Light, Dark, OLED & High Contrast',
 
-      'sec.kicker': 'Security without compromises',
-      'sec.title': 'Engineered for production infrastructure',
-      'sec.desc': 'All passwords, keys, and server profiles stay locally on your PC. No account registration required and zero background telemetry.',
-      's1.title': 'Post-Quantum Hybrid SSH (PQC)',
-      's1.desc': 'Automatically negotiates mlkem768x25519-sha256 on modern OpenSSH servers with a live PQC badge in the status bar and strict fail-closed host key verification (TOFU).',
-      's2.title': 'Encrypted Vault & Server Backup',
-      's2.desc': 'Local Windows DPAPI protection plus 1-click backup and restore of all servers, passwords, and keys into a single .zilorevault file (AES-256-GCM, PBKDF2 210,000 iterations) and KeePass KDBX4 support.',
-      's3.title': 'Isolated Plugin Sandbox',
-      's3.desc': 'External modules execute out-of-process in PluginWorker with Low-IL restricted tokens, JobObject CPU/RAM quotas, and publisher SHA-256 certificate pinning.',
-      's4.title': 'Verifiable Releases & SBOM',
-      's4.desc': 'Every release ships with SHA256SUMS.txt checksums, CycloneDX SBOM component inventory, and built-in integrity checks before applying updates.',
+      'gal.kicker': 'Live interface',
+      'gal.title': 'Screenshots of v1.0.0',
+      'gal.desc': 'Click any screenshot to inspect details at full resolution. Supports keyboard arrows and Smart TV remote navigation.',
+      'gal.zoom': 'Zoom',
+      'g1.title': 'Dual-Pane Explorer & SFTP',
+      'g1.desc': 'Local Windows drive and remote SFTP server side by side with unified Ctrl+L address bar.',
+      'g2.title': 'Linux Security & Audit Center',
+      'g2.desc': 'Visual server hardening check, full-width search, safe Dry-Run preview, and 1-click fixes.',
+      'g3.title': 'Extension Hub: 15 Built-in Modules',
+      'g3.desc': 'Ready-made cloud and router integrations running in an isolated sandbox with signature verification.',
+      'g4.title': 'Built-in Multi-Tab Editor',
+      'g4.desc': 'Multi-tab config editor with .bak backups, syntax highlighting, encoding switcher, and always-on-top pin.',
+      'g5.title': 'Cloud Storage & Server Bridge',
+      'g5.desc': 'Direct file transfers between S3, Nextcloud, Google Drive, Yandex Disk, WebDAV, and your servers.',
+      'g6.title': 'Server Backup & Restore Center',
+      'g6.desc': 'Scheduled snapshots of websites, databases, and Docker containers with cloud or local storage export.',
+      'g7.title': 'DNS & Network Diagnostics',
+      'g7.desc': 'DNS and mail records check, TCP port scanner, traceroute, MTR, and bandwidth test in one window.',
+      'g8.title': 'Settings & 4 Visual Themes',
+      'g8.desc': 'Light, Dark, OLED, and Auto OS themes, 90–125% font scaling, and clean Windows 11 layout.',
+      'g9.title': 'Encrypted DNS & Channel Protection',
+      'g9.desc': 'Encrypted DoH / DoT / DoQ lookup, modern TLS 1.3, and reliable connections on restricted networks.',
+      'g10.title': 'Command Palette (Ctrl+K)',
+      'g10.desc': 'Instant keyboard search across servers, saved commands, and built-in tools without leaving the keyboard.',
 
-      'dl.kicker': 'Download & verify',
+      'sec.kicker': 'Solid protection',
+      'sec.title': 'Your keys and servers belong strictly to you',
+      'sec.desc': 'All passwords, keys, and server profiles stay locally on your PC. No registration required and zero telemetry.',
+      's1.title': 'Post-Quantum SSH Encryption (PQC)',
+      's1.desc': 'Automatically negotiates hybrid post-quantum key exchange (mlkem768x25519) on modern OpenSSH servers with a live PQC badge and strict host key verification.',
+      's2.title': 'Encrypted Vault & 1-Click Server Backup',
+      's2.desc': 'Local credentials are protected by Windows security. Export all servers, passwords, and keys into a single AES-256 .zilorevault backup or open KeePass databases anytime.',
+      's3.title': 'Isolated Extension Sandbox',
+      's3.desc': 'Connected modules run inside a restricted sandbox with memory/CPU limits and digital signature checks, keeping the main application safe.',
+      's4.title': 'File Verification & Zero Telemetry',
+      's4.desc': 'Every release ships with SHA-256 checksums, and built-in updates verify file integrity before launching. Zero hidden data collection.',
+
+      'dl.kicker': 'Download & install',
       'dl.title.prefix': 'Download Zilore Connect ',
-      'dl.desc': 'Requires Windows 10 (1809+) or Windows 11 (64-bit). All .NET 10 runtime components are bundled — no separate runtime downloads needed.',
+      'dl.desc': 'For Windows 10 (1809+) and Windows 11 (64-bit). All required runtime libraries are bundled — nothing extra to download.',
       'dl.rec': 'Recommended',
       'dl.setup.title': 'Windows Installer (Setup EXE)',
-      'dl.setup.desc': 'Full per-user or per-machine setup with shortcuts, automatic settings backup during upgrades, and clean uninstallation.',
+      'dl.setup.desc': 'Quick per-user or system-wide setup with shortcuts, automatic settings backup on upgrades, and clean uninstallation.',
       'dl.setup.btn': 'Download Setup.exe',
       'dl.port.badge': 'No install',
       'dl.port.title': 'Portable Edition (Portable ZIP)',
-      'dl.port.desc': 'Extract to any folder or USB drive — all settings and encrypted profiles stay beside the executable with zero Windows registry entries.',
+      'dl.port.desc': 'Extract to any folder or USB drive — all settings and profiles stay beside the app with zero Windows registry changes.',
       'dl.port.btn': 'Download Portable ZIP',
-      'dl.ent.badge': 'Enterprise / GPO',
-      'dl.ent.title': 'MSI, Plugins & CLI',
-      'dl.ent.desc': 'Enterprise MSI package with ADMX/ADML Group Policy templates, 15 signed .zpkg modules, and standalone zilore-cli.',
+      'dl.ent.badge': 'For teams',
+      'dl.ent.title': 'MSI, Modules & CLI',
+      'dl.ent.desc': 'Enterprise MSI package with Windows GPO policies, 15 modular extensions, and standalone zilore-cli.',
       'dl.ent.btn': 'All Release Files',
 
-      'verify.title': 'Verify SHA-256 Checksum (PowerShell)',
+      'verify.title': 'Verify File Authenticity (SHA-256 in PowerShell)',
       'verify.date.default': 'Source: GitHub Releases',
       'verify.date.prefix': 'Published: ',
       'verify.copy': 'Copy',
       'verify.copied': 'Copied',
       'verify.sums': 'Compare with SHA256SUMS.txt on GitHub',
-      'verify.notes': 'Release Notes v1.0.0',
-      'verify.docs': 'Documentation (RU / EN)',
+      'verify.notes': 'What is new in v1.0.0',
+      'verify.docs': 'Guides (RU / EN)',
 
       'faq.kicker': 'FAQ',
       'faq.title': 'Quick answers',
       'q1.q': 'How is Zilore Connect different from PuTTY, WinSCP, and Electron clients?',
       'q1.a': 'You no longer need three separate tools or hundreds of megabytes of RAM for an embedded browser. Zilore Connect combines a fast native terminal, dual-pane SFTP, editor, archiver, and Linux monitor in one Windows 11 workspace.',
       'q2.q': 'Why might Windows SmartScreen show a prompt on first launch?',
-      'q2.a': 'SmartScreen scores new executables by download reputation until history builds up or an EV certificate is added. Always verify the SHA-256 checksum against the official GitHub Release before running.',
+      'q2.a': 'SmartScreen evaluates new apps by download history until reputation builds up. You can always verify the SHA-256 checksum against the official GitHub Release before running.',
       'q3.q': 'Can I back up and move all servers, passwords, and keys to another PC?',
-      'q3.a': 'Yes. In Settings → Servers or via right-click on the server list, choose "Backup all servers (.zilorevault)" to export a single AES-256-GCM encrypted file protected by your master password.',
+      'q3.a': 'Yes. In Settings → Servers or via right-click on the server list, choose "Backup all servers (.zilorevault)" to export a single AES-256 encrypted file protected by your master password.',
       'q4.q': 'Does it work completely offline in air-gapped networks?',
-      'q4.a': 'Completely. Zilore Connect requires no cloud account, runs fully offline, supports self-hosted ZiloreTeamVault.Server, and integrates with Windows GPO.',
+      'q4.a': 'Completely. Zilore Connect requires no cloud account, runs fully offline, supports self-hosted TeamVault, and integrates with Windows Group Policy.',
       'q5.q': 'Where should I report bugs or request features?',
-      'q5.a': 'Open an issue on GitHub Issues or email support@zilore.app. The app also includes a built-in sanitized diagnostic exporter that strips passwords and private IP addresses.',
+      'q5.a': 'Open an issue on GitHub Issues or email support@zilore.app. The app also includes a 1-click sanitized diagnostic report that strips passwords and private IP addresses.',
 
+      'ny.card.title': 'Happy New Year 2027!',
+      'ny.card.desc': 'Wishing you rock-solid uptime, smooth deployments, and peaceful holidays with zero midnight alerts.',
+      'sup.title': 'Documentation & Help',
+      'sup.desc': 'Need a quick setup tip or have an idea for the next release? We are always glad to help.',
+      'sup.guide': 'User Guide',
+      'sup.keys': 'Keyboard Shortcuts',
+      'sup.issues': 'Report an Issue (GitHub)',
+
+      'footer.ny': 'Happy New Year 2027!',
       'footer.releases': 'Releases',
       'footer.privacy': 'Privacy',
       'footer.home': 'Home',
@@ -312,12 +349,12 @@
       'privacy.lead': 'Short and straightforward: how connect.zilore.app and the Zilore Connect desktop application handle your data.',
       'privacy.h2.1': '1. connect.zilore.app Website',
       'privacy.s1.1': 'Zero trackers or ads: this site uses no Google Analytics, advertising pixels, or external font/script CDNs.',
-      'privacy.s1.2': 'Zero tracking cookies: no tracking cookies are set. Your selected theme and language are stored locally in your browser.',
+      'privacy.s1.2': 'Zero tracking cookies: no tracking cookies are set. Your selected theme, language, and festive mode are stored locally in your browser.',
       'privacy.s1.3': 'Hosting: static assets are served over HTTPS via GitHub Pages. The only optional request fetches the latest release metadata from the official GitHub API.',
       'privacy.h2.2': '2. Zilore Connect Desktop Application',
-      'privacy.s2.1': 'Local-first storage: all server profiles, passwords, and private keys remain strictly on your machine protected by Windows DPAPI (or your master password inside an AES-256-GCM .zilorevault archive).',
+      'privacy.s2.1': 'Local-first storage: all server profiles, passwords, and private keys remain strictly on your machine protected by Windows security (or your master password inside an AES-256 .zilorevault archive).',
       'privacy.s2.2': 'Zero background telemetry: the app never collects usage analytics, server addresses, or terminal commands.',
-      'privacy.s2.3': 'Optional update checks: OTA checks query only the official GitHub Releases repository and verify SHA-256 checksums and signatures before launch.',
+      'privacy.s2.3': 'Optional update checks: update checks query only the official GitHub Releases repository and verify SHA-256 checksums and signatures before launch.',
       'privacy.h2.3': '3. Report a Vulnerability',
       'privacy.s3.1': 'If you discover a security issue in the application or website, contact support@zilore.app or see security.txt.',
 
@@ -328,9 +365,27 @@
 
       'aria.theme.toLight': 'Switch to light theme',
       'aria.theme.toDark': 'Switch to dark theme',
-      'aria.lang.switch': 'Переключить язык на русский'
+      'aria.lang.switch': 'Переключить язык на русский',
+      'aria.festive.off': 'Disable New Year decorations',
+      'aria.festive.on': 'Enable New Year decorations',
+      'aria.lb.prev': 'Previous screenshot',
+      'aria.lb.next': 'Next screenshot',
+      'aria.lb.close': 'Close viewer'
     }
   };
+
+  var GALLERY_SHOTS = [
+    { src: 'assets/screenshots/01-main-explorer.webp', w: 1585, h: 914, key: 'g1' },
+    { src: 'assets/screenshots/02-security-center.webp', w: 1207, h: 763, key: 'g2' },
+    { src: 'assets/screenshots/03-enterprise-plugins.webp', w: 1037, h: 701, key: 'g3' },
+    { src: 'assets/screenshots/04-live-editor.webp', w: 1026, h: 672, key: 'g4' },
+    { src: 'assets/screenshots/05-cloud-bridge.webp', w: 1163, h: 691, key: 'g5' },
+    { src: 'assets/screenshots/06-server-backup.webp', w: 1144, h: 732, key: 'g6' },
+    { src: 'assets/screenshots/07-network-diagnostics.webp', w: 1065, h: 731, key: 'g7' },
+    { src: 'assets/screenshots/08-settings-themes.webp', w: 1243, h: 781, key: 'g8' },
+    { src: 'assets/screenshots/09-dns-antidpi.webp', w: 1246, h: 781, key: 'g9' },
+    { src: 'assets/screenshots/10-command-palette.webp', w: 687, h: 552, key: 'g10' }
+  ];
 
   var state = {
     lang: document.documentElement.lang === 'en' ? 'en' : 'ru',
@@ -339,12 +394,17 @@
     publishedAt: ''
   };
 
+  var lightboxState = {
+    index: 0,
+    lastTrigger: null
+  };
+
   function safeStorageGet(storage, key) {
     try { return storage.getItem(key); } catch (e) { return null; }
   }
 
   function safeStorageSet(storage, key, val) {
-    try { storage.setItem(key, val); } catch (e) { /* ignore private mode quota */ }
+    try { storage.setItem(key, val); } catch (e) { /* ignore private mode */ }
   }
 
   function getEffectiveTheme() {
@@ -352,6 +412,10 @@
     if (attr === 'dark' || attr === 'light') return attr;
     if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) return 'light';
     return 'dark';
+  }
+
+  function isFestiveActive() {
+    return document.documentElement.getAttribute('data-festive') !== 'off';
   }
 
   function syncThemeControls() {
@@ -364,11 +428,23 @@
       btn.setAttribute('title', theme === 'dark' ? dict['aria.theme.toLight'] : dict['aria.theme.toDark']);
     }
     var metas = document.querySelectorAll('meta[name="theme-color"]');
-    var color = theme === 'light' ? '#f3f3f3' : '#202020';
+    var color = theme === 'light' ? '#f3f4f6' : '#202020';
     for (var i = 0; i < metas.length; i++) {
       if (!metas[i].getAttribute('media')) {
         metas[i].setAttribute('content', color);
       }
+    }
+  }
+
+  function syncFestiveControl() {
+    var active = isFestiveActive();
+    var dict = I18N[state.lang] || I18N.ru;
+    var btn = document.getElementById('festive-toggle');
+    if (btn) {
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      var label = active ? dict['aria.festive.off'] : dict['aria.festive.on'];
+      btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
     }
   }
 
@@ -377,6 +453,13 @@
     document.documentElement.setAttribute('data-theme', theme);
     safeStorageSet(window.localStorage, 'zc_theme', theme);
     syncThemeControls();
+  }
+
+  function applyFestive(enabled) {
+    var val = enabled ? 'on' : 'off';
+    document.documentElement.setAttribute('data-festive', val);
+    safeStorageSet(window.localStorage, 'zc_festive', val);
+    syncFestiveControl();
   }
 
   function updateReleaseDateText() {
@@ -425,6 +508,7 @@
 
     updateReleaseDateText();
     syncThemeControls();
+    syncFestiveControl();
     var openDlg = document.getElementById('lightbox');
     if (openDlg && openDlg.open) renderLightboxSlide();
   }
@@ -473,7 +557,7 @@
       if (heroLink) heroLink.setAttribute('href', data.setup.url);
       var setupMeta = document.querySelector('[data-release-meta="setup"]');
       if (setupMeta && data.setup.sizeText) {
-        setupMeta.textContent = 'win-x64 · ' + data.setup.sizeText + ' · ReadyToRun';
+        setupMeta.textContent = 'Windows x64 · ' + data.setup.sizeText;
       }
       if (data.setup.name && FILENAME_REGEX.test(data.setup.name)) {
         state.setupFile = data.setup.name;
@@ -489,14 +573,14 @@
       if (portLink) portLink.setAttribute('href', data.portable.url);
       var portMeta = document.querySelector('[data-release-meta="portable"]');
       if (portMeta && data.portable.sizeText) {
-        portMeta.textContent = 'win-x64 · ' + data.portable.sizeText + ' · Zero Registry';
+        portMeta.textContent = 'Windows x64 · ' + data.portable.sizeText;
       }
     }
 
     if (data.msi && isSafeReleaseUrl(data.msi.url)) {
       var msiMeta = document.querySelector('[data-release-meta="msi"]');
       if (msiMeta && data.msi.sizeText) {
-        msiMeta.textContent = 'MSI ' + data.msi.sizeText + ' · GPO · 15 .zpkg · CLI';
+        msiMeta.textContent = 'MSI ' + data.msi.sizeText + ' · GPO · CLI';
       }
     }
 
@@ -704,30 +788,12 @@
           if (map[activeId]) map[activeId].classList.add('is-active');
         }
       }
-    }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+    }, { rootMargin: '-32% 0px -58% 0px', threshold: 0 });
 
     for (var t = 0; t < targets.length; t++) {
       observer.observe(targets[t]);
     }
   }
-
-    var GALLERY_SHOTS = [
-    { src: 'assets/screenshots/01-main-explorer.webp', w: 1585, h: 914, key: 'g1' },
-    { src: 'assets/screenshots/02-security-center.webp', w: 1207, h: 763, key: 'g2' },
-    { src: 'assets/screenshots/03-enterprise-plugins.webp', w: 1037, h: 701, key: 'g3' },
-    { src: 'assets/screenshots/04-live-editor.webp', w: 1026, h: 672, key: 'g4' },
-    { src: 'assets/screenshots/05-cloud-bridge.webp', w: 1163, h: 691, key: 'g5' },
-    { src: 'assets/screenshots/06-server-backup.webp', w: 1144, h: 732, key: 'g6' },
-    { src: 'assets/screenshots/07-network-diagnostics.webp', w: 1065, h: 731, key: 'g7' },
-    { src: 'assets/screenshots/08-settings-themes.webp', w: 1243, h: 781, key: 'g8' },
-    { src: 'assets/screenshots/09-dns-antidpi.webp', w: 1246, h: 781, key: 'g9' },
-    { src: 'assets/screenshots/10-command-palette.webp', w: 687, h: 552, key: 'g10' }
-  ];
-
-  var lightboxState = {
-    index: 0,
-    lastTrigger: null
-  };
 
   function renderLightboxSlide() {
     var dlg = document.getElementById('lightbox');
@@ -837,6 +903,13 @@
     if (langBtn) {
       langBtn.addEventListener('click', function () {
         applyLanguage(state.lang === 'ru' ? 'en' : 'ru');
+      });
+    }
+
+    var festiveBtn = document.getElementById('festive-toggle');
+    if (festiveBtn) {
+      festiveBtn.addEventListener('click', function () {
+        applyFestive(!isFestiveActive());
       });
     }
   }

@@ -9,7 +9,7 @@
   <meta name="description" content="Политика приватности сайта connect.zilore.app и приложения Zilore Connect: ноль телеметрии, ноль трекеров, локальное шифрование.">
   <link rel="canonical" href="https://connect.zilore.app/privacy.html">
   <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f3f3f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#202020">
   <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body data-page="privacy">
+  <div class="snow-layer" aria-hidden="true"><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span></div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
@@ -24,6 +25,9 @@
         <span>Zilore Connect</span>
       </a>
       <div class="header-actions">
+        <button id="festive-toggle" class="ctrl-btn ctrl-btn-festive" type="button" aria-label="Выключить новогоднее оформление" aria-pressed="true">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-snow"></use></svg>
+        </button>
         <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
         <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
           <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
@@ -31,6 +35,21 @@
         </button>
         <a class="btn btn-ghost btn-sm" href="index.html" data-i18n="nav.back">← На главную</a>
       </div>
+    </div>
+    <div class="garland-strip" aria-hidden="true">
+      <svg class="garland-svg" viewBox="0 0 1200 18" preserveAspectRatio="none">
+        <path class="garland-wire" d="M0,2 Q60,12 120,2 T240,2 T360,2 T480,2 T600,2 T720,2 T840,2 T960,2 T1080,2 T1200,2"/>
+        <circle class="bulb bulb-gold" cx="60" cy="8.5" r="3"/>
+        <circle class="bulb bulb-cyan" cx="180" cy="8.5" r="3"/>
+        <circle class="bulb bulb-emerald" cx="300" cy="8.5" r="3"/>
+        <circle class="bulb bulb-ruby" cx="420" cy="8.5" r="3"/>
+        <circle class="bulb bulb-gold" cx="540" cy="8.5" r="3"/>
+        <circle class="bulb bulb-cyan" cx="660" cy="8.5" r="3"/>
+        <circle class="bulb bulb-emerald" cx="780" cy="8.5" r="3"/>
+        <circle class="bulb bulb-ruby" cx="900" cy="8.5" r="3"/>
+        <circle class="bulb bulb-gold" cx="1020" cy="8.5" r="3"/>
+        <circle class="bulb bulb-cyan" cx="1140" cy="8.5" r="3"/>
+      </svg>
     </div>
   </header>
 
@@ -43,15 +62,15 @@
         <h2 data-i18n="privacy.h2.1">1. Сайт connect.zilore.app</h2>
         <ul>
           <li data-i18n="privacy.s1.1">Без трекеров и рекламы: на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.</li>
-          <li data-i18n="privacy.s1.2">Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема и язык хранятся только локально в вашем браузере.</li>
+          <li data-i18n="privacy.s1.2">Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема, язык и новогодний режим хранятся только локально в вашем браузере.</li>
           <li data-i18n="privacy.s1.3">Хостинг: статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS. Единственный опциональный сетевой запрос — получение номера последнего релиза из официального GitHub API.</li>
         </ul>
 
         <h2 data-i18n="privacy.h2.2">2. Приложение Zilore Connect</h2>
         <ul>
-          <li data-i18n="privacy.s2.1">Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены Windows DPAPI (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256-GCM).</li>
+          <li data-i18n="privacy.s2.1">Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены средствами Windows (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256).</li>
           <li data-i18n="privacy.s2.2">Ноль фоновой телеметрии: программа не собирает статистику использования, адреса ваших серверов или вводимые команды.</li>
-          <li data-i18n="privacy.s2.3">Сетевые запросы по желанию: проверка обновлений (OTA) обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.</li>
+          <li data-i18n="privacy.s2.3">Сетевые запросы по желанию: проверка обновлений обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.</li>
         </ul>
 
         <h2 data-i18n="privacy.h2.3">3. Сообщить об уязвимости</h2>

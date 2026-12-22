@@ -12,6 +12,10 @@
     } else if (navigator.language && navigator.language.toLowerCase().indexOf('ru') !== 0) {
       root.lang = 'en';
     }
+    var savedFestive = window.localStorage.getItem('zc_festive');
+    if (savedFestive === 'off' || savedFestive === 'on') {
+      root.setAttribute('data-festive', savedFestive);
+    }
   } catch (e) {
     // Storage unavailable (private mode / strict browser settings) — use defaults
   }
