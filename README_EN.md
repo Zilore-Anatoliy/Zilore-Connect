@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://connect.zilore.app">
-    <img src="assets/img/og-preview.png" alt="Zilore Connect — interface and capabilities preview" width="900">
+    <img src="assets/screenshots/01-main-explorer.webp" alt="Zilore Connect v1.0.0 — main window: dual-pane explorer and SFTP" width="960">
   </a>
 </p>
 
@@ -48,6 +48,66 @@ Managing Linux servers on Windows usually means juggling separate terminal, SFTP
 | **Linux Security Center** | Automated 100-point hardening audit, safe `Dry-Run` preview mode, 1-click remediation commands, and HTML / SARIF compliance reports. |
 | **Editor, Archiver & HashTab** | Multi-tab remote SFTP config editor, built-in archiver (ZIP64, AES-256, 7z, tar.zst), and single-pass checksum verification across 8 hash algorithms. |
 | **15 SDK v4.1 Plugins** | Sandboxed extensions for Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk, and `Zilore TeamVault`. |
+
+---
+
+## Interface Screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="assets/screenshots/02-security-center.webp"><img src="assets/screenshots/02-security-center.webp" alt="Linux Security & Audit Center"></a><br>
+      <sub><strong>Linux Security Center:</strong> 20 modules, Dry-Run preview, full-width search &amp; audit</sub>
+    </td>
+    <td width="50%">
+      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 SDK v4.1 Plugins"></a><br>
+      <sub><strong>Enterprise Hub:</strong> 15 signed SDK v4.1 plugins running in Low-IL sandbox</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="assets/screenshots/06-server-backup.webp"><img src="assets/screenshots/06-server-backup.webp" alt="Server Backup & Restore Center"></a><br>
+      <sub><strong>Server Backup Center:</strong> Web Stack, Docker, Restic/Borg &amp; GFS 3-2-1 retention</sub>
+    </td>
+    <td width="50%">
+      <a href="assets/screenshots/08-settings-themes.webp"><img src="assets/screenshots/08-settings-themes.webp" alt="Settings & 4 Windows 11 Fluent 2 Themes"></a><br>
+      <sub><strong>Settings Center:</strong> 4 themes (Auto OS, Light, Dark, OLED) &amp; Fluent 2 typography</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Show 5 more screenshots (Editor, Cloud Bridge, DNS/Anti-DPI, Diagnostics, Ctrl+K)</strong></summary>
+  <br>
+  <table>
+    <tr>
+      <td width="50%">
+        <a href="assets/screenshots/04-live-editor.webp"><img src="assets/screenshots/04-live-editor.webp" alt="Built-in Multi-Tab Editor"></a><br>
+        <sub><strong>Live Editor:</strong> multi-tab editing, .bak safety backups &amp; always-on-top pin</sub>
+      </td>
+      <td width="50%">
+        <a href="assets/screenshots/05-cloud-bridge.webp"><img src="assets/screenshots/05-cloud-bridge.webp" alt="Cloud Storage & Server Bridge"></a><br>
+        <sub><strong>Cloud Bridge:</strong> S3/MinIO, Nextcloud, Google Drive, Yandex Disk &amp; WebDAV</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <a href="assets/screenshots/07-network-diagnostics.webp"><img src="assets/screenshots/07-network-diagnostics.webp" alt="DNS & Network Diagnostics"></a><br>
+        <sub><strong>Network Diagnostics:</strong> DoH, SPF/DKIM/DMARC, TCP ports, Traceroute, MTR &amp; iPerf3</sub>
+      </td>
+      <td width="50%">
+        <a href="assets/screenshots/09-dns-antidpi.webp"><img src="assets/screenshots/09-dns-antidpi.webp" alt="Encrypted DNS & Anti-DPI"></a><br>
+        <sub><strong>Encrypted DNS &amp; Anti-DPI:</strong> DoH/DoT/DoQ, TLS 1.3 &amp; SSH-over-TLS (443)</sub>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="assets/screenshots/10-command-palette.webp"><img src="assets/screenshots/10-command-palette.webp" alt="Command Palette Ctrl+K" width="540"></a><br>
+        <sub><strong>Command Palette (Ctrl+K):</strong> instant keyboard search across servers, snippets &amp; tools</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 

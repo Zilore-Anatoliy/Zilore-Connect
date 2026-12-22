@@ -36,17 +36,39 @@
       'hero.fact2': 'Ноль телеметрии',
       'hero.fact3': 'Русский и английский интерфейс',
 
-      'tab.terminal': 'Терминал + SFTP',
-      'tab.monitor': 'Монитор',
+      'tab.terminal': 'Проводник и SFTP',
       'tab.security': 'Безопасность',
       'tab.editor': 'Редактор',
-
-      'mock.net': 'Сеть · PING 28 ms (ICMP)',
-      'mock.disk': 'Диск (/) · Uptime 42d 11h',
-      'mock.audit.sub': 'Аудит безопасности Linux (CIS + Плагины)',
-      'mock.audit.k8s': '[PASS 5/5] [Plugin] Kubernetes CIS: не установлен (риск отсутствует)',
-      'mock.audit.nginx': '[WARN 3/5] Nginx: рекомендуется включить server_tokens off (1-клик fix)',
-      'mock.ed.path': '/etc/nginx/conf.d/security.conf · UTF-8 · LF · Сохранение по SFTP',
+      'nav.screenshots': 'Скриншоты',
+      'hero.status': 'Нативный интерфейс · 10 живых скриншотов',
+      'tab.plugins': 'Плагины SDK v4.1',
+      'gal.kicker': 'Живой интерфейс',
+      'gal.title': 'Скриншоты реальной программы v1.0.0',
+      'gal.desc': 'Нажмите на любой экран, чтобы открыть его в полном разрешении. Поддерживаются стрелки клавиатуры и пульт Smart TV.',
+      'gal.zoom': 'Увеличить',
+      'g1.title': 'Двухпанельный проводник и SFTP',
+      'g1.desc': 'Локальный диск Windows и удалённый SFTP-сервер в одном окне с адресной строкой Ctrl+L и телеметрией.',
+      'g2.title': 'Центр безопасности и аудита Linux',
+      'g2.desc': '20 модулей, 100-балльный индекс безопасности, полноширинный поиск, предпросмотр Dry-Run и исправления в 1 клик.',
+      'g3.title': 'Enterprise Hub: 15 модулей SDK v4.1',
+      'g3.desc': 'Изолированный запуск плагинов в отдельном процессе (Out-of-Process Low-IL) с квотами RAM/CPU и проверкой подписи.',
+      'g4.title': 'Встроенный текстовый редактор',
+      'g4.desc': 'Многовкладочный редактор конфигов с бэкапом .bak, подсветкой синтаксиса, кодировками и закреплением поверх окон.',
+      'g5.title': 'Облачный мост (Cloud ⇄ Server Bridge)',
+      'g5.desc': 'Прямая передача данных между S3 / MinIO, Nextcloud, Google Drive, Яндекс Диском, WebDAV и сервером без диска.',
+      'g6.title': 'Центр резервного копирования серверов',
+      'g6.desc': 'Снимки Linux VPS/VDS (Web Stack, базы данных, Docker) в tar.zst с расписанием, Restic/Borg и схемой GFS 3-2-1.',
+      'g7.title': 'DNS (DoH) и сетевая диагностика',
+      'g7.desc': 'Проверка DNS, SPF/DKIM/DMARC, открытых портов TCP, Traceroute, MTR, замеры скорости iPerf3 и инспектор сокетов.',
+      'g8.title': 'Настройки и 4 темы Windows 11 Fluent 2',
+      'g8.desc': 'Авто ОС, Светлая, Тёмная и OLED-темы, масштаб UI 90–125%, живой предпросмотр шрифтов и гибкая настройка модулей.',
+      'g9.title': 'Шифрованный DNS (DoH/DoT/DoQ) и Anti-DPI',
+      'g9.desc': 'Защищённый резолвинг DoH/DoT/DoQ, политика TLS 1.3, фрагментация ClientHello и туннелирование SSH-over-TLS (443).',
+      'g10.title': 'Командная палитра (Ctrl+K)',
+      'g10.desc': 'Мгновенный поиск по серверам, сниппетам и 72 встроенным инструментам прямо с клавиатуры без лишних кликов.',
+      'aria.lb.prev': 'Предыдущий скриншот',
+      'aria.lb.next': 'Следующий скриншот',
+      'aria.lb.close': 'Закрыть просмотр',
 
       'features.kicker': 'Что внутри',
       'features.title': 'Всё нужное для серверов — без перегруза и лишних окон',
@@ -174,17 +196,39 @@
       'hero.fact2': 'Zero telemetry',
       'hero.fact3': 'English & Russian UI',
 
-      'tab.terminal': 'Terminal + SFTP',
-      'tab.monitor': 'Monitor',
+      'tab.terminal': 'Explorer & SFTP',
       'tab.security': 'Security',
       'tab.editor': 'Editor',
-
-      'mock.net': 'Network · PING 28 ms (ICMP)',
-      'mock.disk': 'Disk (/) · Uptime 42d 11h',
-      'mock.audit.sub': 'Linux Security Audit (CIS + Plugins)',
-      'mock.audit.k8s': '[PASS 5/5] [Plugin] Kubernetes CIS: not installed (no exposure)',
-      'mock.audit.nginx': '[WARN 3/5] Nginx: enable server_tokens off (1-click auto-fix)',
-      'mock.ed.path': '/etc/nginx/conf.d/security.conf · UTF-8 · LF · Live SFTP Save',
+      'nav.screenshots': 'Screenshots',
+      'hero.status': 'Native UI · 10 live screenshots',
+      'tab.plugins': 'SDK v4.1 Plugins',
+      'gal.kicker': 'Live interface',
+      'gal.title': 'Real Screenshots of v1.0.0',
+      'gal.desc': 'Click any screenshot to inspect it at full resolution. Supports keyboard arrow keys and Smart TV D-pad.',
+      'gal.zoom': 'Zoom',
+      'g1.title': 'Dual-Pane Explorer & SFTP',
+      'g1.desc': 'Local Windows drive and remote SFTP server side by side with unified Ctrl+L address bar and telemetry.',
+      'g2.title': 'Linux Security & Audit Center',
+      'g2.desc': '20 modules, 100-point security score, full-width search, safe Dry-Run preview, and 1-click remediation.',
+      'g3.title': 'Enterprise Hub: 15 SDK v4.1 Plugins',
+      'g3.desc': 'Out-of-process Low-IL plugin isolation with RAM/CPU quotas, DPAPI v2 hardware entropy, and signature verification.',
+      'g4.title': 'Built-in Multi-Tab Editor',
+      'g4.desc': 'Multi-tab config editor with .bak backups, syntax highlighting, encoding controls, and always-on-top pinning.',
+      'g5.title': 'Cloud Storage & Server Bridge',
+      'g5.desc': 'Direct Zero-Disk transfers between S3/MinIO, Nextcloud, Google Drive, Yandex Disk, WebDAV, and SSH servers.',
+      'g6.title': 'Server Backup & Restore Center',
+      'g6.desc': 'Linux VPS/VDS snapshots (Web Stack, DBs, Docker) in tar.zst with schedules, Restic/Borg engines, and GFS 3-2-1.',
+      'g7.title': 'DNS (DoH) & Network Diagnostics',
+      'g7.desc': 'DNS/DoH inspector, SPF/DKIM/DMARC checks, TCP ports, Traceroute, MTR, iPerf3 throughput, and socket inspector.',
+      'g8.title': 'Settings & 4 Windows 11 Fluent 2 Themes',
+      'g8.desc': 'Auto OS, Light, Dark, and OLED themes, 90–125% UI scale, live font preview, and modular configuration.',
+      'g9.title': 'Encrypted DNS (DoH/DoT/DoQ) & Anti-DPI',
+      'g9.desc': 'Encrypted DoH/DoT/DoQ resolution, TLS 1.3 policy, ClientHello fragmentation, and SSH-over-TLS (443) tunneling.',
+      'g10.title': 'Command Palette (Ctrl+K)',
+      'g10.desc': 'Instant keyboard search across servers, snippets, and 72 built-in DevOps tools without touching the mouse.',
+      'aria.lb.prev': 'Previous screenshot',
+      'aria.lb.next': 'Next screenshot',
+      'aria.lb.close': 'Close viewer',
 
       'features.kicker': 'What is inside',
       'features.title': 'Everything for your servers — without clutter',
@@ -381,6 +425,8 @@
 
     updateReleaseDateText();
     syncThemeControls();
+    var openDlg = document.getElementById('lightbox');
+    if (openDlg && openDlg.open) renderLightboxSlide();
   }
 
   function isSafeReleaseUrl(url) {
@@ -665,6 +711,120 @@
     }
   }
 
+    var GALLERY_SHOTS = [
+    { src: 'assets/screenshots/01-main-explorer.webp', w: 1585, h: 914, key: 'g1' },
+    { src: 'assets/screenshots/02-security-center.webp', w: 1207, h: 763, key: 'g2' },
+    { src: 'assets/screenshots/03-enterprise-plugins.webp', w: 1037, h: 701, key: 'g3' },
+    { src: 'assets/screenshots/04-live-editor.webp', w: 1026, h: 672, key: 'g4' },
+    { src: 'assets/screenshots/05-cloud-bridge.webp', w: 1163, h: 691, key: 'g5' },
+    { src: 'assets/screenshots/06-server-backup.webp', w: 1144, h: 732, key: 'g6' },
+    { src: 'assets/screenshots/07-network-diagnostics.webp', w: 1065, h: 731, key: 'g7' },
+    { src: 'assets/screenshots/08-settings-themes.webp', w: 1243, h: 781, key: 'g8' },
+    { src: 'assets/screenshots/09-dns-antidpi.webp', w: 1246, h: 781, key: 'g9' },
+    { src: 'assets/screenshots/10-command-palette.webp', w: 687, h: 552, key: 'g10' }
+  ];
+
+  var lightboxState = {
+    index: 0,
+    lastTrigger: null
+  };
+
+  function renderLightboxSlide() {
+    var dlg = document.getElementById('lightbox');
+    if (!dlg) return;
+    var item = GALLERY_SHOTS[lightboxState.index];
+    if (!item) return;
+    var dict = I18N[state.lang] || I18N.ru;
+    var title = dict[item.key + '.title'] || 'Zilore Connect';
+    var desc = dict[item.key + '.desc'] || '';
+
+    var img = document.getElementById('lightbox-img');
+    var titleEl = document.getElementById('lightbox-title');
+    var descEl = document.getElementById('lightbox-desc');
+    var cntEl = document.getElementById('lightbox-counter');
+    if (img) {
+      img.setAttribute('src', item.src);
+      img.setAttribute('width', String(item.w));
+      img.setAttribute('height', String(item.h));
+      img.setAttribute('alt', title);
+    }
+    if (titleEl) titleEl.textContent = title;
+    if (descEl) descEl.textContent = desc;
+    if (cntEl) cntEl.textContent = (lightboxState.index + 1) + ' / ' + GALLERY_SHOTS.length;
+
+    var prevBtn = document.getElementById('lightbox-prev');
+    var nextBtn = document.getElementById('lightbox-next');
+    var closeBtn = document.getElementById('lightbox-close');
+    if (prevBtn) prevBtn.setAttribute('aria-label', dict['aria.lb.prev']);
+    if (nextBtn) nextBtn.setAttribute('aria-label', dict['aria.lb.next']);
+    if (closeBtn) closeBtn.setAttribute('aria-label', dict['aria.lb.close']);
+  }
+
+  function initLightbox() {
+    var dlg = document.getElementById('lightbox');
+    if (!dlg) return;
+    var triggers = document.querySelectorAll('[data-lightbox-index]');
+    if (!triggers.length) return;
+
+    function openAt(idx, triggerEl) {
+      var safeIdx = ((idx % GALLERY_SHOTS.length) + GALLERY_SHOTS.length) % GALLERY_SHOTS.length;
+      lightboxState.index = safeIdx;
+      lightboxState.lastTrigger = triggerEl || null;
+      renderLightboxSlide();
+      if (typeof dlg.showModal === 'function') {
+        if (!dlg.open) dlg.showModal();
+      } else {
+        dlg.setAttribute('open', '');
+      }
+      var closeBtn = document.getElementById('lightbox-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      if (typeof dlg.close === 'function' && dlg.open) {
+        dlg.close();
+      } else {
+        dlg.removeAttribute('open');
+      }
+    }
+
+    function step(delta) {
+      lightboxState.index = (lightboxState.index + delta + GALLERY_SHOTS.length) % GALLERY_SHOTS.length;
+      renderLightboxSlide();
+    }
+
+    for (var i = 0; i < triggers.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          var rawIdx = parseInt(btn.getAttribute('data-lightbox-index') || '0', 10);
+          openAt(isNaN(rawIdx) ? 0 : rawIdx, btn);
+        });
+      })(triggers[i]);
+    }
+
+    var prevBtn = document.getElementById('lightbox-prev');
+    var nextBtn = document.getElementById('lightbox-next');
+    var closeBtn = document.getElementById('lightbox-close');
+    if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
+    if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+
+    dlg.addEventListener('click', function (ev) {
+      if (ev.target === dlg) closeLightbox();
+    });
+
+    dlg.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); step(-1); }
+      else if (ev.key === 'ArrowRight') { ev.preventDefault(); step(1); }
+    });
+
+    dlg.addEventListener('close', function () {
+      if (lightboxState.lastTrigger && typeof lightboxState.lastTrigger.focus === 'function') {
+        lightboxState.lastTrigger.focus();
+      }
+    });
+  }
+
   function initControls() {
     var themeBtn = document.getElementById('theme-toggle');
     if (themeBtn) {
@@ -687,6 +847,7 @@
     initCopyButtons();
     initShowcaseAccessibility();
     initScrollSpy();
+    initLightbox();
     loadLatestRelease();
   });
 })();

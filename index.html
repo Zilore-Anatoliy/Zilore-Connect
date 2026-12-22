@@ -52,6 +52,7 @@
 
       <nav class="main-nav" aria-label="Основная навигация">
         <a class="nav-link" href="#features" data-i18n="nav.features">Возможности</a>
+        <a class="nav-link" href="#screenshots" data-i18n="nav.screenshots">Скриншоты</a>
         <a class="nav-link" href="#security" data-i18n="nav.security">Безопасность</a>
         <a class="nav-link" href="#download" data-i18n="nav.download">Скачать</a>
         <a class="nav-link" href="#faq" data-i18n="nav.faq">Вопросы</a>
@@ -115,33 +116,33 @@
           </ul>
         </div>
 
-        <!-- Pure-CSS interactive preview (works even with JS disabled) -->
-        <div class="showcase-shell" role="region" aria-label="Интерактивный предпросмотр интерфейса Zilore Connect">
+        <!-- Live Interactive App Preview with Real Screenshots -->
+        <div class="showcase-shell" role="region" aria-label="Живой предпросмотр интерфейса Zilore Connect">
           <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-terminal" checked>
-          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-monitor">
           <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-security">
+          <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-monitor">
           <input class="showcase-radio" type="radio" name="showcase-tab" id="tab-editor">
 
           <div class="window-chrome">
             <span class="window-title">
               <img src="assets/icons/icon-32.png" width="16" height="16" alt="">
-              <span>Zilore Connect v1.0.0 — root@prod-eu-01.zilore.app</span>
+              <span>Zilore Connect v1.0.0 — Windows 11 Fluent</span>
             </span>
             <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
           </div>
 
           <div class="showcase-tabs" role="tablist" aria-label="Разделы программы">
             <label class="showcase-tab" for="tab-terminal" role="tab">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-terminal"></use></svg>
-              <span data-i18n="tab.terminal">Терминал + SFTP</span>
-            </label>
-            <label class="showcase-tab" for="tab-monitor" role="tab">
-              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-monitor"></use></svg>
-              <span data-i18n="tab.monitor">Монитор</span>
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-folder"></use></svg>
+              <span data-i18n="tab.terminal">Проводник и SFTP</span>
             </label>
             <label class="showcase-tab" for="tab-security" role="tab">
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"></use></svg>
               <span data-i18n="tab.security">Безопасность</span>
+            </label>
+            <label class="showcase-tab" for="tab-monitor" role="tab">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-cloud"></use></svg>
+              <span data-i18n="tab.plugins">Плагины SDK v4.1</span>
             </label>
             <label class="showcase-tab" for="tab-editor" role="tab">
               <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-code"></use></svg>
@@ -149,94 +150,50 @@
             </label>
           </div>
 
-          <div class="showcase-panels">
-            <!-- Panel 1: Terminal + Dual SFTP -->
+          <div class="showcase-panels showcase-panels-media">
             <div class="showcase-panel panel-terminal">
-              <div class="mock-split">
-                <div class="mock-pane">
-                  <div class="mock-path">C:\Deploy
-elease-v1.0</div>
-                  <div class="mock-row"><span>docker-compose.yml</span><span>4.2 KB</span></div>
-                  <div class="mock-row"><span>nginx.prod.conf</span><span>2.8 KB</span></div>
-                  <div class="mock-row"><span>backup-2026.tar.zst</span><span>148 MB</span></div>
-                </div>
-                <div class="mock-pane">
-                  <div class="mock-path">/etc/nginx/sites-enabled</div>
-                  <div class="mock-row"><span>connect.zilore.app</span><span>3.1 KB</span></div>
-                  <div class="mock-row"><span>tls-params.conf</span><span>1.4 KB</span></div>
-                  <div class="mock-row"><span>upstream-api.conf</span><span>980 B</span></div>
-                </div>
-              </div>
-              <div class="mock-term">
-                <div><span class="t-prompt">root@prod-eu-01</span>:<span class="t-path">/etc/nginx</span># nginx -t &amp;&amp; systemctl reload nginx</div>
-                <div class="t-ok">nginx: configuration file /etc/nginx/nginx.conf test is successful</div>
-                <div class="t-dim">KEX: mlkem768x25519-sha256 (Post-Quantum Hybrid) · aes256-gcm@openssh.com</div>
-                <div><span class="t-prompt">root@prod-eu-01</span>:<span class="t-path">/etc/nginx</span># _</div>
-              </div>
+              <button class="shot-trigger" type="button" data-lightbox-index="0" aria-label="Двухпанельный проводник и SFTP">
+                <img src="assets/screenshots/01-main-explorer.webp" width="1585" height="914" alt="Zilore Connect — двухпанельный проводник Windows и SFTP" fetchpriority="high" decoding="async">
+                <span class="shot-zoom-badge">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                  <span data-i18n="gal.zoom">Увеличить</span>
+                </span>
+              </button>
             </div>
 
-            <!-- Panel 2: Server Monitor -->
-            <div class="showcase-panel panel-monitor">
-              <div class="mock-kpis">
-                <div class="mock-kpi">
-                  <div class="mock-kpi-label">CPU · Load Avg 0.24 / 0.19 / 0.15</div>
-                  <div class="mock-kpi-val">22.4%</div>
-                  <div class="mock-bar"><div class="mock-bar-fill fill-cpu"></div></div>
-                </div>
-                <div class="mock-kpi">
-                  <div class="mock-kpi-label">RAM · Swap 0 MB</div>
-                  <div class="mock-kpi-val">3 280 / 8 192 MB</div>
-                  <div class="mock-bar"><div class="mock-bar-fill fill-ram"></div></div>
-                </div>
-                <div class="mock-kpi">
-                  <div class="mock-kpi-label" data-i18n="mock.net">Сеть · PING 28 ms (ICMP)</div>
-                  <div class="mock-kpi-val">↓ 4.2 MB/s ↑ 1.8 MB/s</div>
-                  <div class="mock-bar"><div class="mock-bar-fill fill-net"></div></div>
-                </div>
-                <div class="mock-kpi">
-                  <div class="mock-kpi-label" data-i18n="mock.disk">Диск (/) · Uptime 42d 11h</div>
-                  <div class="mock-kpi-val">36.8 / 80 GB (46%)</div>
-                  <div class="mock-bar"><div class="mock-bar-fill fill-disk"></div></div>
-                </div>
-              </div>
-              <div class="mock-term">
-                <div class="t-ok">● systemd: nginx.service (active) · ssh.service (active) · docker.service (active)</div>
-                <div class="t-dim">UFW: default deny incoming · 22/tcp, 443/tcp ALLOW · Cron: 4 active timers</div>
-              </div>
-            </div>
-
-            <!-- Panel 3: Security Center -->
             <div class="showcase-panel panel-security">
-              <div class="mock-audit-head">
-                <div>
-                  <div class="mock-kpi-label" data-i18n="mock.audit.sub">Аудит безопасности Linux (CIS + Плагины)</div>
-                  <div><strong>prod-eu-01.zilore.app</strong> · Ubuntu 24.04 LTS</div>
-                </div>
-                <div class="audit-score">95 / 100</div>
-              </div>
-              <div class="mock-term">
-                <div class="t-ok">[PASS 5/5] SSH Hardening: PasswordAuthentication no, Root key-only</div>
-                <div class="t-ok">[PASS 5/5] Firewall &amp; IDS: UFW active, Fail2Ban protecting sshd</div>
-                <div class="t-ok" data-i18n="mock.audit.k8s">[PASS 5/5] [Plugin] Kubernetes CIS: не установлен (риск отсутствует)</div>
-                <div class="t-warn" data-i18n="mock.audit.nginx">[WARN 3/5] Nginx: рекомендуется включить server_tokens off (1-клик fix)</div>
-              </div>
+              <button class="shot-trigger" type="button" data-lightbox-index="1" aria-label="Центр безопасности и аудита Linux">
+                <img src="assets/screenshots/02-security-center.webp" width="1207" height="763" alt="Zilore Connect — центр безопасности и аудита Linux" loading="lazy" decoding="async">
+                <span class="shot-zoom-badge">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                  <span data-i18n="gal.zoom">Увеличить</span>
+                </span>
+              </button>
             </div>
 
-            <!-- Panel 4: Live Editor & Archiver -->
+            <div class="showcase-panel panel-monitor">
+              <button class="shot-trigger" type="button" data-lightbox-index="2" aria-label="Enterprise Hub: 15 модулей SDK v4.1">
+                <img src="assets/screenshots/03-enterprise-plugins.webp" width="1037" height="701" alt="Zilore Connect — Enterprise Hub и 15 модулей SDK v4.1" loading="lazy" decoding="async">
+                <span class="shot-zoom-badge">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                  <span data-i18n="gal.zoom">Увеличить</span>
+                </span>
+              </button>
+            </div>
+
             <div class="showcase-panel panel-editor">
-              <div class="mock-term">
-                <div class="mock-path" data-i18n="mock.ed.path">/etc/nginx/conf.d/security.conf · UTF-8 · LF · Сохранение по SFTP</div>
-                <div class="mock-code-line"><span class="code-ln">1</span><span><span class="code-com"># TLS 1.3 &amp; Strict Headers</span></span></div>
-                <div class="mock-code-line"><span class="code-ln">2</span><span><span class="code-kw">server_tokens</span> <span class="code-val">off</span>;</span></div>
-                <div class="mock-code-line"><span class="code-ln">3</span><span><span class="code-kw">ssl_protocols</span> <span class="code-val">TLSv1.3</span>;</span></div>
-                <div class="mock-code-line"><span class="code-ln">4</span><span><span class="code-kw">add_header</span> X-Content-Type-Options <span class="code-val">"nosniff"</span> always;</span></div>
-                <div class="mock-code-line"><span class="code-ln">5</span><span><span class="code-kw">add_header</span> Strict-Transport-Security <span class="code-val">"max-age=63072000"</span>;</span></div>
-              </div>
+              <button class="shot-trigger" type="button" data-lightbox-index="3" aria-label="Встроенный текстовый редактор">
+                <img src="assets/screenshots/04-live-editor.webp" width="1026" height="672" alt="Zilore Connect — встроенный текстовый редактор" loading="lazy" decoding="async">
+                <span class="shot-zoom-badge">
+                  <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                  <span data-i18n="gal.zoom">Увеличить</span>
+                </span>
+              </button>
             </div>
           </div>
 
           <div class="showcase-statusbar">
-            <span>PING 28 ms · CPU 22% · RAM 3.2/8 GB</span>
+            <span data-i18n="hero.status">Нативный интерфейс · 10 живых скриншотов</span>
             <span class="status-pills">
               <span class="pill-pqc">PQC</span>
               <span>SDK v4.1 · 15/15</span>
@@ -346,8 +303,154 @@ elease-v1.0</div>
       </div>
     </section>
 
+    <!-- ==================== LIVE SCREENSHOTS GALLERY ==================== -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gal.kicker">Живой интерфейс</span>
+          <h2 class="section-title" data-i18n="gal.title">Скриншоты реальной программы v1.0.0</h2>
+          <p class="section-desc" data-i18n="gal.desc">
+            Нажмите на любой экран, чтобы открыть его в полном разрешении. Поддерживаются стрелки клавиатуры и пульт Smart TV.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="0" aria-label="Двухпанельный проводник и SFTP">
+              <img src="assets/screenshots/01-main-explorer.webp" width="1585" height="914" alt="Двухпанельный проводник и SFTP" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g1.title">Двухпанельный проводник и SFTP</h3>
+              <p data-i18n="g1.desc">Локальный диск Windows и удалённый SFTP-сервер в одном окне с адресной строкой Ctrl+L и телеметрией.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="1" aria-label="Центр безопасности и аудита Linux">
+              <img src="assets/screenshots/02-security-center.webp" width="1207" height="763" alt="Центр безопасности и аудита Linux" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g2.title">Центр безопасности и аудита Linux</h3>
+              <p data-i18n="g2.desc">20 модулей, 100-балльный индекс безопасности, полноширинный поиск, предпросмотр Dry-Run и исправления в 1 клик.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="2" aria-label="Enterprise Hub: 15 модулей SDK v4.1">
+              <img src="assets/screenshots/03-enterprise-plugins.webp" width="1037" height="701" alt="Enterprise Hub: 15 модулей SDK v4.1" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g3.title">Enterprise Hub: 15 модулей SDK v4.1</h3>
+              <p data-i18n="g3.desc">Изолированный запуск плагинов в отдельном процессе (Out-of-Process Low-IL) с квотами RAM/CPU и проверкой подписи.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="3" aria-label="Встроенный текстовый редактор">
+              <img src="assets/screenshots/04-live-editor.webp" width="1026" height="672" alt="Встроенный текстовый редактор" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g4.title">Встроенный текстовый редактор</h3>
+              <p data-i18n="g4.desc">Многовкладочный редактор конфигов с бэкапом .bak, подсветкой синтаксиса, кодировками и закреплением поверх окон.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="4" aria-label="Облачный мост (Cloud ⇄ Server Bridge)">
+              <img src="assets/screenshots/05-cloud-bridge.webp" width="1163" height="691" alt="Облачный мост (Cloud ⇄ Server Bridge)" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g5.title">Облачный мост (Cloud ⇄ Server Bridge)</h3>
+              <p data-i18n="g5.desc">Прямая передача данных между S3 / MinIO, Nextcloud, Google Drive, Яндекс Диском, WebDAV и сервером без диска.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="5" aria-label="Центр резервного копирования серверов">
+              <img src="assets/screenshots/06-server-backup.webp" width="1144" height="732" alt="Центр резервного копирования серверов" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g6.title">Центр резервного копирования серверов</h3>
+              <p data-i18n="g6.desc">Снимки Linux VPS/VDS (Web Stack, базы данных, Docker) в tar.zst с расписанием, Restic/Borg и схемой GFS 3-2-1.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="6" aria-label="DNS (DoH) и сетевая диагностика">
+              <img src="assets/screenshots/07-network-diagnostics.webp" width="1065" height="731" alt="DNS (DoH) и сетевая диагностика" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g7.title">DNS (DoH) и сетевая диагностика</h3>
+              <p data-i18n="g7.desc">Проверка DNS, SPF/DKIM/DMARC, открытых портов TCP, Traceroute, MTR, замеры скорости iPerf3 и инспектор сокетов.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="7" aria-label="Настройки и 4 темы Windows 11 Fluent 2">
+              <img src="assets/screenshots/08-settings-themes.webp" width="1243" height="781" alt="Настройки и 4 темы Windows 11 Fluent 2" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g8.title">Настройки и 4 темы Windows 11 Fluent 2</h3>
+              <p data-i18n="g8.desc">Авто ОС, Светлая, Тёмная и OLED-темы, масштаб UI 90–125%, живой предпросмотр шрифтов и гибкая настройка модулей.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <button class="shot-trigger" type="button" data-lightbox-index="8" aria-label="Шифрованный DNS (DoH/DoT/DoQ) и Anti-DPI">
+              <img src="assets/screenshots/09-dns-antidpi.webp" width="1246" height="781" alt="Шифрованный DNS (DoH/DoT/DoQ) и Anti-DPI" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g9.title">Шифрованный DNS (DoH/DoT/DoQ) и Anti-DPI</h3>
+              <p data-i18n="g9.desc">Защищённый резолвинг DoH/DoT/DoQ, политика TLS 1.3, фрагментация ClientHello и туннелирование SSH-over-TLS (443).</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card-compact">
+            <button class="shot-trigger" type="button" data-lightbox-index="9" aria-label="Командная палитра (Ctrl+K)">
+              <img src="assets/screenshots/10-command-palette.webp" width="687" height="552" alt="Командная палитра (Ctrl+K)" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">
+                <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-zoom"></use></svg>
+                <span data-i18n="gal.zoom">Увеличить</span>
+              </span>
+            </button>
+            <figcaption class="gallery-meta">
+              <h3 data-i18n="g10.title">Командная палитра (Ctrl+K)</h3>
+              <p data-i18n="g10.desc">Мгновенный поиск по серверам, сниппетам и 72 встроенным инструментам прямо с клавиатуры без лишних кликов.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== SECURITY ==================== -->
-    <section id="security" class="section">
+    <section id="security" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker" data-i18n="sec.kicker">Безопасность без компромиссов</span>
@@ -402,7 +505,7 @@ elease-v1.0</div>
     </section>
 
     <!-- ==================== DOWNLOAD ==================== -->
-    <section id="download" class="section section-alt">
+    <section id="download" class="section">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker" data-i18n="dl.kicker">Загрузка и проверка</span>
@@ -475,7 +578,7 @@ elease-v1.0</div>
     </section>
 
     <!-- ==================== FAQ ==================== -->
-    <section id="faq" class="section">
+    <section id="faq" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker" data-i18n="faq.kicker">Частые вопросы</span>
@@ -564,6 +667,34 @@ elease-v1.0</div>
       </nav>
     </div>
   </footer>
+
+  <!-- Accessible Native Lightbox Dialog -->
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-head">
+        <div class="lightbox-heading">
+          <h3 id="lightbox-title">Zilore Connect</h3>
+          <p id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <span id="lightbox-counter" class="lightbox-counter">1 / 10</span>
+          <button id="lightbox-prev" class="lb-btn" type="button" aria-label="Предыдущий скриншот">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-prev"></use></svg>
+          </button>
+          <button id="lightbox-next" class="lb-btn" type="button" aria-label="Следующий скриншот">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-next"></use></svg>
+          </button>
+          <button id="lightbox-close" class="lb-btn" type="button" aria-label="Закрыть просмотр">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="assets/icons/sprite.svg#i-close"></use></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="assets/screenshots/01-main-explorer.webp" width="1585" height="914" alt="">
+      </div>
+    </div>
+  </dialog>
+
   <script src="assets/js/app.js" defer></script>
 </body>
 </html>

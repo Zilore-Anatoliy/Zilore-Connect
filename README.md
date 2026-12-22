@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://connect.zilore.app">
-    <img src="assets/img/og-preview.png" alt="Zilore Connect — превью интерфейса и возможностей" width="900">
+    <img src="assets/screenshots/01-main-explorer.webp" alt="Zilore Connect v1.0.0 — главное окно: двухпанельный проводник и SFTP" width="960">
   </a>
 </p>
 
@@ -48,6 +48,66 @@
 | **Центр безопасности Linux** | Аудит конфигурации по 100-балльной шкале, предпросмотр команд (`Dry-Run`), исправления в 1 клик, отчёты HTML и SARIF. |
 | **Редактор, архиватор, HashTab** | Многовкладочный редактор конфигов прямо по SFTP, архиватор (ZIP64, AES-256, 7z, tar.zst) и проверка хешей по 8 алгоритмам за один проход. |
 | **15 плагинов SDK v4.1** | Изолированные модули для Proxmox, Kubernetes, Hetzner, Selectel, Timeweb, CLO, MikroTik, Keenetic, Hyper-V, vSphere, Citrix, AWS SSM, Azure Bastion, CyberArk и `Zilore TeamVault`. |
+
+---
+
+## Скриншоты интерфейса
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="assets/screenshots/02-security-center.webp"><img src="assets/screenshots/02-security-center.webp" alt="Центр безопасности и аудита Linux"></a><br>
+      <sub><strong>Центр безопасности Linux:</strong> 20 модулей, Dry-Run, поиск и аудит</sub>
+    </td>
+    <td width="50%">
+      <a href="assets/screenshots/03-enterprise-plugins.webp"><img src="assets/screenshots/03-enterprise-plugins.webp" alt="Enterprise Hub — 15 модулей SDK v4.1"></a><br>
+      <sub><strong>Enterprise Hub:</strong> 15 подписанных плагинов SDK v4.1 в песочнице Low-IL</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="assets/screenshots/06-server-backup.webp"><img src="assets/screenshots/06-server-backup.webp" alt="Центр резервного копирования серверов"></a><br>
+      <sub><strong>Резервное копирование серверов:</strong> Web Stack, Docker, Restic/Borg, GFS 3-2-1</sub>
+    </td>
+    <td width="50%">
+      <a href="assets/screenshots/08-settings-themes.webp"><img src="assets/screenshots/08-settings-themes.webp" alt="Настройки и 4 темы Windows 11 Fluent 2"></a><br>
+      <sub><strong>Центр настроек:</strong> 4 темы (Авто ОС, Светлая, Тёмная, OLED) и Fluent 2</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Показать ещё 5 скриншотов (Редактор, Облачный мост, DNS/Anti-DPI, Диагностика, Ctrl+K)</strong></summary>
+  <br>
+  <table>
+    <tr>
+      <td width="50%">
+        <a href="assets/screenshots/04-live-editor.webp"><img src="assets/screenshots/04-live-editor.webp" alt="Встроенный текстовый редактор"></a><br>
+        <sub><strong>Встроенный редактор:</strong> вкладки, .bak-бэкапы и закрепление поверх окон</sub>
+      </td>
+      <td width="50%">
+        <a href="assets/screenshots/05-cloud-bridge.webp"><img src="assets/screenshots/05-cloud-bridge.webp" alt="Облачный мост Cloud ⇄ Server Bridge"></a><br>
+        <sub><strong>Облачный мост:</strong> S3/MinIO, Nextcloud, Google Drive, Яндекс Диск, WebDAV</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <a href="assets/screenshots/07-network-diagnostics.webp"><img src="assets/screenshots/07-network-diagnostics.webp" alt="DNS и сетевая диагностика"></a><br>
+        <sub><strong>Сетевая диагностика:</strong> DoH, SPF/DKIM/DMARC, TCP, Traceroute, MTR, iPerf3</sub>
+      </td>
+      <td width="50%">
+        <a href="assets/screenshots/09-dns-antidpi.webp"><img src="assets/screenshots/09-dns-antidpi.webp" alt="Шифрованный DNS и Anti-DPI"></a><br>
+        <sub><strong>Шифрованный DNS и Anti-DPI:</strong> DoH/DoT/DoQ, TLS 1.3 и SSH-over-TLS (443)</sub>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="assets/screenshots/10-command-palette.webp"><img src="assets/screenshots/10-command-palette.webp" alt="Командная палитра Ctrl+K" width="540"></a><br>
+        <sub><strong>Командная палитра (Ctrl+K):</strong> мгновенный поиск по серверам, сниппетам и инструментам</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
