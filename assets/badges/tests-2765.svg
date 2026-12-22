@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="22" role="img" aria-label="Tests: 2 765+ PASS · 0 WARN">
+  <title>Tests: 2 765+ PASS · 0 WARN</title>
+  <rect width="204" height="22" rx="5" fill="#2c2c2c"/>
+  <rect x="50" width="154" height="22" rx="5" fill="#14532d"/>
+  <rect x="50" width="6" height="22" fill="#14532d"/>
+  <rect x="0.5" y="0.5" width="203" height="21" rx="4.5" fill="none" stroke="#4a4a4a"/>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="25.0" y="15" fill="#e5e7eb">Tests</text>
+    <text x="127.0" y="15" fill="#dcfce7">2 765+ PASS · 0 WARN</text>
+  </g>
+</svg>

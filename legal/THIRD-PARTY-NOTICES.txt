@@ -1,0 +1,71 @@
+ZILORE CONNECT — THIRD-PARTY OPEN-SOURCE & RUNTIME NOTICES
+================================================================================
+
+Zilore Connect incorporates the following third-party components. Each component
+remains subject to its own copyright and license terms listed below.
+For legal or compliance inquiries: support@zilore.app
+
+--------------------------------------------------------------------------------
+1. SSH.NET (Renci.SshNet) — Version 2026.0.1
+   Project: https://github.com/sshnet/SSH.NET
+   License: MIT License
+--------------------------------------------------------------------------------
+Copyright (c) 2010-2026 Renci and SSH.NET Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+2. xterm.js — Version 5.5.0 (Offline Terminal Renderer)
+   Project: https://github.com/xtermjs/xterm.js
+   License: MIT License
+--------------------------------------------------------------------------------
+Copyright (c) 2017-2026 The xterm.js authors
+Copyright (c) 2014-2016 SourceLair, Private Company
+Copyright (c) 2012-2013 Christopher Jeffrey
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+--------------------------------------------------------------------------------
+3. .NET 10 Desktop Runtime, Microsoft.Extensions.DependencyInjection (10.0.0),
+   and System.Security.Cryptography.ProtectedData (10.0.0)
+   Project: https://github.com/dotnet/runtime
+   License: MIT License
+--------------------------------------------------------------------------------
+Copyright (c) .NET Foundation and Contributors
+Licensed under the MIT License.
+
+--------------------------------------------------------------------------------
+4. Microsoft.Web.WebView2 SDK — Version 1.0.2903.40
+   Project: https://developer.microsoft.com/microsoft-edge/webview2/
+   License: Microsoft WebView2 SDK License
+--------------------------------------------------------------------------------
+Copyright (c) Microsoft Corporation. All rights reserved.
+Redistributed in accordance with the Microsoft Edge WebView2 SDK license terms.

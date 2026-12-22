@@ -1,0 +1,142 @@
+END USER LICENSE AGREEMENT (EULA)
+ZILORE CONNECT SOFTWARE
+
+Effective Date: December 21, 2026 (Agreement Version: 2026-12-21)
+Licensor: Citizen of the Republic of Belarus, operating under the Zilore brand
+          ("Licensor")
+Governing Jurisdiction: Republic of Belarus
+Official Website: https://connect.zilore.app
+Support, Licensing & Legal Inquiries: support@zilore.app
+
+IMPORTANT — PLEASE READ CAREFULLY:
+This End User License Agreement ("Agreement") is a legally binding adhesion
+license contract (Articles 398, 405–408, 985 of the Civil Code of the Republic
+of Belarus) between you (an individual or legal entity, "User") and Licensor
+governing your use of the "Zilore Connect" computer program, including binaries
+(.exe, .dll), installers (Setup.exe, MSI), portable builds, embedded assets,
+GPO templates, scripts, documentation, and updates (collectively, the "Software").
+
+By installing, copying, launching, or otherwise using the Software (including
+silent enterprise deployment), User unconditionally accepts all terms of this
+Agreement. If you do not agree with any term, stop installation immediately, do
+not run the Software, and delete all copies.
+
+1. INTELLECTUAL PROPERTY & PROPRIETARY STATUS
+1.1. The Software is protected as a computer program under the Law of the
+Republic of Belarus No. 262-Z of May 17, 2011 "On Copyright and Related Rights",
+Section V of the Civil Code of the Republic of Belarus, and applicable
+international intellectual property treaties.
+1.2. The Software is proprietary commercial software: it is licensed, not sold.
+All exclusive proprietary and moral rights in the Software, its source and
+object code, UI design, algorithms, and the "Zilore Connect" name remain the
+sole property of Licensor.
+
+2. LICENSE GRANT & EDITIONS
+Subject to compliance with this Agreement, Licensor grants User a worldwide,
+non-exclusive, non-transferable, revocable license to install and run the
+Software within the active tier:
+  • Free — complimentary use of core features without time limit for personal,
+    educational, or evaluation purposes.
+  • Trial — time-limited access to Pro/Enterprise features strictly for testing
+    and evaluation; commercial production use after expiration is prohibited.
+  • Pro / Enterprise — paid commercial use of licensed features within the term,
+    seat count, and scope (Single HWID, Multi-HWID, or Site/Organization)
+    defined in the signed license key issued by Licensor.
+In accordance with Article 20 of Law No. 262-Z of the Republic of Belarus, User
+may create one archival backup copy solely to replace a lawfully obtained copy
+if lost, destroyed, or rendered unusable.
+
+3. STRICT PROHIBITION OF MODIFICATION & TAMPERING
+User is strictly prohibited, directly or through third parties, from:
+  a) modifying, altering, patching, adapting, translating, repacking, or
+     creating derivative works of the Software, its executables (.exe, .dll),
+     embedded web assets, installer, or resources;
+  b) reverse engineering, decompiling, disassembling, or attempting to extract
+     source code, except strictly to the minimal extent permitted by mandatory
+     provisions of Article 20 of Law No. 262-Z of the Republic of Belarus and
+     mandatory applicable law for interoperability;
+  c) bypassing, disabling, emulating, or circumventing technological protection
+     measures and rights-management information (Article 55 of Law No. 262-Z),
+     including ECDSA/Authenticode signature checks, SHA-256 integrity guards,
+     trial limits, HWID binding, and Certificate/License Revocation Lists (CRL);
+  d) removing, obscuring, or altering copyright notices, digital signatures,
+     branding, or legal notices;
+  e) redistributing, publishing, renting, sublicensing, reselling, or sharing
+     license keys or any modified / repacked builds of the Software;
+  f) using automated binary/UI scraping tools, AI agents (LLM/MCP), or software
+     cloning utilities (including Clean Room or Deep analysis modes) to copy,
+     reconstruct, or clone the Software's UI, architecture, or algorithms.
+
+Any breach of Section 3 automatically terminates this license and entitles
+Licensor to revoke the license key (CRL) and pursue legal remedies under the
+laws of the Republic of Belarus and international conventions.
+
+4. AUTHORIZED USE OF NETWORK & ADMINISTRATIVE TOOLS
+The Software provides remote administration, security audit, and diagnostic
+tools (SSH/SFTP, VNC, RDP, LAN Scanner, port scanner, MTR, tcpdump packet
+capture, Linux security audit, multi-host scripting). User agrees to operate
+these tools solely on systems owned by User or for which User holds explicit
+lawful authorization. Unauthorized access to computer information or tampering
+with third-party systems is a criminal offense (including Articles 349–355 of
+the Criminal Code of the Republic of Belarus). Licensor assumes no liability
+for unlawful or unauthorized use of the Software.
+
+5. PRIVACY, PERSONAL DATA PROTECTION & HWID
+5.1. Zero-Knowledge Local Storage: passwords, SSH private keys, 2FA TOTP
+secrets, and server profiles are encrypted and stored solely on User's local
+device (Windows DPAPI / AES-256-GCM) and are never transmitted to Licensor.
+5.2. Hardware Identifier (HWID): for local offline license verification, the
+Software computes a one-way cryptographic hash (SHA-256) of local hardware
+attributes and never transmits it automatically. When voluntarily submitted for
+commercial license issuance or online verification, HWID paired with order data
+is processed as a pseudonymized identifier strictly for contract performance
+(GDPR Art. 6(1)(b)).
+5.3. Personal data voluntarily submitted via support@zilore.app or during
+commercial licensing (email, contact details, organization info) is processed
+strictly to perform the contract and provide technical support in compliance
+with the Law of the Republic of Belarus No. 99-Z of May 7, 2021 "On Personal
+Data Protection", EU GDPR (Regulation (EU) 2016/679), and applicable privacy laws.
+Full details are set out in the Privacy, GDPR, Logging & Security Policy
+(PrivacyAndSecurity_EN.txt).
+5.4. Zero-Telemetry & Local Logging: the Software sends no telemetry to Licensor.
+All logs remain strictly local with automatic SecretSanitizer redaction. Outbound
+network connections (OTA, CRL, DoH/DoT, Cloud APIs, SIEM, Studio Automation API)
+occur solely as explicitly configured by User or corporate GPO / policy.json.
+
+6. THIRD-PARTY OPEN-SOURCE COMPONENTS
+The Software incorporates third-party libraries and runtimes (including SSH.NET,
+xterm.js, .NET 10 Runtime, Microsoft Edge WebView2) governed by their respective
+licenses. Full notices and license texts are provided in THIRD-PARTY-NOTICES.txt
+and in "About -> License (EULA)". Section 3 restrictions do not limit rights
+expressly granted by those third-party licenses with respect to those components.
+
+7. UPDATES & TERMINATION
+Licensor may release updates, security patches, and new versions governed by
+this Agreement unless accompanied by separate terms. Upon termination of this
+Agreement, User must cease all use of the Software and delete all copies.
+
+8. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+8.1. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING FITNESS FOR A PARTICULAR PURPOSE OR ERROR-FREE OPERATION.
+8.2. User is solely responsible for backing up local files, configurations, and
+remote servers before executing sync, delete, chmod, process termination, or
+multi-host scripting operations.
+8.3. TO THE MAXIMUM EXTENT PERMITTED BY THE LAWS OF THE REPUBLIC OF BELARUS AND
+APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, OR
+CONSEQUENTIAL DAMAGES, DATA LOSS, SERVER DOWNTIME, OR LOST PROFITS. LICENSOR'S
+AGGREGATE LIABILITY UNDER ANY CLAIM SHALL NOT EXCEED THE LICENSE FEES ACTUALLY
+PAID BY USER IN THE PRECEDING TWELVE (12) MONTHS (ZERO FOR FREE AND TRIAL TIERS).
+
+9. GOVERNING LAW, DISPUTE RESOLUTION & CONTACT
+9.1. This Agreement is governed by and construed under the laws of the Republic
+of Belarus, excluding conflict-of-law rules.
+9.2. Disputes are subject to mandatory pre-trial claim resolution (Article 10 of
+the Civil Code of the Republic of Belarus). Written claims must be submitted to
+support@zilore.app with a 30-calendar-day response period. Unresolved disputes
+shall be submitted to the competent courts of the Republic of Belarus at
+Licensor's place of residence/domicile.
+9.3. All questions regarding usage, licensing, technical support, security
+disclosures, and legal inquiries must be sent to: support@zilore.app.
+
+© 2026 Zilore (Licensor — Citizen of the Republic of Belarus).
+All rights reserved.

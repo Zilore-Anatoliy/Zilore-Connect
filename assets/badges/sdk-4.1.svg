@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="22" role="img" aria-label="Plugins: 15 × SDK v4.1">
+  <title>Plugins: 15 × SDK v4.1</title>
+  <rect width="168" height="22" rx="5" fill="#2c2c2c"/>
+  <rect x="63" width="105" height="22" rx="5" fill="#1e3a5f"/>
+  <rect x="63" width="6" height="22" fill="#1e3a5f"/>
+  <rect x="0.5" y="0.5" width="167" height="21" rx="4.5" fill="none" stroke="#4a4a4a"/>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="31.5" y="15" fill="#e5e7eb">Plugins</text>
+    <text x="115.5" y="15" fill="#bae6fd">15 × SDK v4.1</text>
+  </g>
+</svg>
