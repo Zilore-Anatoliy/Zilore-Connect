@@ -6,30 +6,41 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
   <title>404 — Страница не найдена · Zilore Connect</title>
+  <meta name="description" content="Запрошенная страница на connect.zilore.app не найдена.">
   <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f3f3f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#202020">
   <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+  <script src="/assets/js/theme-init.js"></script>
   <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
-<body>
+<body data-page="notfound">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
         <img class="brand-icon" src="/assets/icons/icon-192.png" width="30" height="30" alt="">
         <span>Zilore Connect</span>
       </a>
-      <a class="btn btn-primary btn-sm" href="/">На главную</a>
+      <div class="header-actions">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
+          <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="/assets/icons/sprite.svg#i-sun"></use></svg>
+          <svg class="icon icon-sm icon-theme-moon" aria-hidden="true"><use href="/assets/icons/sprite.svg#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="/" data-i18n="nav.home">На главную</a>
+      </div>
     </div>
   </header>
 
   <main class="container error-box">
     <p class="error-code">404</p>
-    <h1 class="section-title">Страница не найдена</h1>
-    <p class="section-desc">Возможно, ссылка устарела или была введена с опечаткой.</p>
-    <p>
-      <a class="btn btn-primary" href="/">Вернуться на connect.zilore.app</a>
-      <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer">Скачать на GitHub</a>
+    <h1 class="section-title" data-i18n="e404.title">Страница не найдена</h1>
+    <p class="section-desc" data-i18n="e404.desc">Возможно, ссылка устарела или была введена с опечаткой.</p>
+    <p class="error-actions">
+      <a class="btn btn-primary" href="/" data-i18n="e404.home">Вернуться на connect.zilore.app</a>
+      <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/Zilore-Connect/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="e404.dl">Скачать на GitHub</a>
     </p>
   </main>
+  <script src="/assets/js/app.js" defer></script>
 </body>
 </html>

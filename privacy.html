@@ -10,43 +10,56 @@
   <link rel="canonical" href="https://connect.zilore.app/privacy.html">
   <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f3f3f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#202020">
   <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+  <script src="assets/js/theme-init.js"></script>
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
+<body data-page="privacy">
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
         <img class="brand-icon" src="assets/icons/icon-192.png" width="30" height="30" alt="">
         <span>Zilore Connect</span>
       </a>
-      <a class="btn btn-ghost btn-sm" href="index.html">← На главную</a>
+      <div class="header-actions">
+        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language to English">EN</button>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Переключить на светлую тему" aria-pressed="false">
+          <svg class="icon icon-sm icon-theme-sun" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sun"></use></svg>
+          <svg class="icon icon-sm icon-theme-moon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-moon"></use></svg>
+        </button>
+        <a class="btn btn-ghost btn-sm" href="index.html" data-i18n="nav.back">← На главную</a>
+      </div>
     </div>
   </header>
 
   <main class="prose-page">
     <div class="container">
       <article class="prose-card">
-        <h1>Приватность и безопасность</h1>
-        <p>Коротко и без юридической воды: как обращаются с данными сайт <strong>connect.zilore.app</strong> и настольное приложение <strong>Zilore Connect</strong>.</p>
+        <h1 data-i18n="privacy.h1">Приватность и безопасность</h1>
+        <p data-i18n="privacy.lead">Коротко и без юридической воды: как обращаются с данными сайт connect.zilore.app и настольное приложение Zilore Connect.</p>
 
-        <h2>1. Сайт connect.zilore.app</h2>
+        <h2 data-i18n="privacy.h2.1">1. Сайт connect.zilore.app</h2>
         <ul>
-          <li><strong>Без трекеров и рекламы:</strong> на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.</li>
-          <li><strong>Без файлов cookie:</strong> сайт не устанавливает отслеживающие cookie. Выбранная тема или язык (при использовании переключателя) хранятся только локально в вашем браузере.</li>
-          <li><strong>Хостинг:</strong> статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS.</li>
+          <li data-i18n="privacy.s1.1">Без трекеров и рекламы: на сайте нет Google Analytics, Яндекс.Метрики, рекламных пикселей и сторонних шрифтов.</li>
+          <li data-i18n="privacy.s1.2">Без файлов cookie: сайт не устанавливает отслеживающие cookie. Выбранная тема и язык хранятся только локально в вашем браузере.</li>
+          <li data-i18n="privacy.s1.3">Хостинг: статические файлы обслуживаются через GitHub Pages по защищённому соединению HTTPS. Единственный опциональный сетевой запрос — получение номера последнего релиза из официального GitHub API.</li>
         </ul>
 
-        <h2>2. Приложение Zilore Connect</h2>
+        <h2 data-i18n="privacy.h2.2">2. Приложение Zilore Connect</h2>
         <ul>
-          <li><strong>Локальное хранение:</strong> все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены Windows DPAPI (либо вашим мастер-паролем в контейнере <code>.zilorevault</code> на базе AES-256-GCM).</li>
-          <li><strong>Ноль фоновой телеметрии:</strong> программа не собирает статистику использования, адреса ваших серверов или вводимые команды.</li>
-          <li><strong>Сетевые запросы по желанию:</strong> проверка обновлений (OTA) обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 + подпись перед установкой.</li>
+          <li data-i18n="privacy.s2.1">Локальное хранение: все профили серверов, пароли и приватные ключи остаются исключительно на вашем устройстве и защищены Windows DPAPI (либо вашим мастер-паролем в контейнере .zilorevault на базе AES-256-GCM).</li>
+          <li data-i18n="privacy.s2.2">Ноль фоновой телеметрии: программа не собирает статистику использования, адреса ваших серверов или вводимые команды.</li>
+          <li data-i18n="privacy.s2.3">Сетевые запросы по желанию: проверка обновлений (OTA) обращается только к официальному репозиторию GitHub Releases и проверяет SHA-256 и подпись перед установкой.</li>
         </ul>
 
-        <h2>3. Сообщить об уязвимости</h2>
-        <p>Если вы нашли проблему безопасности в приложении или на сайте, напишите напрямую на <a href="mailto:support@zilore.app">support@zilore.app</a> или ознакомьтесь с <a href=".well-known/security.txt">security.txt</a>.</p>
+        <h2 data-i18n="privacy.h2.3">3. Сообщить об уязвимости</h2>
+        <p data-i18n="privacy.s3.1">Если вы нашли проблему безопасности в приложении или на сайте, напишите напрямую на support@zilore.app или ознакомьтесь с файлом security.txt.</p>
+        <p class="verify-links">
+          <a href="mailto:support@zilore.app">support@zilore.app</a>
+          <a href=".well-known/security.txt">security.txt</a>
+        </p>
       </article>
     </div>
   </main>
@@ -55,10 +68,11 @@
     <div class="container footer-inner">
       <span><strong>Zilore Connect</strong> · © 2026 Zilore</span>
       <div class="footer-links">
-        <a href="index.html">Главная</a>
+        <a href="index.html" data-i18n="footer.home">Главная</a>
         <a href="https://github.com/Zilore-Anatoliy/Zilore-Connect" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>
