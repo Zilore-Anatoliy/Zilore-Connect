@@ -2,12 +2,43 @@
 (function () {
   var REPO_OWNER = 'Zilore-Anatoliy';
   var REPO_NAME = 'Zilore-Connect';
-  var ALLOWED_RELEASE_PREFIX = 'https://github.com/' + REPO_OWNER + '/' + REPO_NAME + '/releases/';
+  var ALLOWED_RELEASE_HOST = 'github.com';
+  var ALLOWED_RELEASE_PATH_PREFIX = '/' + REPO_OWNER + '/' + REPO_NAME + '/releases/';
   var API_LATEST_URL = 'https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/releases/latest';
-  var RELEASE_CACHE_KEY = 'zc_release_cache_v1';
+  var RELEASE_CACHE_KEY = 'zc_release_cache_v2';
   var RELEASE_CACHE_TTL_MS = 15 * 60 * 1000;
   var VERSION_REGEX = /^[vV]?\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?$/;
-  var FILENAME_REGEX = /^[A-Za-z0-9._-]+$/;
+  var FILENAME_REGEX = /^[A-Za-z0-9._-]{3,120}$/;
+  var SIZETEXT_REGEX = /^\d+(?:\.\d)? MB$/;
+  var ISO_DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
+
+  var DOC_LINKS = {
+    ru: {
+      guide: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/USER_GUIDE_RU.md',
+      keys: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/KEYBOARD_SHORTCUTS_RU.md'
+    },
+    en: {
+      guide: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/USER_GUIDE_EN.md',
+      keys: 'https://github.com/Zilore-Anatoliy/Zilore-Connect/blob/main/docs/KEYBOARD_SHORTCUTS_EN.md'
+    }
+  };
+
+  var GIFT_WISHES = {
+    ru: [
+      'С наступающим 2027! Совет: нажмите Ctrl+K в Zilore Connect, чтобы за секунду найти любой сервер, сниппет или инструмент.',
+      'Пусть в 2027 году аптайм держится на 99.99%! Совет: при подключении к OpenSSH проверьте зелёный значок PQC в нижней строке.',
+      'Ни одного потерянного конфига в новом году! Совет: сохраните все серверы с паролями и ключами в один зашифрованный файл .zilorevault.',
+      'Спокойных дежурств и быстрых релизов! Совет: включите предпросмотр (Dry-Run) в Центре безопасности, чтобы проверить команду до запуска.',
+      'Счастливого Нового 2027 года! Совет: кнопка с булавкой (Pin) закрепляет консоль, монитор или редактор поверх всех окон Windows.'
+    ],
+    en: [
+      'Happy New Year 2027! Tip: press Ctrl+K in Zilore Connect to jump straight to any server, snippet, or tool in one second.',
+      'Wishing you 99.99% uptime in 2027! Tip: look for the green PQC badge in the status bar confirming post-quantum SSH encryption.',
+      'Zero lost configs in the new year! Tip: back up all servers, passwords, and keys into one AES-256 .zilorevault file in a single click.',
+      'Smooth deployments and quiet nights! Tip: toggle Dry-Run preview in the Linux Security Center to inspect commands before execution.',
+      'Have a wonderful 2027! Tip: use the Pin button in Terminal, Monitor, Editor, VNC, or RDP to keep critical windows always on top.'
+    ]
+  };
 
   var I18N = {
     ru: {
@@ -78,8 +109,12 @@
 
       'gal.kicker': 'Живой интерфейс',
       'gal.title': 'Скриншоты программы v1.0.0',
-      'gal.desc': 'Нажмите на любой экран, чтобы рассмотреть детали в полном разрешении. Поддерживаются стрелки клавиатуры и пульт Smart TV.',
+      'gal.desc': 'Нажмите на любой экран, чтобы рассмотреть детали в полном разрешении. На смартфонах работают свайпы, на ПК и ТВ — стрелки.',
       'gal.zoom': 'Увеличить',
+      'gal.f.all': 'Все (10)',
+      'gal.f.workspace': 'Интерфейс (4)',
+      'gal.f.security': 'Безопасность (3)',
+      'gal.f.network': 'Сеть и облака (3)',
       'g1.title': 'Двухпанельный проводник и SFTP',
       'g1.desc': 'Локальный диск Windows и удалённый SFTP-сервер рядом в одном окне с быстрой строкой пути Ctrl+L.',
       'g2.title': 'Центр безопасности и аудита Linux',
@@ -134,6 +169,7 @@
       'verify.date.prefix': 'Опубликован: ',
       'verify.copy': 'Копировать',
       'verify.copied': 'Скопировано',
+      'verify.selectHint': 'Выделено (Ctrl+C)',
       'verify.sums': 'Сверить с SHA256SUMS.txt на GitHub',
       'verify.notes': 'Что нового в v1.0.0',
       'verify.docs': 'Руководства (RU / EN)',
@@ -152,7 +188,14 @@
       'q5.a': 'Откройте задачу в GitHub Issues или напишите на support@zilore.app. В самой программе есть кнопка создания очищенного отчёта диагностики без паролей и личных IP-адресов.',
 
       'ny.card.title': 'С наступающим Новым 2027 годом!',
+      'ny.card.title.arrived': 'С Новым 2027 годом!',
       'ny.card.desc': 'Пусть серверы работают без единого сбоя, аптайм бьёт рекорды, а праздники пройдут спокойно и без ночных алертов.',
+      'ny.cd.d': 'дн',
+      'ny.cd.h': 'ч',
+      'ny.cd.m': 'мин',
+      'ny.cd.s': 'сек',
+      'ny.gift.btn': 'Открыть новогоднее пожелание',
+      'ny.gift.next': 'Ещё одно пожелание',
       'sup.title': 'Документация и помощь',
       'sup.desc': 'Нужна подсказка по настройке или есть идея для следующей версии? Мы всегда на связи.',
       'sup.guide': 'Руководство пользователя',
@@ -187,6 +230,7 @@
       'aria.lang.switch': 'Switch language to English',
       'aria.festive.off': 'Выключить новогоднее оформление',
       'aria.festive.on': 'Включить новогоднее оформление',
+      'aria.top': 'Наверх',
       'aria.lb.prev': 'Предыдущий скриншот',
       'aria.lb.next': 'Следующий скриншот',
       'aria.lb.close': 'Закрыть просмотр'
@@ -259,8 +303,12 @@
 
       'gal.kicker': 'Live interface',
       'gal.title': 'Screenshots of v1.0.0',
-      'gal.desc': 'Click any screenshot to inspect details at full resolution. Supports keyboard arrows and Smart TV remote navigation.',
+      'gal.desc': 'Click any screenshot to inspect details at full resolution. Swipe on mobile/tablet or use arrow keys on PC and Smart TV.',
       'gal.zoom': 'Zoom',
+      'gal.f.all': 'All (10)',
+      'gal.f.workspace': 'Workspace (4)',
+      'gal.f.security': 'Security (3)',
+      'gal.f.network': 'Network & Cloud (3)',
       'g1.title': 'Dual-Pane Explorer & SFTP',
       'g1.desc': 'Local Windows drive and remote SFTP server side by side with unified Ctrl+L address bar.',
       'g2.title': 'Linux Security & Audit Center',
@@ -315,6 +363,7 @@
       'verify.date.prefix': 'Published: ',
       'verify.copy': 'Copy',
       'verify.copied': 'Copied',
+      'verify.selectHint': 'Selected (Ctrl+C)',
       'verify.sums': 'Compare with SHA256SUMS.txt on GitHub',
       'verify.notes': 'What is new in v1.0.0',
       'verify.docs': 'Guides (RU / EN)',
@@ -333,7 +382,14 @@
       'q5.a': 'Open an issue on GitHub Issues or email support@zilore.app. The app also includes a 1-click sanitized diagnostic report that strips passwords and private IP addresses.',
 
       'ny.card.title': 'Happy New Year 2027!',
+      'ny.card.title.arrived': 'Welcome to 2027!',
       'ny.card.desc': 'Wishing you rock-solid uptime, smooth deployments, and peaceful holidays with zero midnight alerts.',
+      'ny.cd.d': 'd',
+      'ny.cd.h': 'h',
+      'ny.cd.m': 'm',
+      'ny.cd.s': 's',
+      'ny.gift.btn': 'Open New Year Wish',
+      'ny.gift.next': 'Another Wish',
       'sup.title': 'Documentation & Help',
       'sup.desc': 'Need a quick setup tip or have an idea for the next release? We are always glad to help.',
       'sup.guide': 'User Guide',
@@ -368,6 +424,7 @@
       'aria.lang.switch': 'Переключить язык на русский',
       'aria.festive.off': 'Disable New Year decorations',
       'aria.festive.on': 'Enable New Year decorations',
+      'aria.top': 'Back to top',
       'aria.lb.prev': 'Previous screenshot',
       'aria.lb.next': 'Next screenshot',
       'aria.lb.close': 'Close viewer'
@@ -375,28 +432,31 @@
   };
 
   var GALLERY_SHOTS = [
-    { src: 'assets/screenshots/01-main-explorer.webp', w: 1585, h: 914, key: 'g1' },
-    { src: 'assets/screenshots/02-security-center.webp', w: 1207, h: 763, key: 'g2' },
-    { src: 'assets/screenshots/03-enterprise-plugins.webp', w: 1037, h: 701, key: 'g3' },
-    { src: 'assets/screenshots/04-live-editor.webp', w: 1026, h: 672, key: 'g4' },
-    { src: 'assets/screenshots/05-cloud-bridge.webp', w: 1163, h: 691, key: 'g5' },
-    { src: 'assets/screenshots/06-server-backup.webp', w: 1144, h: 732, key: 'g6' },
-    { src: 'assets/screenshots/07-network-diagnostics.webp', w: 1065, h: 731, key: 'g7' },
-    { src: 'assets/screenshots/08-settings-themes.webp', w: 1243, h: 781, key: 'g8' },
-    { src: 'assets/screenshots/09-dns-antidpi.webp', w: 1246, h: 781, key: 'g9' },
-    { src: 'assets/screenshots/10-command-palette.webp', w: 687, h: 552, key: 'g10' }
+    { src: 'assets/screenshots/01-main-explorer.webp', w: 1585, h: 914, key: 'g1', cat: 'workspace' },
+    { src: 'assets/screenshots/02-security-center.webp', w: 1207, h: 763, key: 'g2', cat: 'security' },
+    { src: 'assets/screenshots/03-enterprise-plugins.webp', w: 1037, h: 701, key: 'g3', cat: 'security' },
+    { src: 'assets/screenshots/04-live-editor.webp', w: 1026, h: 672, key: 'g4', cat: 'workspace' },
+    { src: 'assets/screenshots/05-cloud-bridge.webp', w: 1163, h: 691, key: 'g5', cat: 'network' },
+    { src: 'assets/screenshots/06-server-backup.webp', w: 1144, h: 732, key: 'g6', cat: 'network' },
+    { src: 'assets/screenshots/07-network-diagnostics.webp', w: 1065, h: 731, key: 'g7', cat: 'network' },
+    { src: 'assets/screenshots/08-settings-themes.webp', w: 1243, h: 781, key: 'g8', cat: 'workspace' },
+    { src: 'assets/screenshots/09-dns-antidpi.webp', w: 1246, h: 781, key: 'g9', cat: 'security' },
+    { src: 'assets/screenshots/10-command-palette.webp', w: 687, h: 552, key: 'g10', cat: 'workspace' }
   ];
 
   var state = {
     lang: document.documentElement.lang === 'en' ? 'en' : 'ru',
     version: 'v1.0.0',
     setupFile: 'ZiloreConnect_Setup_v1.0.0_win-x64.exe',
-    publishedAt: ''
+    publishedAt: '',
+    giftIndex: -1
   };
 
   var lightboxState = {
     index: 0,
-    lastTrigger: null
+    lastTrigger: null,
+    touchStartX: 0,
+    touchStartY: 0
   };
 
   function safeStorageGet(storage, key) {
@@ -424,8 +484,9 @@
     var btn = document.getElementById('theme-toggle');
     if (btn) {
       btn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
-      btn.setAttribute('aria-label', theme === 'dark' ? dict['aria.theme.toLight'] : dict['aria.theme.toDark']);
-      btn.setAttribute('title', theme === 'dark' ? dict['aria.theme.toLight'] : dict['aria.theme.toDark']);
+      var lbl = theme === 'dark' ? dict['aria.theme.toLight'] : dict['aria.theme.toDark'];
+      btn.setAttribute('aria-label', lbl);
+      btn.setAttribute('title', lbl);
     }
     var metas = document.querySelectorAll('meta[name="theme-color"]');
     var color = theme === 'light' ? '#f3f4f6' : '#202020';
@@ -466,10 +527,43 @@
     var el = document.querySelector('[data-release-date]');
     if (!el) return;
     var dict = I18N[state.lang] || I18N.ru;
-    if (state.publishedAt) {
-      el.textContent = dict['verify.date.prefix'] + state.publishedAt;
-    } else {
-      el.textContent = dict['verify.date.default'];
+    el.textContent = state.publishedAt
+      ? dict['verify.date.prefix'] + state.publishedAt
+      : dict['verify.date.default'];
+  }
+
+  function syncLocalizedLinksAndMedia(dict) {
+    var links = DOC_LINKS[state.lang] || DOC_LINKS.ru;
+    var guideEl = document.getElementById('doc-guide-link');
+    var keysEl = document.getElementById('doc-keys-link');
+    if (guideEl) guideEl.setAttribute('href', links.guide);
+    if (keysEl) keysEl.setAttribute('href', links.keys);
+
+    var triggers = document.querySelectorAll('[data-shot-key]');
+    for (var i = 0; i < triggers.length; i++) {
+      var sk = triggers[i].getAttribute('data-shot-key');
+      var title = sk && dict[sk + '.title'] ? dict[sk + '.title'] : '';
+      if (title) {
+        triggers[i].setAttribute('aria-label', title);
+        var img = triggers[i].querySelector('img');
+        if (img) img.setAttribute('alt', title);
+      }
+    }
+
+    var topBtn = document.getElementById('back-to-top');
+    if (topBtn) {
+      topBtn.setAttribute('aria-label', dict['aria.top']);
+      topBtn.setAttribute('title', dict['aria.top']);
+    }
+
+    if (state.giftIndex >= 0) {
+      var wishBox = document.getElementById('gift-wish-box');
+      var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
+      if (wishBox && !wishBox.hidden && wishes[state.giftIndex]) {
+        wishBox.textContent = wishes[state.giftIndex];
+      }
+      var giftBtnLbl = document.querySelector('#open-gift-btn span');
+      if (giftBtnLbl) giftBtnLbl.textContent = dict['ny.gift.next'];
     }
   }
 
@@ -509,31 +603,60 @@
     updateReleaseDateText();
     syncThemeControls();
     syncFestiveControl();
+    syncLocalizedLinksAndMedia(dict);
     var openDlg = document.getElementById('lightbox');
     if (openDlg && openDlg.open) renderLightboxSlide();
   }
 
-  function isSafeReleaseUrl(url) {
-    if (typeof url !== 'string') return false;
-    return url.indexOf(ALLOWED_RELEASE_PREFIX) === 0;
+  /* Strict URL normalizer & allowlist check (immune to ../ path traversal & spoofed hosts) */
+  function normalizeSafeReleaseUrl(rawUrl) {
+    if (typeof rawUrl !== 'string' || rawUrl.length > 512) return '';
+    try {
+      var parsed = new window.URL(rawUrl);
+      if (parsed.protocol !== 'https:') return '';
+      if (parsed.hostname.toLowerCase() !== ALLOWED_RELEASE_HOST) return '';
+      if (parsed.username || parsed.password) return '';
+      if (parsed.pathname.indexOf(ALLOWED_RELEASE_PATH_PREFIX) !== 0) return '';
+      return parsed.href;
+    } catch (e) {
+      return '';
+    }
   }
 
   function formatMb(bytes) {
-    if (typeof bytes !== 'number' || !isFinite(bytes) || bytes <= 0) return '';
+    if (typeof bytes !== 'number' || !isFinite(bytes) || bytes <= 0 || bytes > 4 * 1024 * 1024 * 1024) return '';
     return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
   }
 
-  function formatIsoDate(iso) {
-    if (typeof iso !== 'string' || iso.length < 10) return '';
-    var d = iso.slice(0, 10);
-    return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '';
+  function sanitizeAssetEntry(item) {
+    if (!item || typeof item !== 'object') return null;
+    var safeUrl = normalizeSafeReleaseUrl(item.url);
+    if (!safeUrl) return null;
+    var safeName = typeof item.name === 'string' && FILENAME_REGEX.test(item.name) ? item.name : '';
+    var safeSize = typeof item.sizeText === 'string' && SIZETEXT_REGEX.test(item.sizeText) ? item.sizeText : '';
+    return { name: safeName, url: safeUrl, sizeText: safeSize };
   }
 
-  function applyReleaseData(data) {
-    if (!data || typeof data !== 'object') return;
-    if (typeof data.tag === 'string' && VERSION_REGEX.test(data.tag)) {
-      state.version = data.tag.charAt(0).toLowerCase() === 'v' ? data.tag : 'v' + data.tag;
-    }
+  function sanitizeReleasePayload(raw) {
+    if (!raw || typeof raw !== 'object') return null;
+    if (typeof raw.tag !== 'string' || !VERSION_REGEX.test(raw.tag)) return null;
+    var safeDate = typeof raw.publishedAt === 'string' && ISO_DATE_REGEX.test(raw.publishedAt) ? raw.publishedAt : '';
+    var safeSums = normalizeSafeReleaseUrl(raw.sumsUrl);
+    return {
+      tag: raw.tag,
+      publishedAt: safeDate,
+      setup: sanitizeAssetEntry(raw.setup),
+      portable: sanitizeAssetEntry(raw.portable),
+      msi: sanitizeAssetEntry(raw.msi),
+      sumsUrl: safeSums || null
+    };
+  }
+
+  function applyReleaseData(rawData) {
+    var data = sanitizeReleasePayload(rawData);
+    if (!data) return;
+
+    state.version = data.tag.charAt(0).toLowerCase() === 'v' ? data.tag : 'v' + data.tag;
     var verEls = document.querySelectorAll('[data-release-version]');
     for (var i = 0; i < verEls.length; i++) {
       verEls[i].textContent = state.version;
@@ -550,7 +673,7 @@
       updateReleaseDateText();
     }
 
-    if (data.setup && isSafeReleaseUrl(data.setup.url)) {
+    if (data.setup) {
       var setupLink = document.querySelector('[data-release-asset="setup"]');
       var heroLink = document.querySelector('[data-release-primary]');
       if (setupLink) setupLink.setAttribute('href', data.setup.url);
@@ -559,7 +682,7 @@
       if (setupMeta && data.setup.sizeText) {
         setupMeta.textContent = 'Windows x64 · ' + data.setup.sizeText;
       }
-      if (data.setup.name && FILENAME_REGEX.test(data.setup.name)) {
+      if (data.setup.name) {
         state.setupFile = data.setup.name;
         var cmdEl = document.getElementById('sha-cmd');
         if (cmdEl) {
@@ -568,7 +691,7 @@
       }
     }
 
-    if (data.portable && isSafeReleaseUrl(data.portable.url)) {
+    if (data.portable) {
       var portLink = document.querySelector('[data-release-asset="portable"]');
       if (portLink) portLink.setAttribute('href', data.portable.url);
       var portMeta = document.querySelector('[data-release-meta="portable"]');
@@ -577,14 +700,14 @@
       }
     }
 
-    if (data.msi && isSafeReleaseUrl(data.msi.url)) {
+    if (data.msi) {
       var msiMeta = document.querySelector('[data-release-meta="msi"]');
       if (msiMeta && data.msi.sizeText) {
         msiMeta.textContent = 'MSI ' + data.msi.sizeText + ' · GPO · CLI';
       }
     }
 
-    if (data.sumsUrl && isSafeReleaseUrl(data.sumsUrl)) {
+    if (data.sumsUrl) {
       var sumsLink = document.querySelector('[data-release-sums]');
       if (sumsLink) sumsLink.setAttribute('href', data.sumsUrl);
     }
@@ -594,9 +717,10 @@
     if (!raw || typeof raw !== 'object' || typeof raw.tag_name !== 'string') return null;
     if (!VERSION_REGEX.test(raw.tag_name)) return null;
 
+    var pubDate = typeof raw.published_at === 'string' && raw.published_at.length >= 10 ? raw.published_at.slice(0, 10) : '';
     var out = {
       tag: raw.tag_name,
-      publishedAt: formatIsoDate(raw.published_at || ''),
+      publishedAt: ISO_DATE_REGEX.test(pubDate) ? pubDate : '',
       setup: null,
       portable: null,
       msi: null,
@@ -606,11 +730,13 @@
     var assets = Array.isArray(raw.assets) ? raw.assets : [];
     for (var i = 0; i < assets.length; i++) {
       var a = assets[i];
-      if (!a || typeof a.name !== 'string' || !isSafeReleaseUrl(a.browser_download_url)) continue;
+      if (!a || typeof a.name !== 'string') continue;
+      var safeUrl = normalizeSafeReleaseUrl(a.browser_download_url);
+      if (!safeUrl) continue;
       var lower = a.name.toLowerCase();
       var entry = {
-        name: a.name,
-        url: a.browser_download_url,
+        name: FILENAME_REGEX.test(a.name) ? a.name : '',
+        url: safeUrl,
         sizeText: formatMb(a.size)
       };
       if (!out.setup && lower.indexOf('setup') !== -1 && lower.slice(-4) === '.exe') {
@@ -623,7 +749,7 @@
         out.sumsUrl = entry.url;
       }
     }
-    return out;
+    return sanitizeReleasePayload(out);
   }
 
   function loadLatestRelease() {
@@ -633,8 +759,11 @@
       try {
         var cached = JSON.parse(cachedRaw);
         if (cached && typeof cached.ts === 'number' && (Date.now() - cached.ts) < RELEASE_CACHE_TTL_MS && cached.payload) {
-          applyReleaseData(cached.payload);
-          return;
+          var safeCached = sanitizeReleasePayload(cached.payload);
+          if (safeCached) {
+            applyReleaseData(safeCached);
+            return;
+          }
         }
       } catch (e) { /* ignore malformed cache */ }
     }
@@ -669,6 +798,20 @@
       });
   }
 
+  function selectElementText(el) {
+    try {
+      if (window.getSelection && document.createRange) {
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var sel = window.getSelection();
+        if (sel) {
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+      }
+    } catch (e) { /* selection unsupported */ }
+  }
+
   function initCopyButtons() {
     var buttons = document.querySelectorAll('[data-copy-target]');
     for (var i = 0; i < buttons.length; i++) {
@@ -677,44 +820,34 @@
           var targetId = btn.getAttribute('data-copy-target');
           var target = targetId ? document.getElementById(targetId) : null;
           var text = target ? target.textContent : '';
-          if (!text) return;
+          if (!text || !target) return;
 
-          var onCopied = function () {
+          var showFeedback = function (key) {
             var dict = I18N[state.lang] || I18N.ru;
             var lbl = btn.querySelector('[data-copy-label]');
             btn.classList.add('is-copied');
-            if (lbl) lbl.textContent = dict['verify.copied'];
+            if (lbl) lbl.textContent = dict[key];
             window.setTimeout(function () {
               btn.classList.remove('is-copied');
               var curDict = I18N[state.lang] || I18N.ru;
               if (lbl) lbl.textContent = curDict['verify.copy'];
-            }, 2000);
+            }, 2200);
           };
 
           if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-            navigator.clipboard.writeText(text).then(onCopied).catch(function () {
-              fallbackCopy(text, onCopied);
-            });
+            navigator.clipboard.writeText(text)
+              .then(function () { showFeedback('verify.copied'); })
+              .catch(function () {
+                selectElementText(target);
+                showFeedback('verify.selectHint');
+              });
           } else {
-            fallbackCopy(text, onCopied);
+            selectElementText(target);
+            showFeedback('verify.selectHint');
           }
         });
       })(buttons[i]);
     }
-  }
-
-  function fallbackCopy(text, done) {
-    try {
-      var ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.className = 'sr-only';
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      done();
-    } catch (e) { /* clipboard blocked */ }
   }
 
   function initShowcaseAccessibility() {
@@ -761,7 +894,116 @@
     syncAria();
   }
 
-  function initScrollSpy() {
+  function initGalleryFilters() {
+    var grid = document.getElementById('gallery-grid');
+    var filterBtns = document.querySelectorAll('[data-gallery-filter]');
+    if (!grid || !filterBtns.length) return;
+    var cards = grid.querySelectorAll('.gallery-card');
+
+    function applyFilter(cat) {
+      grid.classList.toggle('is-filtered', cat !== 'all');
+      for (var i = 0; i < cards.length; i++) {
+        var cardCat = cards[i].getAttribute('data-category');
+        var visible = cat === 'all' || cardCat === cat;
+        cards[i].classList.toggle('is-hidden', !visible);
+      }
+      for (var b = 0; b < filterBtns.length; b++) {
+        var bCat = filterBtns[b].getAttribute('data-gallery-filter');
+        filterBtns[b].setAttribute('aria-pressed', bCat === cat ? 'true' : 'false');
+      }
+    }
+
+    for (var i = 0; i < filterBtns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          applyFilter(btn.getAttribute('data-gallery-filter') || 'all');
+        });
+      })(filterBtns[i]);
+    }
+  }
+
+  function initNewYearCountdownAndGift() {
+    var cdWrap = document.getElementById('ny-countdown');
+    var dEl = document.getElementById('cd-days');
+    var hEl = document.getElementById('cd-hours');
+    var mEl = document.getElementById('cd-mins');
+    var sEl = document.getElementById('cd-secs');
+
+    if (cdWrap && dEl && hEl && mEl && sEl) {
+      var targetMs = new Date(2027, 0, 1, 0, 0, 0).getTime();
+      var pad2 = function (v) { return v < 10 ? '0' + v : String(v); };
+
+      var tick = function () {
+        var diff = targetMs - Date.now();
+        if (diff <= 0) {
+          cdWrap.hidden = true;
+          var titleEl = document.querySelector('#holiday-2027 h3');
+          if (titleEl) {
+            titleEl.setAttribute('data-i18n', 'ny.card.title.arrived');
+            var dict = I18N[state.lang] || I18N.ru;
+            titleEl.textContent = dict['ny.card.title.arrived'];
+          }
+          return false;
+        }
+        var totalSec = Math.floor(diff / 1000);
+        dEl.textContent = String(Math.floor(totalSec / 86400));
+        hEl.textContent = pad2(Math.floor((totalSec % 86400) / 3600));
+        mEl.textContent = pad2(Math.floor((totalSec % 3600) / 60));
+        sEl.textContent = pad2(totalSec % 60);
+        return true;
+      };
+
+      if (tick()) {
+        var cdTimer = window.setInterval(function () {
+          if (!document.hidden && !tick()) {
+            window.clearInterval(cdTimer);
+          }
+        }, 1000);
+      }
+    }
+
+    var giftBtn = document.getElementById('open-gift-btn');
+    var wishBox = document.getElementById('gift-wish-box');
+    var burstHost = document.getElementById('gift-burst-host');
+    if (giftBtn && wishBox) {
+      giftBtn.addEventListener('click', function () {
+        var wishes = GIFT_WISHES[state.lang] || GIFT_WISHES.ru;
+        state.giftIndex = (state.giftIndex + 1) % wishes.length;
+        wishBox.textContent = wishes[state.giftIndex];
+        wishBox.hidden = false;
+
+        var dict = I18N[state.lang] || I18N.ru;
+        var lbl = giftBtn.querySelector('span');
+        if (lbl) lbl.textContent = dict['ny.gift.next'];
+
+        if (burstHost && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+          while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
+          for (var p = 1; p <= 16; p++) {
+            var sp = document.createElement('span');
+            sp.className = 'gift-spark gift-spark-' + p;
+            burstHost.appendChild(sp);
+          }
+          window.setTimeout(function () {
+            while (burstHost.firstChild) burstHost.removeChild(burstHost.firstChild);
+          }, 950);
+        }
+      });
+    }
+  }
+
+  function initScrollSpyAndBackToTop() {
+    var topBtn = document.getElementById('back-to-top');
+    if (topBtn) {
+      var syncTopBtn = function () {
+        topBtn.classList.toggle('is-visible', window.scrollY > 420);
+      };
+      window.addEventListener('scroll', syncTopBtn, { passive: true });
+      syncTopBtn();
+      topBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
     if (typeof window.IntersectionObserver !== 'function') return;
     var links = document.querySelectorAll('.main-nav .nav-link[href^="#"]');
     if (!links.length) return;
@@ -837,13 +1079,23 @@
       lightboxState.index = safeIdx;
       lightboxState.lastTrigger = triggerEl || null;
       renderLightboxSlide();
+      document.body.classList.add('is-modal-open');
       if (typeof dlg.showModal === 'function') {
         if (!dlg.open) dlg.showModal();
       } else {
+        dlg.classList.add('is-fallback-open');
         dlg.setAttribute('open', '');
       }
       var closeBtn = document.getElementById('lightbox-close');
       if (closeBtn) closeBtn.focus();
+    }
+
+    function restoreFocusAndScroll() {
+      document.body.classList.remove('is-modal-open');
+      dlg.classList.remove('is-fallback-open');
+      if (lightboxState.lastTrigger && typeof lightboxState.lastTrigger.focus === 'function') {
+        lightboxState.lastTrigger.focus();
+      }
     }
 
     function closeLightbox() {
@@ -851,6 +1103,7 @@
         dlg.close();
       } else {
         dlg.removeAttribute('open');
+        restoreFocusAndScroll();
       }
     }
 
@@ -882,13 +1135,39 @@
     dlg.addEventListener('keydown', function (ev) {
       if (ev.key === 'ArrowLeft') { ev.preventDefault(); step(-1); }
       else if (ev.key === 'ArrowRight') { ev.preventDefault(); step(1); }
-    });
-
-    dlg.addEventListener('close', function () {
-      if (lightboxState.lastTrigger && typeof lightboxState.lastTrigger.focus === 'function') {
-        lightboxState.lastTrigger.focus();
+      else if (ev.key === 'Escape' && dlg.classList.contains('is-fallback-open')) {
+        ev.preventDefault();
+        closeLightbox();
       }
     });
+
+    var stage = document.getElementById('lightbox-stage');
+    if (stage) {
+      stage.addEventListener('touchstart', function (ev) {
+        if (ev.changedTouches && ev.changedTouches.length === 1) {
+          lightboxState.touchStartX = ev.changedTouches[0].clientX;
+          lightboxState.touchStartY = ev.changedTouches[0].clientY;
+        }
+      }, { passive: true });
+      stage.addEventListener('touchend', function (ev) {
+        if (!ev.changedTouches || ev.changedTouches.length !== 1) return;
+        var dx = ev.changedTouches[0].clientX - lightboxState.touchStartX;
+        var dy = ev.changedTouches[0].clientY - lightboxState.touchStartY;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          step(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    }
+
+    dlg.addEventListener('close', restoreFocusAndScroll);
+  }
+
+  function initVisibilityPause() {
+    var syncHidden = function () {
+      document.documentElement.setAttribute('data-tab-hidden', document.hidden ? 'true' : 'false');
+    };
+    document.addEventListener('visibilitychange', syncHidden);
+    syncHidden();
   }
 
   function initControls() {
@@ -915,11 +1194,14 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    initVisibilityPause();
     initControls();
     applyLanguage(state.lang);
     initCopyButtons();
     initShowcaseAccessibility();
-    initScrollSpy();
+    initGalleryFilters();
+    initNewYearCountdownAndGift();
+    initScrollSpyAndBackToTop();
     initLightbox();
     loadLatestRelease();
   });

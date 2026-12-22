@@ -3,19 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; media-src 'none'; worker-src 'none'; child-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
   <title>404 — Страница не найдена · Zilore Connect</title>
   <meta name="description" content="Запрошенная страница на connect.zilore.app не найдена.">
   <meta name="theme-color" content="#202020" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#202020">
+  <link rel="icon" href="/assets/icons/favicon-dark.ico" sizes="any" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/icons/favicon-light.ico" sizes="any" media="(prefers-color-scheme: light)">
   <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
   <script src="/assets/js/theme-init.js"></script>
   <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 <body data-page="notfound">
-  <div class="snow-layer" aria-hidden="true"><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span></div>
+  <div class="snow-layer" aria-hidden="true"><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake"></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span><span class="snowflake snowflake-crystal"><svg aria-hidden="true"><use href="/assets/icons/sprite.svg#i-snow"></use></svg></span></div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
@@ -35,18 +37,99 @@
       </div>
     </div>
     <div class="garland-strip" aria-hidden="true">
-      <svg class="garland-svg" viewBox="0 0 1200 18" preserveAspectRatio="none">
-        <path class="garland-wire" d="M0,2 Q60,12 120,2 T240,2 T360,2 T480,2 T600,2 T720,2 T840,2 T960,2 T1080,2 T1200,2"/>
-        <circle class="bulb bulb-gold" cx="60" cy="8.5" r="3"/>
-        <circle class="bulb bulb-cyan" cx="180" cy="8.5" r="3"/>
-        <circle class="bulb bulb-emerald" cx="300" cy="8.5" r="3"/>
-        <circle class="bulb bulb-ruby" cx="420" cy="8.5" r="3"/>
-        <circle class="bulb bulb-gold" cx="540" cy="8.5" r="3"/>
-        <circle class="bulb bulb-cyan" cx="660" cy="8.5" r="3"/>
-        <circle class="bulb bulb-emerald" cx="780" cy="8.5" r="3"/>
-        <circle class="bulb bulb-ruby" cx="900" cy="8.5" r="3"/>
-        <circle class="bulb bulb-gold" cx="1020" cy="8.5" r="3"/>
-        <circle class="bulb bulb-cyan" cx="1140" cy="8.5" r="3"/>
+      <svg class="garland-svg" viewBox="0 0 1200 30" preserveAspectRatio="xMidYMin slice">
+        <path class="garland-pine" d="M0,3 Q60,15 120,3 T240,3 T360,3 T480,3 T600,3 T720,3 T840,3 T960,3 T1080,3 T1200,3"/>
+        <path class="garland-wire" d="M0,3 Q60,15 120,3 T240,3 T360,3 T480,3 T600,3 T720,3 T840,3 T960,3 T1080,3 T1200,3"/>
+        <circle class="bulb-glow bulb-a" cx="30" cy="15" r="7.5" fill="#facc15"/>
+        <rect class="bulb-cap" x="28.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-a" cx="30" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
+        <circle class="bulb-glow bulb-b" cx="90" cy="13" r="7.5" fill="#38bdf8"/>
+        <rect class="bulb-cap" x="88.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-b" cx="90" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
+        <circle class="bulb-glow bulb-c" cx="150" cy="15" r="7.5" fill="#4ade80"/>
+        <rect class="bulb-cap" x="148.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-c" cx="150" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
+        <circle class="bulb-glow bulb-d" cx="210" cy="13" r="7.5" fill="#fb7185"/>
+        <rect class="bulb-cap" x="208.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-d" cx="210" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
+        <circle class="bulb-glow bulb-a" cx="270" cy="15" r="7.5" fill="#facc15"/>
+        <rect class="bulb-cap" x="268.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-a" cx="270" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
+        <circle class="bulb-glow bulb-b" cx="330" cy="13" r="7.5" fill="#38bdf8"/>
+        <rect class="bulb-cap" x="328.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-b" cx="330" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
+        <circle class="bulb-glow bulb-c" cx="390" cy="15" r="7.5" fill="#4ade80"/>
+        <rect class="bulb-cap" x="388.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-c" cx="390" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
+        <circle class="bulb-glow bulb-d" cx="450" cy="13" r="7.5" fill="#fb7185"/>
+        <rect class="bulb-cap" x="448.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-d" cx="450" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
+        <circle class="bulb-glow bulb-a" cx="510" cy="15" r="7.5" fill="#facc15"/>
+        <rect class="bulb-cap" x="508.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-a" cx="510" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
+        <circle class="bulb-glow bulb-b" cx="570" cy="13" r="7.5" fill="#38bdf8"/>
+        <rect class="bulb-cap" x="568.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-b" cx="570" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
+        <circle class="bulb-glow bulb-c" cx="630" cy="15" r="7.5" fill="#4ade80"/>
+        <rect class="bulb-cap" x="628.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-c" cx="630" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
+        <circle class="bulb-glow bulb-d" cx="690" cy="13" r="7.5" fill="#fb7185"/>
+        <rect class="bulb-cap" x="688.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-d" cx="690" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
+        <circle class="bulb-glow bulb-a" cx="750" cy="15" r="7.5" fill="#facc15"/>
+        <rect class="bulb-cap" x="748.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-a" cx="750" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
+        <circle class="bulb-glow bulb-b" cx="810" cy="13" r="7.5" fill="#38bdf8"/>
+        <rect class="bulb-cap" x="808.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-b" cx="810" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
+        <circle class="bulb-glow bulb-c" cx="870" cy="15" r="7.5" fill="#4ade80"/>
+        <rect class="bulb-cap" x="868.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-c" cx="870" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
+        <circle class="bulb-glow bulb-d" cx="930" cy="13" r="7.5" fill="#fb7185"/>
+        <rect class="bulb-cap" x="928.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-d" cx="930" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
+        <circle class="bulb-glow bulb-a" cx="990" cy="15" r="7.5" fill="#facc15"/>
+        <rect class="bulb-cap" x="988.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-a" cx="990" cy="15" rx="2.6" ry="3.8" fill="#facc15"/>
+        <circle class="bulb-glow bulb-b" cx="1050" cy="13" r="7.5" fill="#38bdf8"/>
+        <rect class="bulb-cap" x="1048.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-b" cx="1050" cy="13" rx="2.6" ry="3.8" fill="#38bdf8"/>
+        <circle class="bulb-glow bulb-c" cx="1110" cy="15" r="7.5" fill="#4ade80"/>
+        <rect class="bulb-cap" x="1108.4" y="9" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-c" cx="1110" cy="15" rx="2.6" ry="3.8" fill="#4ade80"/>
+        <circle class="bulb-glow bulb-d" cx="1170" cy="13" r="7.5" fill="#fb7185"/>
+        <rect class="bulb-cap" x="1168.4" y="7" width="3.2" height="2.8" rx="0.8"/>
+        <ellipse class="bulb-core bulb-d" cx="1170" cy="13" rx="2.6" ry="3.8" fill="#fb7185"/>
+        <g class="ornament-sway">
+          <line x1="120" y1="3" x2="120" y2="14" stroke="#facc15" stroke-width="1"/>
+          <rect x="118" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
+          <circle cx="120" cy="20.5" r="5.2" fill="#fb7185"/>
+          <circle cx="118.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+        </g>
+        <g class="ornament-sway ornament-sway-alt">
+          <line x1="360" y1="3" x2="360" y2="14" stroke="#facc15" stroke-width="1"/>
+          <rect x="358" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
+          <circle cx="360" cy="20.5" r="5.2" fill="#facc15"/>
+          <circle cx="358.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+        </g>
+        <g class="ornament-sway">
+          <line x1="600" y1="3" x2="600" y2="14" stroke="#facc15" stroke-width="1"/>
+          <rect x="598" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
+          <circle cx="600" cy="20.5" r="5.2" fill="#38bdf8"/>
+          <circle cx="598.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+        </g>
+        <g class="ornament-sway ornament-sway-alt">
+          <line x1="840" y1="3" x2="840" y2="14" stroke="#facc15" stroke-width="1"/>
+          <rect x="838" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
+          <circle cx="840" cy="20.5" r="5.2" fill="#4ade80"/>
+          <circle cx="838.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+        </g>
+        <g class="ornament-sway">
+          <line x1="1080" y1="3" x2="1080" y2="14" stroke="#facc15" stroke-width="1"/>
+          <rect x="1078" y="13.5" width="4" height="2.2" rx="0.7" fill="#facc15"/>
+          <circle cx="1080" cy="20.5" r="5.2" fill="#fb7185"/>
+          <circle cx="1078.4" cy="18.8" r="1.4" fill="#ffffff" opacity="0.55"/>
+        </g>
       </svg>
     </div>
   </header>

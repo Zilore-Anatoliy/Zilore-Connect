@@ -1,25 +1,24 @@
 /* ==========================================================================
-   Zilore Connect — connect.zilore.app Design System v1.1 (Festive New Year Edition)
-   DNA: Zilore Fluent Graphite Dark (#202020) & Light Alabaster (#F3F3F3)
+   Zilore Connect — connect.zilore.app Design System v1.2 (New Year Pro Edition)
+   DNA: Zilore Fluent Graphite Dark (#202020) & Light Alabaster (#F3F4F6)
    Zero external fonts/CDNs. Responsive: Mobile 320px -> Tablet -> PC -> Apple -> 4K/Smart TV
    ========================================================================== */
 
 :root {
   color-scheme: dark light;
 
-  /* Exact Zilore Connect Dark Tokens */
   --bg-primary: #202020;
-  --bg-secondary: #242528;
-  --bg-card: #2b2c30;
-  --bg-subcard: #232428;
-  --bg-elevated: #32343a;
+  --bg-secondary: #25262b;
+  --bg-card: #2b2d32;
+  --bg-subcard: #23252a;
+  --bg-elevated: #33363e;
   --bg-input: #1f1f1f;
   --bg-terminal: #18191d;
-  --bg-header: rgba(32, 32, 32, 0.9);
+  --bg-header: rgba(30, 31, 35, 0.9);
 
-  --border-subtle: #3b3d44;
-  --border-strong: #525660;
-  --border-glow: rgba(96, 205, 255, 0.35);
+  --border-subtle: #3b3e46;
+  --border-strong: #535865;
+  --border-glow: rgba(96, 205, 255, 0.38);
 
   --text-primary: #f3f3f3;
   --text-secondary: #dcdcdc;
@@ -38,16 +37,18 @@
   --emerald-border: rgba(74, 222, 128, 0.42);
   --gold: #facc15;
   --gold-bg: rgba(250, 204, 21, 0.12);
-  --gold-border: rgba(250, 204, 21, 0.38);
+  --gold-border: rgba(250, 204, 21, 0.4);
   --rose: #fb7185;
 
-  --snow-color: rgba(240, 248, 255, 0.72);
-  --garland-wire: rgba(148, 163, 184, 0.42);
-  --festive-card-bg: linear-gradient(160deg, rgba(22, 54, 46, 0.52), rgba(34, 42, 58, 0.78));
-  --festive-card-border: rgba(96, 205, 255, 0.32);
+  --snow-color: rgba(236, 246, 255, 0.82);
+  --garland-wire: rgba(160, 174, 192, 0.48);
+  --garland-pine: #0d7a55;
+  --festive-card-bg: linear-gradient(155deg, rgba(16, 62, 50, 0.62), rgba(28, 40, 62, 0.84));
+  --festive-card-border: rgba(96, 205, 255, 0.38);
+  --frost-top: linear-gradient(90deg, rgba(96, 205, 255, 0.16), rgba(250, 204, 21, 0.18), rgba(74, 222, 128, 0.16));
 
   --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.28);
-  --shadow-window: 0 22px 54px rgba(0, 0, 0, 0.46);
+  --shadow-window: 0 24px 58px rgba(0, 0, 0, 0.48);
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -59,14 +60,13 @@
 
   --container-max: 1220px;
   --gutter: clamp(16px, 3vw, 32px);
-  /* Cohesive, balanced vertical rhythm — no giant white gaps between sections */
   --section-space: clamp(32px, 3.8vw, 52px);
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --bg-primary: #f3f4f6;
-    --bg-secondary: #eef0f4;
+    --bg-secondary: #eceff4;
     --bg-card: #ffffff;
     --bg-subcard: #f5f7fa;
     --bg-elevated: #ffffff;
@@ -74,9 +74,9 @@
     --bg-terminal: #1a1c20;
     --bg-header: rgba(243, 244, 246, 0.92);
 
-    --border-subtle: #d8dde6;
-    --border-strong: #b6c0ce;
-    --border-glow: rgba(0, 95, 184, 0.26);
+    --border-subtle: #d6dce5;
+    --border-strong: #b4bfce;
+    --border-glow: rgba(0, 95, 184, 0.28);
 
     --text-primary: #1a1a1a;
     --text-secondary: #3b3f45;
@@ -94,14 +94,16 @@
     --emerald-bg: rgba(4, 120, 87, 0.1);
     --emerald-border: rgba(4, 120, 87, 0.36);
     --gold: #9a5404;
-    --gold-bg: rgba(217, 119, 6, 0.1);
-    --gold-border: rgba(217, 119, 6, 0.34);
+    --gold-bg: rgba(217, 119, 6, 0.11);
+    --gold-border: rgba(217, 119, 6, 0.36);
     --rose: #be123c;
 
     --snow-color: rgba(0, 103, 192, 0.34);
-    --garland-wire: rgba(71, 85, 105, 0.36);
-    --festive-card-bg: linear-gradient(160deg, #eff8f5, #eef5fc);
-    --festive-card-border: rgba(0, 95, 184, 0.26);
+    --garland-wire: rgba(71, 85, 105, 0.42);
+    --garland-pine: #047857;
+    --festive-card-bg: linear-gradient(155deg, #ecf8f3, #ecf4fd);
+    --festive-card-border: rgba(0, 95, 184, 0.28);
+    --frost-top: linear-gradient(90deg, rgba(0, 103, 192, 0.12), rgba(217, 119, 6, 0.14), rgba(4, 120, 87, 0.12));
 
     --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.06);
     --shadow-window: 0 18px 46px rgba(15, 23, 42, 0.14);
@@ -111,16 +113,16 @@
 :root[data-theme="light"] {
   color-scheme: light;
   --bg-primary: #f3f4f6;
-  --bg-secondary: #eef0f4;
+  --bg-secondary: #eceff4;
   --bg-card: #ffffff;
   --bg-subcard: #f5f7fa;
   --bg-elevated: #ffffff;
   --bg-input: #ffffff;
   --bg-terminal: #1a1c20;
   --bg-header: rgba(243, 244, 246, 0.92);
-  --border-subtle: #d8dde6;
-  --border-strong: #b6c0ce;
-  --border-glow: rgba(0, 95, 184, 0.26);
+  --border-subtle: #d6dce5;
+  --border-strong: #b4bfce;
+  --border-glow: rgba(0, 95, 184, 0.28);
   --text-primary: #1a1a1a;
   --text-secondary: #3b3f45;
   --text-muted: #555c66;
@@ -135,13 +137,15 @@
   --emerald-bg: rgba(4, 120, 87, 0.1);
   --emerald-border: rgba(4, 120, 87, 0.36);
   --gold: #9a5404;
-  --gold-bg: rgba(217, 119, 6, 0.1);
-  --gold-border: rgba(217, 119, 6, 0.34);
+  --gold-bg: rgba(217, 119, 6, 0.11);
+  --gold-border: rgba(217, 119, 6, 0.36);
   --rose: #be123c;
   --snow-color: rgba(0, 103, 192, 0.34);
-  --garland-wire: rgba(71, 85, 105, 0.36);
-  --festive-card-bg: linear-gradient(160deg, #eff8f5, #eef5fc);
-  --festive-card-border: rgba(0, 95, 184, 0.26);
+  --garland-wire: rgba(71, 85, 105, 0.42);
+  --garland-pine: #047857;
+  --festive-card-bg: linear-gradient(155deg, #ecf8f3, #ecf4fd);
+  --festive-card-border: rgba(0, 95, 184, 0.28);
+  --frost-top: linear-gradient(90deg, rgba(0, 103, 192, 0.12), rgba(217, 119, 6, 0.14), rgba(4, 120, 87, 0.12));
   --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.06);
   --shadow-window: 0 18px 46px rgba(15, 23, 42, 0.14);
 }
@@ -168,6 +172,10 @@ body {
   overflow-x: clip;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+}
+
+body.is-modal-open {
+  overflow: hidden;
 }
 
 img, svg {
@@ -225,7 +233,7 @@ a:hover {
   height: 15px;
 }
 
-/* ---------- Festive New Year Layer (100% Local GPU CSS, Toggleable) ---------- */
+/* ---------- Multi-Layer Parallax Snowfall (GPU Composited, Auto-Paused on Hidden Tab) ---------- */
 .snow-layer {
   position: fixed;
   inset: 0;
@@ -236,7 +244,7 @@ a:hover {
 
 .snowflake {
   position: absolute;
-  top: -14px;
+  top: -18px;
   border-radius: 50%;
   background: var(--snow-color);
   will-change: transform, opacity;
@@ -245,81 +253,170 @@ a:hover {
   animation-iteration-count: infinite;
 }
 
-.snowflake:nth-child(1) { left: 3%; width: 5px; height: 5px; animation-duration: 11.5s; animation-delay: -1.2s; --drift: 16px; }
-.snowflake:nth-child(2) { left: 8%; width: 7px; height: 7px; animation-duration: 14.0s; animation-delay: -6.5s; --drift: -18px; }
-.snowflake:nth-child(3) { left: 13%; width: 4px; height: 4px; animation-duration: 9.8s; animation-delay: -3.1s; --drift: 14px; }
-.snowflake:nth-child(4) { left: 18%; width: 6px; height: 6px; animation-duration: 13.2s; animation-delay: -9.0s; --drift: -14px; }
-.snowflake:nth-child(5) { left: 23%; width: 5px; height: 5px; animation-duration: 10.6s; animation-delay: -2.4s; --drift: 20px; }
-.snowflake:nth-child(6) { left: 28%; width: 8px; height: 8px; animation-duration: 15.5s; animation-delay: -7.8s; --drift: -22px; }
-.snowflake:nth-child(7) { left: 33%; width: 4px; height: 4px; animation-duration: 11.0s; animation-delay: -4.5s; --drift: 12px; }
-.snowflake:nth-child(8) { left: 38%; width: 6px; height: 6px; animation-duration: 12.8s; animation-delay: -11.2s; --drift: -16px; }
-.snowflake:nth-child(9) { left: 43%; width: 5px; height: 5px; animation-duration: 10.2s; animation-delay: -0.8s; --drift: 18px; }
-.snowflake:nth-child(10) { left: 48%; width: 7px; height: 7px; animation-duration: 14.6s; animation-delay: -5.6s; --drift: -12px; }
-.snowflake:nth-child(11) { left: 53%; width: 4px; height: 4px; animation-duration: 9.4s; animation-delay: -8.3s; --drift: 15px; }
-.snowflake:nth-child(12) { left: 58%; width: 6px; height: 6px; animation-duration: 13.5s; animation-delay: -3.9s; --drift: -20px; }
-.snowflake:nth-child(13) { left: 63%; width: 5px; height: 5px; animation-duration: 11.8s; animation-delay: -10.1s; --drift: 14px; }
-.snowflake:nth-child(14) { left: 68%; width: 8px; height: 8px; animation-duration: 15.0s; animation-delay: -2.0s; --drift: -16px; }
-.snowflake:nth-child(15) { left: 73%; width: 4px; height: 4px; animation-duration: 10.0s; animation-delay: -6.9s; --drift: 18px; }
-.snowflake:nth-child(16) { left: 78%; width: 6px; height: 6px; animation-duration: 12.4s; animation-delay: -1.5s; --drift: -14px; }
-.snowflake:nth-child(17) { left: 83%; width: 5px; height: 5px; animation-duration: 11.2s; animation-delay: -9.4s; --drift: 16px; }
-.snowflake:nth-child(18) { left: 88%; width: 7px; height: 7px; animation-duration: 14.2s; animation-delay: -4.2s; --drift: -18px; }
-.snowflake:nth-child(19) { left: 93%; width: 4px; height: 4px; animation-duration: 9.6s; animation-delay: -7.1s; --drift: 12px; }
-.snowflake:nth-child(20) { left: 97%; width: 6px; height: 6px; animation-duration: 13.0s; animation-delay: -2.8s; --drift: -15px; }
-.snowflake:nth-child(21) { left: 11%; width: 5px; height: 5px; animation-duration: 12.1s; animation-delay: -5.0s; --drift: 14px; }
-.snowflake:nth-child(22) { left: 41%; width: 6px; height: 6px; animation-duration: 13.8s; animation-delay: -8.7s; --drift: -14px; }
-.snowflake:nth-child(23) { left: 66%; width: 5px; height: 5px; animation-duration: 10.9s; animation-delay: -3.3s; --drift: 16px; }
-.snowflake:nth-child(24) { left: 86%; width: 4px; height: 4px; animation-duration: 11.4s; animation-delay: -6.1s; --drift: -12px; }
+.snowflake-crystal {
+  border-radius: 0;
+  background: transparent;
+  color: var(--snow-color);
+  animation-name: zc-snow-crystal;
+}
+
+.snowflake-crystal svg {
+  width: 100%;
+  height: 100%;
+}
+
+.snowflake:nth-child(1) { left: 2%; width: 4px; height: 4px; animation-duration: 15.5s; animation-delay: -1.2s; --drift: 18px; --peak-op: 0.45; }
+.snowflake:nth-child(2) { left: 6%; width: 5px; height: 5px; animation-duration: 16.8s; animation-delay: -7.4s; --drift: -16px; --peak-op: 0.42; }
+.snowflake:nth-child(3) { left: 11%; width: 4px; height: 4px; animation-duration: 14.2s; animation-delay: -3.5s; --drift: 14px; --peak-op: 0.48; }
+.snowflake:nth-child(4) { left: 16%; width: 6px; height: 6px; animation-duration: 17.5s; animation-delay: -10.1s; --drift: -20px; --peak-op: 0.4; }
+.snowflake:nth-child(5) { left: 22%; width: 4px; height: 4px; animation-duration: 15.0s; animation-delay: -5.2s; --drift: 16px; --peak-op: 0.44; }
+.snowflake:nth-child(6) { left: 29%; width: 5px; height: 5px; animation-duration: 16.2s; animation-delay: -12.0s; --drift: -15px; --peak-op: 0.45; }
+.snowflake:nth-child(7) { left: 36%; width: 4px; height: 4px; animation-duration: 14.8s; animation-delay: -2.6s; --drift: 18px; --peak-op: 0.42; }
+.snowflake:nth-child(8) { left: 44%; width: 6px; height: 6px; animation-duration: 17.0s; animation-delay: -8.8s; --drift: -18px; --peak-op: 0.4; }
+.snowflake:nth-child(9) { left: 52%; width: 4px; height: 4px; animation-duration: 15.4s; animation-delay: -4.1s; --drift: 14px; --peak-op: 0.46; }
+.snowflake:nth-child(10) { left: 61%; width: 5px; height: 5px; animation-duration: 16.5s; animation-delay: -11.3s; --drift: -16px; --peak-op: 0.42; }
+.snowflake:nth-child(11) { left: 72%; width: 4px; height: 4px; animation-duration: 14.6s; animation-delay: -6.7s; --drift: 18px; --peak-op: 0.44; }
+.snowflake:nth-child(12) { left: 84%; width: 5px; height: 5px; animation-duration: 17.2s; animation-delay: -9.5s; --drift: -14px; --peak-op: 0.4; }
+.snowflake:nth-child(13) { left: 4%; width: 6px; height: 6px; animation-duration: 11.4s; animation-delay: -0.8s; --drift: 22px; --peak-op: 0.78; }
+.snowflake:nth-child(14) { left: 10%; width: 5px; height: 5px; animation-duration: 10.6s; animation-delay: -4.2s; --drift: -18px; --peak-op: 0.75; }
+.snowflake:nth-child(15) { left: 15%; width: 7px; height: 7px; animation-duration: 12.6s; animation-delay: -8.5s; --drift: 24px; --peak-op: 0.8; }
+.snowflake:nth-child(16) { left: 20%; width: 5px; height: 5px; animation-duration: 10.2s; animation-delay: -2.1s; --drift: -20px; --peak-op: 0.74; }
+.snowflake:nth-child(17) { left: 26%; width: 6px; height: 6px; animation-duration: 11.8s; animation-delay: -6.4s; --drift: 20px; --peak-op: 0.78; }
+.snowflake:nth-child(18) { left: 32%; width: 7px; height: 7px; animation-duration: 13.0s; animation-delay: -10.2s; --drift: -24px; --peak-op: 0.82; }
+.snowflake:nth-child(19) { left: 39%; width: 5px; height: 5px; animation-duration: 10.8s; animation-delay: -3.3s; --drift: 18px; --peak-op: 0.76; }
+.snowflake:nth-child(20) { left: 46%; width: 6px; height: 6px; animation-duration: 12.2s; animation-delay: -7.9s; --drift: -20px; --peak-op: 0.78; }
+.snowflake:nth-child(21) { left: 54%; width: 7px; height: 7px; animation-duration: 12.8s; animation-delay: -1.5s; --drift: 22px; --peak-op: 0.8; }
+.snowflake:nth-child(22) { left: 60%; width: 5px; height: 5px; animation-duration: 10.4s; animation-delay: -5.7s; --drift: -18px; --peak-op: 0.74; }
+.snowflake:nth-child(23) { left: 67%; width: 6px; height: 6px; animation-duration: 11.6s; animation-delay: -9.1s; --drift: 24px; --peak-op: 0.78; }
+.snowflake:nth-child(24) { left: 74%; width: 7px; height: 7px; animation-duration: 13.2s; animation-delay: -2.8s; --drift: -22px; --peak-op: 0.82; }
+.snowflake:nth-child(25) { left: 80%; width: 5px; height: 5px; animation-duration: 10.9s; animation-delay: -6.9s; --drift: 18px; --peak-op: 0.76; }
+.snowflake:nth-child(26) { left: 86%; width: 6px; height: 6px; animation-duration: 12.0s; animation-delay: -4.5s; --drift: -20px; --peak-op: 0.78; }
+.snowflake:nth-child(27) { left: 92%; width: 7px; height: 7px; animation-duration: 12.4s; animation-delay: -8.2s; --drift: 22px; --peak-op: 0.8; }
+.snowflake:nth-child(28) { left: 97%; width: 5px; height: 5px; animation-duration: 11.1s; animation-delay: -1.9s; --drift: -16px; --peak-op: 0.74; }
+.snowflake:nth-child(29) { left: 8%; width: 12px; height: 12px; animation-duration: 9.6s; animation-delay: -2.4s; --drift: 28px; --peak-op: 0.88; }
+.snowflake:nth-child(30) { left: 21%; width: 14px; height: 14px; animation-duration: 10.8s; animation-delay: -6.8s; --drift: -26px; --peak-op: 0.9; }
+.snowflake:nth-child(31) { left: 35%; width: 11px; height: 11px; animation-duration: 9.2s; animation-delay: -4.6s; --drift: 24px; --peak-op: 0.85; }
+.snowflake:nth-child(32) { left: 49%; width: 13px; height: 13px; animation-duration: 10.4s; animation-delay: -8.1s; --drift: -28px; --peak-op: 0.9; }
+.snowflake:nth-child(33) { left: 63%; width: 12px; height: 12px; animation-duration: 9.8s; animation-delay: -1.3s; --drift: 26px; --peak-op: 0.88; }
+.snowflake:nth-child(34) { left: 76%; width: 14px; height: 14px; animation-duration: 11.0s; animation-delay: -5.5s; --drift: -24px; --peak-op: 0.9; }
+.snowflake:nth-child(35) { left: 88%; width: 11px; height: 11px; animation-duration: 9.4s; animation-delay: -7.2s; --drift: 22px; --peak-op: 0.86; }
+.snowflake:nth-child(36) { left: 95%; width: 13px; height: 13px; animation-duration: 10.2s; animation-delay: -3.1s; --drift: -26px; --peak-op: 0.88; }
 
 @keyframes zc-snow-fall {
   0% {
-    transform: translate3d(0, -10px, 0);
+    transform: translate3d(0, -14px, 0);
     opacity: 0;
   }
-  10% {
-    opacity: 0.9;
+  12% {
+    opacity: var(--peak-op, 0.78);
   }
-  88% {
-    opacity: 0.75;
+  86% {
+    opacity: var(--peak-op, 0.78);
   }
   100% {
-    transform: translate3d(var(--drift, 14px), 104vh, 0);
+    transform: translate3d(var(--drift, 16px), 104vh, 0);
     opacity: 0;
   }
 }
 
-/* Delicate festive fairy-lights garland under header */
+@keyframes zc-snow-crystal {
+  0% {
+    transform: translate3d(0, -18px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--peak-op, 0.88);
+  }
+  50% {
+    transform: translate3d(var(--drift, 24px), 52vh, 0) rotate(180deg);
+  }
+  88% {
+    opacity: var(--peak-op, 0.85);
+  }
+  100% {
+    transform: translate3d(0, 105vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- Rich Festive Garland (Glowing Bulbs + Pine Sprigs + Swaying Ornaments) ---------- */
 .garland-strip {
   position: relative;
-  height: 18px;
+  height: 30px;
   margin-top: -1px;
-  overflow: hidden;
+  overflow: visible;
   pointer-events: none;
 }
 
 .garland-svg {
   width: 100%;
-  height: 18px;
+  height: 30px;
   display: block;
+}
+
+.garland-pine {
+  fill: none;
+  stroke: var(--garland-pine);
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  opacity: 0.45;
 }
 
 .garland-wire {
   fill: none;
   stroke: var(--garland-wire);
-  stroke-width: 1.25;
+  stroke-width: 1.3;
 }
 
-.bulb {
-  animation: zc-bulb-twinkle 3.2s ease-in-out infinite;
+.bulb-cap {
+  fill: #94a3b8;
 }
 
-.bulb-gold { fill: #facc15; animation-delay: 0s; }
-.bulb-cyan { fill: #38bdf8; animation-delay: 0.8s; }
-.bulb-emerald { fill: #34d399; animation-delay: 1.6s; }
-.bulb-ruby { fill: #fb7185; animation-delay: 2.4s; }
+.bulb-glow {
+  animation: zc-bulb-pulse 2.8s ease-in-out infinite;
+}
+
+.bulb-core {
+  animation: zc-bulb-twinkle 2.8s ease-in-out infinite;
+}
+
+.bulb-a { animation-delay: 0s; }
+.bulb-b { animation-delay: 0.7s; }
+.bulb-c { animation-delay: 1.4s; }
+.bulb-d { animation-delay: 2.1s; }
+
+.ornament-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: zc-ornament-sway 4.8s ease-in-out infinite;
+}
+
+.ornament-sway-alt {
+  animation-delay: -2.2s;
+  animation-duration: 5.4s;
+}
 
 @keyframes zc-bulb-twinkle {
-  0%, 100% { opacity: 0.45; }
+  0%, 100% { opacity: 0.52; }
   50% { opacity: 1; }
+}
+
+@keyframes zc-bulb-pulse {
+  0%, 100% { opacity: 0.14; }
+  50% { opacity: 0.56; }
+}
+
+@keyframes zc-ornament-sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+/* Pause ALL festive animations cleanly when tab is backgrounded */
+:root[data-tab-hidden="true"] .snowflake,
+:root[data-tab-hidden="true"] .bulb-glow,
+:root[data-tab-hidden="true"] .bulb-core,
+:root[data-tab-hidden="true"] .ornament-sway {
+  animation-play-state: paused !important;
 }
 
 :root[data-festive="off"] .snow-layer,
@@ -526,10 +623,11 @@ a:hover {
 
 /* ---------- Hero Section ---------- */
 .hero {
-  padding-top: clamp(24px, 3.8vw, 48px);
-  padding-bottom: clamp(28px, 3.8vw, 48px);
+  position: relative;
+  padding-top: clamp(22px, 3.6vw, 44px);
+  padding-bottom: clamp(26px, 3.6vw, 46px);
   background:
-    radial-gradient(ellipse 68% 55% at 50% -12%, rgba(0, 120, 212, 0.14), transparent 72%);
+    radial-gradient(ellipse 68% 55% at 50% -12%, rgba(0, 120, 212, 0.15), transparent 72%);
 }
 
 .hero-grid {
@@ -773,7 +871,7 @@ a:hover {
   letter-spacing: 0.03em;
 }
 
-/* ---------- Cohesive Sections (No Harsh Glued-Page Seams) ---------- */
+/* ---------- Cohesive Sections ---------- */
 .section {
   padding-block: var(--section-space);
 }
@@ -785,6 +883,19 @@ a:hover {
 .section-head {
   max-width: 68ch;
   margin-bottom: clamp(18px, 2.4vw, 28px);
+}
+
+.section-head-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: none;
+}
+
+.section-head-copy {
+  max-width: 62ch;
 }
 
 .section-kicker {
@@ -832,7 +943,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 9px;
-  transition: border-color 0.15s ease, transform 0.15s ease;
+  transition: border-color 0.16s ease, transform 0.16s ease, opacity 0.35s ease;
 }
 
 .card:hover {
@@ -905,7 +1016,40 @@ a:hover {
   margin-top: 3px;
 }
 
-/* ---------- Even Screenshot Gallery (Zero Orphan Cards at ALL Widths!) ---------- */
+/* ---------- Gallery Filter Pills & Even Grid ---------- */
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 13px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-pill:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.filter-pill[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent-btn-start);
+  border-color: var(--accent-btn-start);
+}
+
 .shot-trigger {
   display: block;
   position: relative;
@@ -975,6 +1119,10 @@ a:hover {
   transition: border-color 0.16s ease, transform 0.16s ease;
 }
 
+.gallery-card.is-hidden {
+  display: none;
+}
+
 .gallery-card:hover {
   border-color: var(--border-strong);
   transform: translateY(-2px);
@@ -1022,6 +1170,7 @@ a:hover {
 }
 
 .dl-card {
+  position: relative;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
@@ -1030,11 +1179,20 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  overflow: hidden;
 }
 
 .dl-card-featured {
   border-color: var(--accent);
   box-shadow: 0 0 0 1px var(--border-glow), var(--shadow-card);
+}
+
+.dl-card-featured::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--frost-top);
 }
 
 .dl-badge {
@@ -1148,10 +1306,10 @@ a:hover {
   font-size: 0.88rem;
 }
 
-/* ---------- Balanced 2-Column FAQ + Holiday / Support Sidebar ---------- */
+/* ---------- 2-Col FAQ + Interactive New Year 2027 Gift & Countdown Card ---------- */
 .faq-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.48fr) minmax(280px, 0.82fr);
+  grid-template-columns: minmax(0, 1.44fr) minmax(290px, 0.86fr);
   gap: 20px;
   align-items: start;
 }
@@ -1213,24 +1371,40 @@ a:hover {
 }
 
 .holiday-card {
+  position: relative;
+  overflow: hidden;
   background: var(--festive-card-bg);
   border: 1px solid var(--festive-card-border);
   border-radius: var(--radius-lg);
   padding: 18px;
   box-shadow: var(--shadow-card);
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.holiday-corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 112px;
+  height: auto;
+  pointer-events: none;
+  opacity: 0.92;
 }
 
 .holiday-art {
   width: 100%;
-  max-width: 240px;
+  max-width: 248px;
   height: auto;
-  margin: 0 auto 10px;
+  margin: 2px auto 0;
 }
 
 .holiday-card h3 {
-  margin: 0 0 6px;
-  font-size: 1.05rem;
+  margin: 0;
+  font-size: 1.06rem;
   color: var(--text-primary);
 }
 
@@ -1238,6 +1412,124 @@ a:hover {
   margin: 0;
   font-size: 0.89rem;
   color: var(--text-secondary);
+}
+
+.countdown-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  width: 100%;
+  margin-top: 2px;
+}
+
+.cd-cell {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 6px 4px;
+}
+
+.cd-num {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.15;
+}
+
+.cd-lbl {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.gift-action-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.gift-btn {
+  width: 100%;
+  min-height: 40px;
+}
+
+.gift-wish-box {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  text-align: left;
+  animation: zc-wish-pop 0.25s ease-out;
+}
+
+.gift-wish-box[hidden] {
+  display: none;
+}
+
+@keyframes zc-wish-pop {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.gift-burst-host {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.gift-spark {
+  position: absolute;
+  left: -4px;
+  top: -4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  opacity: 0;
+  animation: zc-spark-fly 0.85s cubic-bezier(0.16, 0.84, 0.44, 1) forwards;
+}
+
+.gift-spark-1 { --tx: -92px; --ty: -78px; --rot: -140deg; background: #facc15; }
+.gift-spark-2 { --tx: -68px; --ty: -96px; --rot: 120deg; background: #38bdf8; }
+.gift-spark-3 { --tx: -44px; --ty: -84px; --rot: -95deg; background: #fb7185; }
+.gift-spark-4 { --tx: -22px; --ty: -104px; --rot: 160deg; background: #4ade80; }
+.gift-spark-5 { --tx: 0px; --ty: -110px; --rot: -180deg; background: #facc15; }
+.gift-spark-6 { --tx: 22px; --ty: -102px; --rot: 145deg; background: #c084fc; }
+.gift-spark-7 { --tx: 46px; --ty: -86px; --rot: -120deg; background: #38bdf8; }
+.gift-spark-8 { --tx: 70px; --ty: -94px; --rot: 170deg; background: #fb7185; }
+.gift-spark-9 { --tx: 94px; --ty: -76px; --rot: -150deg; background: #4ade80; }
+.gift-spark-10 { --tx: -80px; --ty: -48px; --rot: 110deg; background: #c084fc; }
+.gift-spark-11 { --tx: -52px; --ty: -56px; --rot: -130deg; background: #4ade80; }
+.gift-spark-12 { --tx: -18px; --ty: -64px; --rot: 90deg; background: #fb7185; }
+.gift-spark-13 { --tx: 18px; --ty: -66px; --rot: -115deg; background: #facc15; }
+.gift-spark-14 { --tx: 54px; --ty: -54px; --rot: 135deg; background: #38bdf8; }
+.gift-spark-15 { --tx: 82px; --ty: -46px; --rot: -165deg; background: #fde047; }
+.gift-spark-16 { --tx: 0px; --ty: -74px; --rot: 200deg; background: #ffffff; }
+
+@keyframes zc-spark-fly {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.5) rotate(0deg);
+    opacity: 1;
+  }
+  75% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(var(--tx), var(--ty), 0) scale(1.1) rotate(var(--rot));
+    opacity: 0;
+  }
 }
 
 .support-card {
@@ -1294,7 +1586,41 @@ a:hover {
   color: var(--accent);
 }
 
-/* ---------- Native HTML5 <dialog> Lightbox ---------- */
+/* ---------- Floating Back-to-Top Button ---------- */
+.back-top-btn {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, border-color 0.15s ease;
+}
+
+.back-top-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-top-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- Native HTML5 <dialog> Lightbox (+ Safe Fallback for Older TV/Safari) ---------- */
 .lightbox {
   width: min(96vw, 1440px);
   max-width: 96vw;
@@ -1307,6 +1633,13 @@ a:hover {
   color: #f3f3f3;
   box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
   overflow: hidden;
+}
+
+.lightbox.is-fallback-open[open] {
+  position: fixed;
+  inset: 3vh auto auto 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
 }
 
 .lightbox::backdrop {
@@ -1394,6 +1727,7 @@ a:hover {
   justify-content: center;
   overflow: auto;
   background: #14161a;
+  touch-action: pan-y;
 }
 
 .lightbox-stage img {
@@ -1580,18 +1914,24 @@ a:hover {
   .lightbox-heading p {
     display: none;
   }
+  .holiday-corner {
+    width: 84px;
+  }
 }
 
-/* ---------- Wide Desktop / Full HD / 4K / Smart TV (Zero-Orphan 2+4+4 Gallery!) ---------- */
+/* ---------- Wide Desktop / Full HD / 4K / Smart TV (Zero-Orphan 2+4+4 Gallery) ---------- */
 @media (min-width: 1600px) {
   :root {
     --container-max: 1400px;
   }
-  .gallery-grid {
+  .gallery-grid:not(.is-filtered) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .gallery-card-featured {
+  .gallery-grid:not(.is-filtered) .gallery-card-featured {
     grid-column: span 2;
+  }
+  .gallery-grid.is-filtered {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1625,7 +1965,7 @@ a:hover {
 }
 
 @media (forced-colors: active) {
-  .card, .dl-card, .faq-item, .verify-box, .btn, .holiday-card, .support-card {
+  .card, .dl-card, .faq-item, .verify-box, .btn, .holiday-card, .support-card, .filter-pill {
     border: 1px solid CanvasText;
   }
 }

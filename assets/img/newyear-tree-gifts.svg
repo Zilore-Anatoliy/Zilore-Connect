@@ -1,98 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 176" role="img" aria-label="New Year 2027 Tree and Gifts">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="New Year 2027 Spruce Tree and Gift Boxes">
   <defs>
-    <linearGradient id="ny-tree-top" x1="0" y1="0" x2="0" y2="1">
+    <radialGradient id="ny-halo" cx="50%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.24"/>
+      <stop offset="42%" stop-color="#60cdff" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#4ade80" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#60cdff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ny-star-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ny-t1" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#34d399"/>
       <stop offset="100%" stop-color="#059669"/>
     </linearGradient>
-    <linearGradient id="ny-tree-mid" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="ny-t2" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#10b981"/>
       <stop offset="100%" stop-color="#047857"/>
     </linearGradient>
-    <linearGradient id="ny-tree-bot" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="ny-t3" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#059669"/>
       <stop offset="100%" stop-color="#065f46"/>
     </linearGradient>
+    <linearGradient id="ny-t4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
     <linearGradient id="ny-star" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="0%" stop-color="#fef08a"/>
       <stop offset="100%" stop-color="#f59e0b"/>
     </linearGradient>
-    <linearGradient id="ny-gift-blue" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ny-gb-blue" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#005fb8"/>
     </linearGradient>
-    <linearGradient id="ny-gift-ruby" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ny-gb-ruby" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fb7185"/>
       <stop offset="100%" stop-color="#be123c"/>
     </linearGradient>
-    <linearGradient id="ny-gift-gold" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ny-gb-gold" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fcd34d"/>
       <stop offset="100%" stop-color="#d97706"/>
     </linearGradient>
-    <radialGradient id="ny-glow" cx="50%" cy="46%" r="50%">
-      <stop offset="0%" stop-color="#60cdff" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#4ade80" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#60cdff" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="ny-gb-violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
   </defs>
 
-  <!-- Soft ambient halo & snow hill -->
-  <ellipse cx="140" cy="88" rx="126" ry="76" fill="url(#ny-glow)"/>
-  <ellipse cx="140" cy="158" rx="116" ry="12" fill="#94a3b8" fill-opacity="0.18"/>
+  <!-- Ambient Winter Glow & Soft Snow Drift -->
+  <ellipse cx="160" cy="96" rx="146" ry="86" fill="url(#ny-halo)"/>
+  <ellipse cx="160" cy="182" rx="134" ry="13" fill="#94a3b8" fill-opacity="0.22"/>
+  <ellipse cx="160" cy="180" rx="108" ry="8" fill="#e2e8f0" fill-opacity="0.24"/>
 
-  <!-- Twinkling background stars -->
-  <circle cx="42" cy="36" r="2" fill="#fde047" opacity="0.85"/>
-  <circle cx="238" cy="30" r="2.2" fill="#60cdff" opacity="0.85"/>
-  <circle cx="252" cy="76" r="1.6" fill="#fde047" opacity="0.7"/>
-  <circle cx="28" cy="88" r="1.8" fill="#60cdff" opacity="0.75"/>
-  <circle cx="72" cy="20" r="1.4" fill="#e2e8f0" opacity="0.7"/>
-  <circle cx="206" cy="22" r="1.5" fill="#4ade80" opacity="0.75"/>
-
-  <!-- Tree trunk -->
-  <rect x="130" y="132" width="20" height="24" rx="4" fill="#78350f"/>
-
-  <!-- Tree tiers -->
-  <path d="M140,76 L86,142 Q82,147 89,147 H191 Q198,147 194,142 Z" fill="url(#ny-tree-bot)"/>
-  <path d="M140,52 L96,109 Q92,114 99,114 H181 Q188,114 184,109 Z" fill="url(#ny-tree-mid)"/>
-  <path d="M140,30 L108,78 Q105,83 111,83 H169 Q175,83 172,78 Z" fill="url(#ny-tree-top)"/>
-
-  <!-- Soft garland arcs on tree -->
-  <path d="M116,74 Q140,86 164,74" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
-  <path d="M104,104 Q140,120 176,104" fill="none" stroke="#60cdff" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-  <path d="M94,134 Q140,151 186,134" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
-
-  <!-- Ornaments -->
-  <circle cx="130" cy="64" r="3.6" fill="#fb7185"/>
-  <circle cx="152" cy="70" r="3.4" fill="#60cdff"/>
-  <circle cx="122" cy="96" r="4" fill="#fde047"/>
-  <circle cx="144" cy="92" r="3.6" fill="#fb7185"/>
-  <circle cx="162" cy="100" r="3.8" fill="#60cdff"/>
-  <circle cx="114" cy="128" r="4.2" fill="#60cdff"/>
-  <circle cx="138" cy="124" r="4.4" fill="#fde047"/>
-  <circle cx="164" cy="128" r="4" fill="#fb7185"/>
-
-  <!-- Top star -->
-  <polygon points="140,12 144.2,21.5 154.5,22.5 146.8,29.3 149.1,39.4 140,34.1 130.9,39.4 133.2,29.3 125.5,22.5 135.8,21.5" fill="url(#ny-star)"/>
-
-  <!-- Gift Box 1 (Left — Blue) -->
-  <g transform="translate(50,122)">
-    <rect x="0" y="7" width="42" height="31" rx="5" fill="url(#ny-gift-blue)"/>
-    <rect x="-2" y="2" width="46" height="9" rx="3.5" fill="#60cdff"/>
-    <rect x="17" y="2" width="8" height="36" fill="#fde047"/>
-    <path d="M21,2 C16,-4 10,-2 12,2 M21,2 C26,-4 32,-2 30,2" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Background Sparkles & Snowflakes -->
+  <g fill="#fde047" opacity="0.88">
+    <path d="M44,32 L46,37 L51,39 L46,41 L44,46 L42,41 L37,39 L42,37 Z"/>
+    <path d="M274,26 L276,31 L281,33 L276,35 L274,40 L272,35 L267,33 L272,31 Z"/>
+  </g>
+  <g fill="#60cdff" opacity="0.82">
+    <circle cx="76" cy="24" r="2.2"/>
+    <circle cx="242" cy="22" r="2"/>
+    <circle cx="290" cy="78" r="2.1"/>
+    <circle cx="30" cy="86" r="1.9"/>
+    <circle cx="256" cy="108" r="1.6"/>
+    <circle cx="62" cy="112" r="1.6"/>
   </g>
 
-  <!-- Gift Box 2 (Right — Ruby) -->
-  <g transform="translate(184,126)">
-    <rect x="0" y="6" width="38" height="28" rx="5" fill="url(#ny-gift-ruby)"/>
-    <rect x="-2" y="1" width="42" height="8" rx="3" fill="#fda4af"/>
-    <rect x="15" y="1" width="8" height="33" fill="#ffffff" opacity="0.92"/>
-    <path d="M19,1 C14,-4 9,-2 11,1 M19,1 C24,-4 29,-2 27,1" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <!-- Trunk -->
+  <rect x="148" y="150" width="24" height="28" rx="4" fill="#78350f"/>
+  <rect x="152" y="150" width="6" height="28" rx="2" fill="#92400e" opacity="0.7"/>
+
+  <!-- 4-Tier Frosted Spruce Tree -->
+  <path d="M160,92 L92,162 Q88,167 96,167 H224 Q232,167 228,162 Z" fill="url(#ny-t4)"/>
+  <path d="M160,68 L104,132 Q100,137 108,137 H212 Q220,137 216,132 Z" fill="url(#ny-t3)"/>
+  <path d="M160,46 L116,102 Q112,107 120,107 H200 Q208,107 204,102 Z" fill="url(#ny-t2)"/>
+  <path d="M160,26 L128,74 Q125,79 132,79 H188 Q195,79 192,74 Z" fill="url(#ny-t1)"/>
+
+  <!-- Frosted Snow Caps on Branch Tips -->
+  <path d="M128,74 Q144,70 160,76 Q176,70 192,74 Q190,78 184,78 Q170,73 160,78 Q150,73 136,78 Q130,78 128,74 Z" fill="#f8fafc" opacity="0.34"/>
+  <path d="M116,102 Q138,97 160,104 Q182,97 204,102 Q202,106 196,106 Q178,101 160,106 Q142,101 124,106 Q118,106 116,102 Z" fill="#f8fafc" opacity="0.28"/>
+  <path d="M104,132 Q132,127 160,135 Q188,127 216,132 Q214,136 208,136 Q184,131 160,137 Q136,131 112,136 Q106,136 104,132 Z" fill="#f8fafc" opacity="0.24"/>
+
+  <!-- Shimmering Garland Strands on Tree -->
+  <path d="M134,68 Q160,82 186,68" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M120,98 Q160,116 200,98" fill="none" stroke="#60cdff" stroke-width="2.3" stroke-linecap="round" opacity="0.92"/>
+  <path d="M108,128 Q160,149 212,128" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+  <path d="M98,156 Q160,174 222,156" fill="none" stroke="#fb7185" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Glossy Baubles with Specular Highlights -->
+  <g>
+    <circle cx="146" cy="60" r="4.2" fill="#fb7185"/><circle cx="144.7" cy="58.6" r="1.2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="174" cy="64" r="4.0" fill="#60cdff"/><circle cx="172.8" cy="62.6" r="1.1" fill="#ffffff" opacity="0.75"/>
+    <circle cx="136" cy="92" r="4.6" fill="#fde047"/><circle cx="134.5" cy="90.5" r="1.3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="162" cy="88" r="4.2" fill="#fb7185"/><circle cx="160.8" cy="86.6" r="1.2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="186" cy="94" r="4.5" fill="#c084fc"/><circle cx="184.6" cy="92.5" r="1.2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="126" cy="122" r="5.0" fill="#60cdff"/><circle cx="124.4" cy="120.4" r="1.4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="154" cy="120" r="5.0" fill="#fde047"/><circle cx="152.4" cy="118.4" r="1.4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="182" cy="124" r="4.8" fill="#fb7185"/><circle cx="180.5" cy="122.4" r="1.3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="116" cy="150" r="4.8" fill="#fde047"/><circle cx="114.5" cy="148.5" r="1.3" fill="#ffffff" opacity="0.8"/>
+    <circle cx="144" cy="148" r="4.6" fill="#c084fc"/><circle cx="142.6" cy="146.5" r="1.2" fill="#ffffff" opacity="0.75"/>
+    <circle cx="176" cy="150" r="5.0" fill="#60cdff"/><circle cx="174.4" cy="148.4" r="1.4" fill="#ffffff" opacity="0.8"/>
+    <circle cx="204" cy="152" r="4.6" fill="#fb7185"/><circle cx="202.6" cy="150.5" r="1.2" fill="#ffffff" opacity="0.75"/>
   </g>
 
-  <!-- Gift Box 3 (Front Right — Gold small) -->
-  <g transform="translate(158,139)">
-    <rect x="0" y="4" width="26" height="20" rx="4" fill="url(#ny-gift-gold)"/>
-    <rect x="10" y="4" width="6" height="20" fill="#be123c"/>
-    <rect x="0" y="11" width="26" height="5" fill="#be123c"/>
+  <!-- Glowing Star Topper -->
+  <circle cx="160" cy="22" r="22" fill="url(#ny-star-glow)"/>
+  <polygon points="160,6 164.6,16.5 176,17.7 167.5,25.2 170,36.4 160,30.6 150,36.4 152.5,25.2 144,17.7 155.4,16.5" fill="url(#ny-star)"/>
+
+  <!-- Gift Box 1 (Far Left — Violet) -->
+  <g transform="translate(36,148)">
+    <rect x="0" y="6" width="32" height="26" rx="4" fill="url(#ny-gb-violet)"/>
+    <rect x="-2" y="1" width="36" height="8" rx="3" fill="#c4b5fd"/>
+    <rect x="13" y="1" width="6" height="31" fill="#fde047"/>
+    <path d="M16,1 C12,-4 7,-2 9,1 M16,1 C20,-4 25,-2 23,1" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Gift Box 2 (Left Front — Blue) -->
+  <g transform="translate(66,140)">
+    <rect x="0" y="8" width="46" height="34" rx="5" fill="url(#ny-gb-blue)"/>
+    <rect x="-2" y="2" width="50" height="10" rx="3.5" fill="#60cdff"/>
+    <rect x="19" y="2" width="8" height="40" fill="#fde047"/>
+    <path d="M23,2 C17,-5 10,-3 13,2 M23,2 C29,-5 36,-3 33,2" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Gift Box 3 (Right — Ruby) -->
+  <g transform="translate(212,144)">
+    <rect x="0" y="7" width="44" height="31" rx="5" fill="url(#ny-gb-ruby)"/>
+    <rect x="-2" y="1" width="48" height="9" rx="3.5" fill="#fda4af"/>
+    <rect x="18" y="1" width="8" height="37" fill="#ffffff" opacity="0.94"/>
+    <path d="M22,1 C16,-5 10,-3 12,1 M22,1 C28,-5 34,-3 32,1" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Gift Box 4 (Center-Right Front — Gold) -->
+  <g transform="translate(182,158)">
+    <rect x="0" y="5" width="32" height="23" rx="4" fill="url(#ny-gb-gold)"/>
+    <rect x="-1" y="1" width="34" height="7" rx="3" fill="#fef08a"/>
+    <rect x="13" y="1" width="6" height="27" fill="#be123c"/>
+    <path d="M16,1 C12,-3 8,-1 10,1 M16,1 C20,-3 24,-1 22,1" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round"/>
   </g>
 </svg>
